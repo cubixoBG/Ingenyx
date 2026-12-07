@@ -1,0 +1,207 @@
+[
+  {
+    "id": "ia-llm-mot-suivant",
+    "kind": "lecture",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "llm-generation",
+    "title": "Comment un LLM écrit",
+    "body": "Un LLM n'écrit pas une phrase d'un coup. Il donne une probabilité à chaque mot (token) possible, en choisit un, l'ajoute au texte… et recommence.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Le modèle lit « Le chat dort sur le… » et calcule :",
+      "items": [
+        { "label": "canapé", "value": 42 },
+        { "label": "lit", "value": 31 },
+        { "label": "tapis", "value": 12 },
+        { "label": "toit", "value": 7 }
+      ],
+      "caption": "Chiffres d'illustration"
+    },
+    "source": "Vaswani et al., « Attention Is All You Need », 2017"
+  },
+  {
+    "id": "ia-llm-defi",
+    "kind": "defi",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "llm-generation",
+    "title": "Défi : les LLM",
+    "question": "À chaque étape, que fait un LLM qui génère du texte ?",
+    "choices": [
+      "Il recopie une phrase trouvée sur Internet",
+      "Il choisit le prochain token parmi des probabilités",
+      "Il écrit toute la réponse d'un seul bloc",
+      "Il cherche la réponse dans une base de données"
+    ],
+    "answer": 1,
+    "explanation": "Le modèle calcule une probabilité pour chaque token possible, en choisit un, l'ajoute au texte, puis recommence avec ce texte allongé.",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017"
+  },
+  {
+    "id": "elec-loi-ohm",
+    "kind": "lecture",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "loi-ohm",
+    "title": "La loi d'Ohm en une image",
+    "body": "Plus la tension pousse fort, plus le courant passe ; plus la résistance freine, moins il passe. Les trois grandeurs sont liées par une seule formule.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U = R × I",
+      "legend": [
+        { "symbol": "U", "meaning": "tension, en volts (V) ≈ pression de l'eau" },
+        { "symbol": "R", "meaning": "résistance, en ohms (Ω) ≈ tuyau étroit" },
+        { "symbol": "I", "meaning": "courant, en ampères (A) ≈ débit" }
+      ]
+    },
+    "analogy": "Comme de l'eau dans un tuyau : la pression fait couler l'eau, un tuyau étroit la freine.",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1"
+  },
+  {
+    "id": "elec-loi-ohm-defi",
+    "kind": "defi",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "loi-ohm",
+    "title": "Défi : loi d'Ohm",
+    "question": "Une résistance de 100 Ω est traversée par un courant de 0,05 A. Quelle est la tension à ses bornes ?",
+    "choices": ["0,5 V", "5 V", "50 V", "2 000 V"],
+    "answer": 1,
+    "explanation": "U = R × I = 100 × 0,05 = 5 V.",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1"
+  },
+  {
+    "id": "ia-descente-gradient",
+    "kind": "lecture",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "descente-gradient",
+    "title": "La descente de gradient",
+    "body": "Pour apprendre, un réseau de neurones cherche les réglages qui rendent son erreur la plus petite possible. Il regarde dans quel sens l'erreur descend le plus vite, fait un petit pas dans ce sens, puis recommence.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θ ← θ − η · ∇L",
+      "legend": [
+        { "symbol": "θ", "meaning": "les réglages (paramètres) du modèle" },
+        { "symbol": "η", "meaning": "la taille du pas : le taux d'apprentissage (learning rate)" },
+        { "symbol": "∇L", "meaning": "la pente de l'erreur (gradient de la perte)" }
+      ]
+    },
+    "analogy": "Comme descendre une montagne dans le brouillard : tu ne vois pas la vallée, mais tu sens la pente sous tes pieds.",
+    "source": "Goodfellow, Bengio & Courville, Deep Learning, chap. 4"
+  },
+  {
+    "id": "ia-descente-gradient-defi",
+    "kind": "defi",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "descente-gradient",
+    "title": "Défi : taille du pas",
+    "question": "Que risque-t-il de se passer si le taux d'apprentissage est beaucoup trop grand ?",
+    "choices": [
+      "L'apprentissage devient juste plus rapide",
+      "L'erreur saute d'un côté à l'autre et peut exploser",
+      "Le modèle s'arrête au premier pas",
+      "Rien, la taille du pas n'a pas d'effet"
+    ],
+    "answer": 1,
+    "explanation": "Avec des pas trop grands, chaque mise à jour dépasse le minimum : l'erreur oscille, et peut même augmenter au lieu de baisser.",
+    "source": "Goodfellow, Bengio & Courville, Deep Learning, chap. 4"
+  },
+  {
+    "id": "robot-boucle-fermee",
+    "kind": "lecture",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "boucle-fermee",
+    "title": "La boucle fermée",
+    "body": "Un robot ne fait pas confiance à ses ordres : il mesure le résultat avec un capteur, compare à la consigne et corrige. Sans ce retour, la moindre erreur s'accumule.",
+    "diagram": {
+      "type": "formule",
+      "expression": "erreur = consigne − mesure",
+      "legend": [
+        { "symbol": "consigne", "meaning": "ce qu'on veut (ex. bras à 90°)" },
+        { "symbol": "mesure", "meaning": "ce que le capteur voit vraiment" },
+        { "symbol": "erreur", "meaning": "ce que le contrôleur corrige à chaque instant" }
+      ]
+    },
+    "source": "Lynch & Park, Modern Robotics"
+  },
+  {
+    "id": "robot-capteur-defi",
+    "kind": "defi",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "capteurs-actionneurs",
+    "title": "Défi : capteur ou actionneur ?",
+    "question": "Lequel de ces composants est un capteur ?",
+    "choices": ["Un moteur à courant continu", "Un servomoteur", "Un gyroscope", "Un vérin"],
+    "answer": 2,
+    "explanation": "Un capteur mesure le monde : le gyroscope mesure une vitesse de rotation. Les trois autres sont des actionneurs : ils agissent sur le monde.",
+    "source": "Lynch & Park, Modern Robotics"
+  },
+  {
+    "id": "info-binaire",
+    "kind": "lecture",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "binaire",
+    "title": "Compter en binaire",
+    "body": "Un ordinateur ne connaît que 0 et 1. Chaque bit vaut le double de celui à sa droite : 1, 2, 4, 8… On additionne les valeurs des bits allumés.",
+    "diagram": {
+      "type": "formule",
+      "expression": "1011₂ = 8 + 0 + 2 + 1 = 11",
+      "legend": [
+        { "symbol": "bit", "meaning": "un chiffre binaire : 0 ou 1" },
+        { "symbol": "₂", "meaning": "« écrit en base 2 »" }
+      ]
+    },
+    "source": "Cormen et al., Introduction to Algorithms"
+  },
+  {
+    "id": "info-binaire-defi",
+    "kind": "defi",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "binaire",
+    "title": "Défi : binaire",
+    "question": "Combien vaut 110 écrit en binaire ?",
+    "choices": ["3", "6", "110", "12"],
+    "answer": 1,
+    "explanation": "110₂ = 4 + 2 + 0 = 6.",
+    "source": "Cormen et al., Introduction to Algorithms"
+  },
+  {
+    "id": "phys-energie-cinetique",
+    "kind": "lecture",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-cinetique",
+    "title": "L'énergie du mouvement",
+    "body": "Tout objet qui bouge transporte de l'énergie. Elle grandit avec la masse, mais surtout avec la vitesse, qui compte au carré.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Ec = ½ · m · v²",
+      "legend": [
+        { "symbol": "Ec", "meaning": "énergie cinétique, en joules (J)" },
+        { "symbol": "m", "meaning": "masse, en kilogrammes (kg)" },
+        { "symbol": "v", "meaning": "vitesse, en mètres par seconde (m/s)" }
+      ]
+    },
+    "source": "Feynman, The Feynman Lectures on Physics, vol. I"
+  },
+  {
+    "id": "phys-energie-cinetique-defi",
+    "kind": "defi",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-cinetique",
+    "title": "Défi : énergie cinétique",
+    "question": "Une voiture roule deux fois plus vite. Son énergie cinétique est multipliée par…",
+    "choices": ["2", "4", "8", "Elle ne change pas"],
+    "answer": 1,
+    "explanation": "La vitesse est au carré : (2v)² = 4v². L'énergie est donc multipliée par 4, ce qui explique pourquoi les chocs à grande vitesse sont si violents.",
+    "source": "Feynman, The Feynman Lectures on Physics, vol. I"
+  }
+]
