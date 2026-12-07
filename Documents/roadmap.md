@@ -63,12 +63,15 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 ## Phase 5 : génération automatique (VPS)
 
-- [ ] Script Node/TypeScript de génération par lots (API Claude + validation Zod)
-- [ ] Mode `--brouillon` pour relire un lot avant publication
-- [ ] Veille : lecture des sources de [sources.md](sources.md) (vérifier les flux RSS) et cartes reliées aux notions vues
-- [ ] Stock tampon : générer dès que les cartes non vues passent sous le seuil ; plafond de dépense mensuel
-- [ ] Cron nocturne, logs et alerte simple en cas d'échec
-- [ ] Hébergement HTTPS des lots sur le VPS ; téléchargement des nouveaux lots à l'ouverture
+- [x] Script Node/TypeScript de génération par lots (API Claude + validation Zod), dans `generator/`
+- [x] Mode `--brouillon` pour relire un lot avant publication
+- [x] Veille : lecture des flux RSS de [sources.md](sources.md) (vérifiés le 2026-12-07), thème « nouvelles techno »
+- [ ] Cartes de veille reliées aux notions vues (prérequis : phase 3)
+- [x] Volume : 20 cartes par thème et par nuit ; plafond de dépense mensuel
+- [ ] Stock tampon calculé sur les cartes non vues (prérequis : phase 3)
+- [x] Cron nocturne et logs
+- [ ] Alerte simple en cas d'échec
+- [x] Hébergement HTTPS des lots sur le VPS ; téléchargement des nouveaux lots à l'ouverture
 - [ ] Mesure du coût réel par lot
 
 **Critères de fin** : pendant une semaine, je ne tombe jamais à court de nouvelles cartes, sans intervention ; le coût mensuel est connu et sous le plafond.
