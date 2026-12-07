@@ -35,7 +35,8 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 - [ ] Écrire le programme des parcours (liste ordonnée des notions et prérequis) pour IA & ML et électronique
 - [ ] Produire environ 50 cartes (à lire avec schéma, et défis) (générées avec Claude, puis relues à la main)
-- [ ] Écran de premier lancement : choix des thèmes et du niveau
+- [x] Choix des thèmes depuis le flux, mémorisé sur le téléphone (6 thèmes, dont l'aéronautique)
+- [ ] Choix du niveau
 - [ ] Composition du flux : parcours dans l'ordre, filtres de thème et de niveau
 
 **Critères de fin** : 50 cartes relues, toutes avec une source ; le flux respecte les thèmes et le niveau choisis.

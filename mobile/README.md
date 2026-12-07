@@ -15,7 +15,7 @@ Puis scanne le QR code avec l'appli **Expo Go** sur ton téléphone (même rése
 ## Vérifier
 
 ```bash
-npm test            # tests (schéma des cartes, flux en boucle)
+npm test            # tests (schéma des cartes, flux en boucle, thèmes)
 npm run typecheck   # TypeScript
 ```
 
@@ -26,6 +26,7 @@ npm run typecheck   # TypeScript
 | `src/cards/schema.ts` | format d'une carte (Zod) : `lecture` ou `defi` |
 | `src/cards/starter.json` | cartes de départ, validées au chargement |
 | `src/feed/loop.ts` | logique du flux en boucle |
+| `src/feed/themes.ts`, `themePrefs.ts` | choix des thèmes du flux et sa mémorisation |
 | `src/components/` | flux, page de carte, cartes à lire, défis, schémas, logo |
 | `src/theme.ts` | couleurs de l'identité (ADR 0010) |
 

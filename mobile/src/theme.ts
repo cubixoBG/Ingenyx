@@ -21,4 +21,5 @@ export const themeStyles = {
   electronique: { label: 'Électronique', bg: '#3A4410', fg: '#E4FF8A', cardBg: '#11140B' },
   physique: { label: 'Physique', bg: '#12303A', fg: '#9FE8FF', cardBg: '#0C1416' },
   informatique: { label: 'Informatique', bg: '#12283A', fg: '#9FD4FF', cardBg: '#0C1218' },
+  aeronautique: { label: 'Aéronautique', bg: '#1A2B45', fg: '#A8C8FF', cardBg: '#0B1220' },
 } as const;

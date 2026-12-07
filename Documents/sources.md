@@ -21,6 +21,7 @@ Morgan a demandé d'utiliser **toutes les sources jugées fiables**. Cette liste
 | Électronique | *The Art of Electronics* (Horowitz & Hill) · All About Circuits · documentations officielles Arduino et Raspberry Pi |
 | Physique | *The Feynman Lectures on Physics* (version en ligne gratuite) · HyperPhysics (Georgia State University) · cours du MIT OpenCourseWare |
 | Informatique | *Introduction to Algorithms* (Cormen et al.) · MIT OpenCourseWare · MDN Web Docs |
+| Aéronautique | NASA Glenn Research Center, *Beginner's Guide to Aeronautics* · FAA, *Pilot's Handbook of Aeronautical Knowledge* · *Introduction to Flight* (Anderson) |
 | Général | Khan Academy · Wikipédia **uniquement pour repérer** des références, jamais cité comme source finale |
 
 ## Veille (nouveautés)
@@ -32,6 +33,7 @@ Morgan a demandé d'utiliser **toutes les sources jugées fiables**. Cette liste
 | Robotique | IEEE Spectrum (robotique) · The Robot Report |
 | Électronique / matériel | IEEE Spectrum · Hackaday (projets, à filtrer) |
 | Physique | Physics World · CERN (actualités) · NASA (actualités science) |
+| Aéronautique | NASA Aeronautics (actualités) · ESA · ONERA · Aerospace America (AIAA) |
 | Science en général | Quanta Magazine · MIT News · Nature News · CNRS Le journal |
 
 ## Règles d'usage
