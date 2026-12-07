@@ -1,0 +1,38 @@
+# Ingenyx sur le VPS (ADR 0008) : nginx sert les lots de cartes en HTTPS, le générateur tourne chaque nuit par cron.
+# Aucun port publié : seul le proxy de Coolify (Traefik) accède à nginx, par le réseau "coolify".
+services:
+  lots:
+    image: nginx:1.29-alpine
+    restart: unless-stopped
+    volumes:
+      - ../data/public:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [coolify]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.services.ingenyx.loadbalancer.server.port=80
+      - traefik.http.routers.ingenyx.rule=Host(`${INGENYX_DOMAIN}`)
+      - traefik.http.routers.ingenyx.entrypoints=https
+      - traefik.http.routers.ingenyx.tls.certresolver=letsencrypt
+      - traefik.http.routers.ingenyx-http.rule=Host(`${INGENYX_DOMAIN}`)
+      - traefik.http.routers.ingenyx-http.entrypoints=http
+      - traefik.http.routers.ingenyx-http.middlewares=ingenyx-https
+      - traefik.http.middlewares.ingenyx-https.redirectscheme.scheme=https
+
+  # Lancé par la crontab : docker compose run --rm generateur
+  generateur:
+    build:
+      context: ..
+      dockerfile: generator/Dockerfile
+    profiles: [cron]
+    user: "1001:1001" # mwaa, propriétaire de ../data
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY}
+      PLAFOND_MENSUEL_USD: ${PLAFOND_MENSUEL_USD:-10}
+    volumes:
+      - ../data:/data
+
+networks:
+  coolify:
+    external: true

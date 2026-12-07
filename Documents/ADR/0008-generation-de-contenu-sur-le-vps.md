@@ -28,3 +28,11 @@ Le flux doit se renouveler tout seul. Générer les cartes à la demande pendant
 ## Alternatives écartées
 - Génération à la demande depuis l'appli : coûteuse, lente, et la clé d'API serait exposée.
 - Backend Symfony + base de données : inutile tant que des fichiers JSON suffisent.
+
+## Précisions (2026-12-07, à la demande de Morgan)
+- **Volume fixe** : au moins 20 cartes par thème et par nuit, soit environ 140 cartes. Le stock tampon calculé sur les cartes non vues attend la phase 3 (suivi des cartes vues).
+- **Modèle** : Claude Haiku 5.5, avec sortie structurée au format du schéma ; chaque carte est revalidée une par une avec Zod.
+- **Veille** : elle alimente le thème « nouvelles techno » (ADR 0004). Le script remplit lui-même la source (lien de l'article) et rejette une carte si sa « preuve », phrase recopiée de l'article, n'y figure pas.
+- **Fondamentaux** : la source doit commencer par une référence de la liste blanche de son thème.
+- **Relecture** : à 140 cartes par nuit, la publication est directe ; l'option `--brouillon` permet de relire un lot à la main avant de le publier.
+- **Hébergement** : `ingenyx.morgan-bonne.fr`, servi par nginx derrière le proxy Traefik du VPS ; l'appli garde les 7 derniers lots sur le téléphone.
