@@ -8,4 +8,4 @@ RUN npm ci --omit=dev
 COPY mobile/src/cards/schema.ts mobile/src/cards/
 COPY generator/src generator/src
 
-CMD ["node_modules/.bin/tsx", "generator/src/generer.ts"]
+ENTRYPOINT ["node_modules/.bin/tsx", "generator/src/generer.ts"]

@@ -1,5 +1,6 @@
 # Ingenyx sur le VPS (ADR 0008) : nginx sert les lots de cartes en HTTPS, le générateur tourne chaque nuit par cron.
 # Aucun port publié : seul le proxy de Coolify (Traefik) accède à nginx, par le réseau "coolify".
+name: ingenyx
 services:
   lots:
     image: nginx:1.29-alpine
