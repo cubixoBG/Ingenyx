@@ -4,9 +4,10 @@ import starter from '../src/cards/starter.json';
 import { ALL_THEMES, filterByThemes, parseSelection, toggleTheme } from '../src/feed/themes';
 
 describe('choix des thèmes', () => {
-  it('connaît les 6 thèmes, dont l\'aéronautique', () => {
-    expect(ALL_THEMES).toHaveLength(6);
+  it('connaît les 7 thèmes, dont les nouvelles techno', () => {
+    expect(ALL_THEMES).toHaveLength(7);
     expect(ALL_THEMES).toContain('aeronautique');
+    expect(ALL_THEMES).toContain('nouvelles-techno');
   });
 
   it('a des cartes de départ pour chaque thème', () => {
