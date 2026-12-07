@@ -328,5 +328,34 @@
     "answer": 1,
     "explanation": "À vitesse et altitude constantes, les forces s'équilibrent deux à deux : la portance compense le poids, la poussée des moteurs compense la traînée. Si la poussée dépassait la traînée, l'avion accélérerait.",
     "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics"
+  },
+  {
+    "id": "techno-willow-correction-erreurs",
+    "kind": "lecture",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "correction-erreurs-quantiques",
+    "title": "Willow : moins d'erreurs en grossissant",
+    "body": "Les qubits font beaucoup d'erreurs. L'idée de la correction d'erreurs (error correction) : regrouper plusieurs qubits physiques en un seul qubit « logique » plus fiable. En 2024, Google a montré avec sa puce Willow (105 qubits) que plus le groupe est grand, moins il y a d'erreurs : un cap jamais franchi avant.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Erreurs du qubit logique selon la taille de la grille :",
+      "items": [
+        {
+          "label": "3 × 3",
+          "value": 100
+        },
+        {
+          "label": "5 × 5",
+          "value": 50
+        },
+        {
+          "label": "7 × 7",
+          "value": 25
+        }
+      ],
+      "caption": "Ordre de grandeur : environ divisé par 2 à chaque agrandissement"
+    },
+    "source": "Google Quantum AI, « Quantum error correction below the surface code threshold », Nature, 2024"
   }
 ]

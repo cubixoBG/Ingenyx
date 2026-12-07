@@ -22,4 +22,5 @@ export const themeStyles = {
   physique: { label: 'Physique', bg: '#12303A', fg: '#9FE8FF', cardBg: '#0C1416' },
   informatique: { label: 'Informatique', bg: '#12283A', fg: '#9FD4FF', cardBg: '#0C1218' },
   aeronautique: { label: 'Aéronautique', bg: '#1A2B45', fg: '#A8C8FF', cardBg: '#0B1220' },
+  'nouvelles-techno': { label: 'Nouvelles techno', bg: '#3A1A2E', fg: '#FFB3DE', cardBg: '#160C12' },
 } as const;

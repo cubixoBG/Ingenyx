@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 // Format unique d'une carte : voir Documents/ADR/0005 et 0011.
 
-export const themeSchema = z.enum(['ia', 'robotique', 'electronique', 'physique', 'informatique', 'aeronautique']);
+export const themeSchema = z.enum(['ia', 'robotique', 'electronique', 'physique', 'informatique', 'aeronautique', 'nouvelles-techno']);
 export const levelSchema = z.enum(['debutant', 'intermediaire', 'avance']);
 
 const barsDiagram = z.object({
