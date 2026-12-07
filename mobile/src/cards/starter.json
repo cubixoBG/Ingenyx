@@ -11,10 +11,22 @@
       "type": "barres",
       "intro": "Le modèle lit « Le chat dort sur le… » et calcule :",
       "items": [
-        { "label": "canapé", "value": 42 },
-        { "label": "lit", "value": 31 },
-        { "label": "tapis", "value": 12 },
-        { "label": "toit", "value": 7 }
+        {
+          "label": "canapé",
+          "value": 42
+        },
+        {
+          "label": "lit",
+          "value": 31
+        },
+        {
+          "label": "tapis",
+          "value": 12
+        },
+        {
+          "label": "toit",
+          "value": 7
+        }
       ],
       "caption": "Chiffres d'illustration"
     },
@@ -50,9 +62,18 @@
       "type": "formule",
       "expression": "U = R × I",
       "legend": [
-        { "symbol": "U", "meaning": "tension, en volts (V) ≈ pression de l'eau" },
-        { "symbol": "R", "meaning": "résistance, en ohms (Ω) ≈ tuyau étroit" },
-        { "symbol": "I", "meaning": "courant, en ampères (A) ≈ débit" }
+        {
+          "symbol": "U",
+          "meaning": "tension, en volts (V) ≈ pression de l'eau"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance, en ohms (Ω) ≈ tuyau étroit"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant, en ampères (A) ≈ débit"
+        }
       ]
     },
     "analogy": "Comme de l'eau dans un tuyau : la pression fait couler l'eau, un tuyau étroit la freine.",
@@ -66,7 +87,12 @@
     "notion": "loi-ohm",
     "title": "Défi : loi d'Ohm",
     "question": "Une résistance de 100 Ω est traversée par un courant de 0,05 A. Quelle est la tension à ses bornes ?",
-    "choices": ["0,5 V", "5 V", "50 V", "2 000 V"],
+    "choices": [
+      "0,5 V",
+      "5 V",
+      "50 V",
+      "2 000 V"
+    ],
     "answer": 1,
     "explanation": "U = R × I = 100 × 0,05 = 5 V.",
     "source": "Horowitz & Hill, The Art of Electronics, chap. 1"
@@ -83,9 +109,18 @@
       "type": "formule",
       "expression": "θ ← θ − η · ∇L",
       "legend": [
-        { "symbol": "θ", "meaning": "les réglages (paramètres) du modèle" },
-        { "symbol": "η", "meaning": "la taille du pas : le taux d'apprentissage (learning rate)" },
-        { "symbol": "∇L", "meaning": "la pente de l'erreur (gradient de la perte)" }
+        {
+          "symbol": "θ",
+          "meaning": "les réglages (paramètres) du modèle"
+        },
+        {
+          "symbol": "η",
+          "meaning": "la taille du pas : le taux d'apprentissage (learning rate)"
+        },
+        {
+          "symbol": "∇L",
+          "meaning": "la pente de l'erreur (gradient de la perte)"
+        }
       ]
     },
     "analogy": "Comme descendre une montagne dans le brouillard : tu ne vois pas la vallée, mais tu sens la pente sous tes pieds.",
@@ -121,9 +156,18 @@
       "type": "formule",
       "expression": "erreur = consigne − mesure",
       "legend": [
-        { "symbol": "consigne", "meaning": "ce qu'on veut (ex. bras à 90°)" },
-        { "symbol": "mesure", "meaning": "ce que le capteur voit vraiment" },
-        { "symbol": "erreur", "meaning": "ce que le contrôleur corrige à chaque instant" }
+        {
+          "symbol": "consigne",
+          "meaning": "ce qu'on veut (ex. bras à 90°)"
+        },
+        {
+          "symbol": "mesure",
+          "meaning": "ce que le capteur voit vraiment"
+        },
+        {
+          "symbol": "erreur",
+          "meaning": "ce que le contrôleur corrige à chaque instant"
+        }
       ]
     },
     "source": "Lynch & Park, Modern Robotics"
@@ -136,7 +180,12 @@
     "notion": "capteurs-actionneurs",
     "title": "Défi : capteur ou actionneur ?",
     "question": "Lequel de ces composants est un capteur ?",
-    "choices": ["Un moteur à courant continu", "Un servomoteur", "Un gyroscope", "Un vérin"],
+    "choices": [
+      "Un moteur à courant continu",
+      "Un servomoteur",
+      "Un gyroscope",
+      "Un vérin"
+    ],
     "answer": 2,
     "explanation": "Un capteur mesure le monde : le gyroscope mesure une vitesse de rotation. Les trois autres sont des actionneurs : ils agissent sur le monde.",
     "source": "Lynch & Park, Modern Robotics"
@@ -153,8 +202,14 @@
       "type": "formule",
       "expression": "1011₂ = 8 + 0 + 2 + 1 = 11",
       "legend": [
-        { "symbol": "bit", "meaning": "un chiffre binaire : 0 ou 1" },
-        { "symbol": "₂", "meaning": "« écrit en base 2 »" }
+        {
+          "symbol": "bit",
+          "meaning": "un chiffre binaire : 0 ou 1"
+        },
+        {
+          "symbol": "₂",
+          "meaning": "« écrit en base 2 »"
+        }
       ]
     },
     "source": "Cormen et al., Introduction to Algorithms"
@@ -167,7 +222,12 @@
     "notion": "binaire",
     "title": "Défi : binaire",
     "question": "Combien vaut 110 écrit en binaire ?",
-    "choices": ["3", "6", "110", "12"],
+    "choices": [
+      "3",
+      "6",
+      "110",
+      "12"
+    ],
     "answer": 1,
     "explanation": "110₂ = 4 + 2 + 0 = 6.",
     "source": "Cormen et al., Introduction to Algorithms"
@@ -184,9 +244,18 @@
       "type": "formule",
       "expression": "Ec = ½ · m · v²",
       "legend": [
-        { "symbol": "Ec", "meaning": "énergie cinétique, en joules (J)" },
-        { "symbol": "m", "meaning": "masse, en kilogrammes (kg)" },
-        { "symbol": "v", "meaning": "vitesse, en mètres par seconde (m/s)" }
+        {
+          "symbol": "Ec",
+          "meaning": "énergie cinétique, en joules (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse, en kilogrammes (kg)"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse, en mètres par seconde (m/s)"
+        }
       ]
     },
     "source": "Feynman, The Feynman Lectures on Physics, vol. I"
@@ -199,9 +268,65 @@
     "notion": "energie-cinetique",
     "title": "Défi : énergie cinétique",
     "question": "Une voiture roule deux fois plus vite. Son énergie cinétique est multipliée par…",
-    "choices": ["2", "4", "8", "Elle ne change pas"],
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "Elle ne change pas"
+    ],
     "answer": 1,
     "explanation": "La vitesse est au carré : (2v)² = 4v². L'énergie est donc multipliée par 4, ce qui explique pourquoi les chocs à grande vitesse sont si violents.",
     "source": "Feynman, The Feynman Lectures on Physics, vol. I"
+  },
+  {
+    "id": "aero-portance",
+    "kind": "lecture",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "portance",
+    "title": "Pourquoi un avion vole",
+    "body": "L'aile dévie l'air vers le bas ; en réaction, l'air la pousse vers le haut : c'est la portance. Elle grandit avec la surface de l'aile et l'angle d'attaque, mais surtout avec la vitesse, qui compte au carré.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Fz = ½ · ρ · v² · S · Cz",
+      "legend": [
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air (plus faible en altitude)"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de l'avion par rapport à l'air"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface de l'aile (surface alaire)"
+        },
+        {
+          "symbol": "Cz",
+          "meaning": "coefficient de portance, qui dépend surtout de l'angle d'attaque"
+        }
+      ]
+    },
+    "analogy": "Passe ta main par la fenêtre d'une voiture et incline-la : tu sens l'air la soulever.",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics"
+  },
+  {
+    "id": "aero-forces-defi",
+    "kind": "defi",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "forces-en-vol",
+    "title": "Défi : les 4 forces",
+    "question": "Un avion vole en palier, à vitesse constante. Que peut-on dire des forces qui s'exercent sur lui ?",
+    "choices": [
+      "La poussée est plus forte que la traînée",
+      "La portance équilibre le poids, et la poussée équilibre la traînée",
+      "La portance est plus forte que le poids",
+      "Aucune force ne s'exerce sur lui"
+    ],
+    "answer": 1,
+    "explanation": "À vitesse et altitude constantes, les forces s'équilibrent deux à deux : la portance compense le poids, la poussée des moteurs compense la traînée. Si la poussée dépassait la traînée, l'avion accélérerait.",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics"
   }
 ]

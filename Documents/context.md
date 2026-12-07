@@ -26,7 +26,7 @@ Ingenyx est une appli mobile personnelle pour apprendre l'ingénierie (IA, robot
    - **À lire** : une notion en quelques lignes avec un **schéma** (diagramme, graphique, formule illustrée, analogie).
    - **Mini-jeu** façon Brilliant : on manipule (curseur, interrupteurs, tri, choix rapide) et on voit le résultat tout de suite.
    - Les **défis de révision** (QCM, vrai/faux) sont des mini-jeux renvoyés par la répétition espacée.
-3. **Des thèmes et des niveaux choisis** ([ADR 0004](ADR/0004-themes-et-niveaux.md)) : je choisis mes thèmes et mon niveau, et la difficulté monte quand je valide les notions.
+3. **Des thèmes et des niveaux choisis** ([ADR 0004](ADR/0004-themes-et-niveaux.md)) : je choisis mes thèmes (six, dont l'aéronautique) directement depuis le flux, et mon niveau, et la difficulté monte quand je valide les notions.
 4. **Un mélange parcours / veille** : environ 80 % de fondamentaux ordonnés, environ 20 % de nouveautés récentes, tirés de sources fiables ([sources.md](sources.md)) ([ADR 0005](ADR/0005-contenu-fondamentaux-et-veille.md)).
 5. **De la répétition espacée** : les notions ratées reviennent sous forme de défi quelques jours plus tard ([ADR 0006](ADR/0006-repetition-espacee.md)).
 6. **Du contenu renouvelé tout seul** : un script génère de nouvelles cartes chaque nuit à partir de sources fiables ([ADR 0008](ADR/0008-generation-de-contenu-sur-le-vps.md)).
@@ -40,6 +40,7 @@ Ingenyx est une appli mobile personnelle pour apprendre l'ingénierie (IA, robot
 | Électronique | tension, courant, résistance → loi d'Ohm → lois de Kirchhoff → condensateur → transistor → microcontrôleur |
 | Physique | grandeurs et unités → mécanique (forces, énergie) → ondes et signaux → électromagnétisme |
 | Informatique | binaire → algorithmes et complexité → structures de données → systèmes et réseaux |
+| Aéronautique | les 4 forces en vol → portance → traînée → stabilité et commandes → moteurs → navigation |
 
 Ces listes sont un point de départ : le programme détaillé sera généré puis relu (voir roadmap, phase 2).
 

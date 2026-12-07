@@ -8,10 +8,10 @@
 L'objectif est d'apprendre les bases de l'IA (LLM, machine learning), de la robotique, puis des notions plus complexes d'informatique, d'électronique et de physique. Le contenu doit s'adapter au niveau pour ne pas être ni trop simple ni décourageant.
 
 ## Décision
-- Cinq thèmes de départ : **IA & machine learning**, **robotique**, **électronique**, **physique**, **informatique**.
+- Six thèmes : **IA & machine learning**, **robotique**, **électronique**, **physique**, **informatique** et **aéronautique** (ajoutée le 2026-12-07 à la demande de Morgan).
 - Trois niveaux par notion : **débutant**, **intermédiaire**, **avancé**.
 - Au premier lancement, je choisis mes thèmes et mon niveau de départ. Ensuite, le niveau d'une notion monte quand je réussis ses défis, et le flux propose les notions suivantes du parcours.
-- Les thèmes et niveaux se modifient à tout moment dans les réglages.
+- Les thèmes se choisissent à tout moment depuis le flux (bouton en haut à droite) ; il en reste toujours au moins un actif, et le choix est mémorisé sur le téléphone. Le niveau se règlera de la même façon (phase 2).
 
 ## Conséquences
 - **Positives** : contenu ciblé ; progression visible ; possibilité d'ajouter un thème sans tout revoir.
