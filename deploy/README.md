@@ -13,3 +13,9 @@ docker compose up -d lots
 ```
 
 Crontab : `5 * * * * /home/mwaa/stacks/ingenyx/deploy/publier.sh >> /home/mwaa/stacks/ingenyx/data/publication.log 2>&1`
+
+Version web de l'appli (`https://ingenyx.morgan-bonne.fr/app/`, non répertoriée), construite sur le PC puis copiée :
+
+```bash
+cd mobile && npx expo export -p web && ssh vps "rm -rf stacks/ingenyx/site/app" && scp -r dist vps:stacks/ingenyx/site/app
+```
