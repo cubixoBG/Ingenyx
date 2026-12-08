@@ -1,7 +1,7 @@
 # 0008. Génération de contenu nocturne sur le VPS et hébergement
 
 - **Date** : 2026-12-07
-- **Statut** : Acceptée (validée le 2026-12-07)
+- **Statut** : Remplacée en partie par l'[ADR 0013](0013-generation-par-tache-planifiee.md) le 2026-12-08 (la génération passe par une tâche planifiée Claude Code ; l'hébergement sur le VPS reste)
 - **Source** : discussion de cadrage avec Claude (5 décembre 2026)
 
 ## Contexte

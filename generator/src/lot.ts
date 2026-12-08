@@ -70,6 +70,39 @@ export function entrelacer(groupes: Card[][]): Card[] {
   return out;
 }
 
+export type Bilan = { lot: Card[]; manquantes: number; themesIncomplets: Theme[]; rejets: Partial<Record<Theme, Rejet[]>>; titres: Partial<Record<Theme, string[]>>; liens: string[] };
+
+// Valide les cartes écrites pour chaque thème (undefined : thème pas écrit, par exemple quota épuisé)
+// et compte celles qui manquent pour atteindre `parTheme`.
+export function assemblerLot(
+  bruts: Partial<Record<Theme, unknown>>,
+  themes: Theme[],
+  sources: (t: Theme) => string[],
+  articles: Article[],
+  date: string,
+  parTheme: number,
+): Bilan {
+  const bilan: Bilan = { lot: [], manquantes: 0, themesIncomplets: [], rejets: {}, titres: {}, liens: [] };
+  const groupes: Card[][] = [];
+  for (const theme of themes) {
+    const brut = bruts[theme];
+    const res: Resultat = brut === undefined ? { cartes: [], rejets: [] }
+      : theme === 'nouvelles-techno' ? validerVeille(brut, articles, `${date}-techno`)
+      : validerFondamentaux(brut, theme, sources(theme), `${date}-${theme}`);
+    const cartes = res.cartes.slice(0, parTheme);
+    groupes.push(cartes);
+    if (res.rejets.length) bilan.rejets[theme] = res.rejets;
+    bilan.titres[theme] = cartes.map((c) => c.title);
+    if (theme === 'nouvelles-techno') bilan.liens = articles.filter((a) => cartes.some((c) => c.source.includes(a.lien))).map((a) => a.lien);
+    if (cartes.length < parTheme) {
+      bilan.manquantes += parTheme - cartes.length;
+      bilan.themesIncomplets.push(theme);
+    }
+  }
+  bilan.lot = entrelacer(groupes);
+  return bilan;
+}
+
 // Garde les articles récents, pas encore utilisés, et au plus `parFlux` par flux.
 export function choisirArticles(articles: Article[], dejaVus: Set<string>, depuis: Date, parFlux: number): Article[] {
   const compte = new Map<string, number>();
