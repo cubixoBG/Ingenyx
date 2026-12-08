@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Easing, StyleSheet, useWindowDimensions } from 'react-native';
+import { AccessibilityInfo, Animated, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 
 // Décor des fêtes : du 1er décembre au 6 janvier, puis il disparaît tout seul.
@@ -75,6 +75,65 @@ export function Bonnet({ size }: { size: number }) {
       <Path d="M3 17C5 8 11 3 17 5l3 7-3-2c-3-1-6 2-7 7z" fill="#D7263D" />
       <Path d="M2 16.5c3-1.5 7-1.5 9 0.5v3c-3-1.5-6-1.5-9 0z" fill="#F5F5F5" />
       <Circle cx={20} cy={12.5} r={2.3} fill="#F5F5F5" />
+    </Svg>
+  );
+}
+
+const AMPOULES = ['#FF4D5E', '#FFD166', '#4ADE80', '#6CB8FF'];
+const PAS = 32;
+
+// Guirlande lumineuse sous la barre du haut : une ampoule sur deux s'allume quand l'autre s'éteint.
+export function Guirlande({ top }: { top: number }) {
+  const { width } = useWindowDimensions();
+  const [calme, setCalme] = useState(true);
+  const lueur = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => {
+    AccessibilityInfo.isReduceMotionEnabled().then(setCalme);
+  }, []);
+
+  useEffect(() => {
+    if (calme) return;
+    const a = Animated.loop(
+      Animated.sequence([
+        Animated.timing(lueur, { toValue: 0.25, duration: 900, useNativeDriver: true }),
+        Animated.timing(lueur, { toValue: 1, duration: 900, useNativeDriver: true }),
+      ]),
+    );
+    a.start();
+    return () => a.stop();
+  }, [calme]);
+
+  const n = Math.ceil(width / PAS);
+  const fil = Array.from({ length: n }, (_, i) => `Q${i * PAS + PAS / 2} 14 ${(i + 1) * PAS} 4`).join(' ');
+  const ampoules = (pair: number) => (
+    <Svg width={width} height={24}>
+      {Array.from({ length: n }, (_, i) => i)
+        .filter((i) => i % 2 === pair)
+        .map((i) => <Circle key={i} cx={i * PAS + PAS / 2} cy={13} r={3.5} fill={AMPOULES[i % AMPOULES.length]} />)}
+    </Svg>
+  );
+  return (
+    <View pointerEvents="none" style={{ position: 'absolute', top, left: 0, right: 0, height: 24 }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+      <Svg width={width} height={24}>
+        <Path d={`M0 4 ${fil}`} stroke="#3B5E34" strokeWidth={1.5} fill="none" />
+      </Svg>
+      <Animated.View style={[StyleSheet.absoluteFill, { opacity: lueur }]}>{ampoules(0)}</Animated.View>
+      <Animated.View style={[StyleSheet.absoluteFill, { opacity: lueur.interpolate({ inputRange: [0.25, 1], outputRange: [1, 0.25] }) }]}>{ampoules(1)}</Animated.View>
+    </View>
+  );
+}
+
+// Petit sapin à côté de « Pour toi ».
+export function Sapin({ size }: { size: number }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d="M12 2l4 6h-2l4 6h-2l4 6H4l4-6H6l4-6H8z" fill="#3FA34D" />
+      <Path d="M11 20h2v3h-2z" fill="#8B5A2B" />
+      <Circle cx={12} cy={2.5} r={1.6} fill="#FFD166" />
+      <Circle cx={10} cy={11} r={1} fill="#FF4D5E" />
+      <Circle cx={14} cy={16} r={1} fill="#6CB8FF" />
+      <Circle cx={9} cy={17} r={1} fill="#FFD166" />
     </Svg>
   );
 }

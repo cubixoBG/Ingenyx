@@ -107,12 +107,30 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
 @media(max-width:900px){.hero,.apk{grid-template-columns:minmax(0,1fr)}.phones{height:560px;max-width:520px;width:100%;margin:0 auto}.steps{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.lots{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a.l{display:none}.step{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route::before{left:27px;right:auto;top:28px;bottom:28px;width:3px;height:auto;background:linear-gradient(180deg,var(--violet),var(--lime))}.stop{grid-template-columns:56px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;padding:0}.close{grid-template-columns:minmax(0,1fr)}.phones{height:480px}.phone{width:min(250px,64%)}}
 @media(prefers-reduced-motion:no-preference){.phone.front{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:rotate(-3deg) translateY(-8px)}}}
+/* Fêtes (1er décembre au 6 janvier) : la classe .fetes est posée par le script */
+.fetes-only{display:none}
+body.fetes .fetes-only{display:block}
+body.fetes header{position:relative;padding-top:16px!important}
+.guirlande{position:absolute;top:0;left:0;right:0;height:26px;pointer-events:none;background:linear-gradient(#3B5E34,#3B5E34) 0 6px/100% 2px no-repeat}
+.guirlande::before,.guirlande::after{content:"";position:absolute;inset:0;background-repeat:repeat-x;background-size:72px 26px;filter:drop-shadow(0 0 4px rgba(255,220,150,.55))}
+.guirlande::before{background-image:radial-gradient(circle at 9px 14px,#FF4D5E 0 5px,transparent 5.5px),radial-gradient(circle at 45px 14px,#FFD166 0 5px,transparent 5.5px)}
+.guirlande::after{background-image:radial-gradient(circle at 27px 14px,#4ADE80 0 5px,transparent 5.5px),radial-gradient(circle at 63px 14px,#6CB8FF 0 5px,transparent 5.5px)}
+.logo{position:relative;display:flex}
+.logo .bonnet{position:absolute;width:26px;top:-15px;left:4px}
+body.fetes .logo .bonnet{display:block}
+.noel{align-self:flex-start;display:inline-flex!important;align-items:center;gap:8px;margin-bottom:18px;padding:6px 14px;border-radius:999px;background:#3A1218;border:1px solid #7A2230;color:#FFC9CF;font-size:14px;font-weight:600}
+body:not(.fetes) .noel{display:none!important}
+.neige{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.neige i{position:absolute;top:-10px;border-radius:50%;background:rgba(255,255,255,.75);animation:tombe linear infinite}
+@keyframes tombe{to{transform:translate(20px,105vh)}}
+@media(prefers-reduced-motion:no-preference){.guirlande::before{animation:clign 1.8s ease-in-out infinite}.guirlande::after{animation:clign 1.8s ease-in-out -.9s infinite}@keyframes clign{50%{opacity:.25}}}
 </style>
 </head>
 <body>
 <header class="band" style="padding-block:0">
+  <div class="guirlande fetes-only" aria-hidden="true"></div>
   <nav class="wrap" aria-label="Navigation principale">
-    <a class="brand" href="#"><img src="favicon.svg" width="34" height="34" alt="">Ingenyx</a>
+    <a class="brand" href="#"><span class="logo"><img src="favicon.svg" width="34" height="34" alt=""><svg class="bonnet fetes-only" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17C5 8 11 3 17 5l3 7-3-2c-3-1-6 2-7 7z" fill="#D7263D"/><path d="M2 16.5c3-1.5 7-1.5 9 .5v3c-3-1.5-6-1.5-9 0z" fill="#F5F5F5"/><circle cx="20" cy="12.5" r="2.3" fill="#F5F5F5"/></svg></span>Ingenyx</a>
     <a class="l" href="#comment">Comment ça marche</a>
     <a class="l" href="#themes">Thèmes</a>
     <a class="l" href="#nuit">Chaque nuit</a>
@@ -125,6 +143,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
 <section class="band" style="padding-top:12px">
   <div class="wrap hero">
     <div>
+      <p class="noel">🎄 Joyeuses fêtes ! La neige tombe aussi dans l'appli jusqu'au 6 janvier.</p>
       <h1>Apprendre l'ingénierie en swipant.</h1>
       <p class="lead">Un flux sans fin de cartes courtes : une notion avec son schéma, puis un défi pour la mettre en pratique. IA, robotique, électronique, physique, informatique, aéronautique et les nouveautés de la recherche. De nouvelles cartes arrivent chaque nuit.</p>
       <div class="ctas">
@@ -241,6 +260,25 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
 </footer>
 
 <script>
+{
+  // Décor des fêtes, du 1er décembre au 6 janvier (comme dans l'appli).
+  const d = new Date();
+  if (d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6)) {
+    document.body.classList.add('fetes');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const neige = document.createElement('div');
+      neige.className = 'neige';
+      neige.setAttribute('aria-hidden', 'true');
+      for (let i = 0; i < 40; i++) {
+        const f = document.createElement('i');
+        const t = 3 + Math.random() * 4;
+        f.style.cssText = `left:${Math.random() * 100}%;width:${t}px;height:${t}px;animation-duration:${8 + Math.random() * 8}s;animation-delay:${-Math.random() * 16}s`;
+        neige.append(f);
+      }
+      document.body.append(neige);
+    }
+  }
+}
 {
   const themes = [
     ['IA & ML', '#2E1A4F', '#D9BFFF', 'Neurone artificiel, fonction de coût, descente de gradient, réseaux de neurones, rétropropagation, transformers, LLM.'],
