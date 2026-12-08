@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "2026-12-08-ia-1",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "neurone-artificiel",
+    "title": "Le neurone artificiel",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "lecture",
+    "body": "Un neurone artificiel multiplie chaque entrée par un poids (weight), additionne le tout avec un biais (bias), puis passe le résultat dans une fonction d'activation. Apprendre, c'est ajuster ces poids.",
+    "diagram": {
+      "type": "formule",
+      "expression": "y = f(w₁x₁ + w₂x₂ + b)",
+      "legend": [
+        {
+          "symbol": "x₁, x₂",
+          "meaning": "les entrées"
+        },
+        {
+          "symbol": "w₁, w₂",
+          "meaning": "les poids, réglés pendant l'apprentissage"
+        },
+        {
+          "symbol": "b",
+          "meaning": "le biais"
+        },
+        {
+          "symbol": "f",
+          "meaning": "la fonction d'activation"
+        },
+        {
+          "symbol": "y",
+          "meaning": "la sortie du neurone"
+        }
+      ]
+    },
+    "analogy": "Comme un jury qui note un plat : chaque critère compte plus ou moins selon son poids."
+  },
+  {
+    "id": "2026-12-08-robotique-1",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "encodeur",
+    "title": "L'encodeur, compteur d'angle",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "lecture",
+    "body": "Un codeur incrémental (incremental encoder) fixé sur l'axe d'un moteur envoie N impulsions par tour. En les comptant, le robot connaît l'angle de son articulation : c'est un capteur proprioceptif, il mesure l'état du robot lui-même.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θ = 360° × n / N",
+      "legend": [
+        {
+          "symbol": "θ",
+          "meaning": "l'angle parcouru"
+        },
+        {
+          "symbol": "n",
+          "meaning": "le nombre d'impulsions comptées"
+        },
+        {
+          "symbol": "N",
+          "meaning": "le nombre d'impulsions par tour"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "courant-electrique",
+    "title": "Le courant, un débit de charges",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "Le courant électrique (current) mesure la quantité de charges qui traverse un fil chaque seconde. Un ampère, c'est un coulomb de charge par seconde.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I = Q / t",
+      "legend": [
+        {
+          "symbol": "I",
+          "meaning": "le courant (A)"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "la charge qui passe (C, coulombs)"
+        },
+        {
+          "symbol": "t",
+          "meaning": "la durée (s)"
+        }
+      ]
+    },
+    "analogy": "Comme le débit d'un tuyau : on compte combien d'eau passe chaque seconde."
+  },
+  {
+    "id": "2026-12-08-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "unites-si",
+    "title": "Le newton, une unité composée",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Le Système international (SI) repose sur sept unités de base, dont le mètre, le kilogramme et la seconde. Les autres en découlent : le newton, unité de force, vaut un kilogramme mètre par seconde au carré.",
+    "diagram": {
+      "type": "formule",
+      "expression": "1 N = 1 kg · m / s²",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "newton, unité de force"
+        },
+        {
+          "symbol": "kg",
+          "meaning": "kilogramme, unité de masse"
+        },
+        {
+          "symbol": "m",
+          "meaning": "mètre, unité de longueur"
+        },
+        {
+          "symbol": "s",
+          "meaning": "seconde, unité de temps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-informatique-1",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "octet",
+    "title": "Bits et octets",
+    "source": "Khan Academy",
+    "kind": "lecture",
+    "body": "Un bit vaut 0 ou 1. Avec n bits, on peut écrire 2ⁿ valeurs différentes. Un octet (byte) regroupe 8 bits, soit 256 valeurs : de 0 à 255.",
+    "diagram": {
+      "type": "formule",
+      "expression": "valeurs possibles = 2ⁿ",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "le nombre de bits"
+        },
+        {
+          "symbol": "2⁸ = 256",
+          "meaning": "les valeurs d'un octet"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "equation-portance",
+    "title": "L'équation de la portance",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "lecture",
+    "body": "La portance (lift) dépend de la densité de l'air, de la surface de l'aile, d'un coefficient lié à sa forme et à son inclinaison, et surtout du carré de la vitesse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = ½ · ρ · V² · S · C_L",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "la portance (N)"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "la masse volumique de l'air"
+        },
+        {
+          "symbol": "V",
+          "meaning": "la vitesse par rapport à l'air"
+        },
+        {
+          "symbol": "S",
+          "meaning": "la surface de l'aile"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "le coefficient de portance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "filtre-kalman",
+    "title": "Un filtre de Kalman anti-perturbations",
+    "source": "arXiv eess.SY, « Decoupled Multi-Kernel Correntropy-Based Invariant Extended Kalman Filter for IMUs » (https://arxiv.org/abs/2612.07990) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Une centrale inertielle (IMU) estime l'orientation, mais des perturbations faussent ses mesures. Ce nouveau filtre de Kalman étendu (extended Kalman filter) les supprime pour l'accéléromètre et le magnétomètre, qui ne sert plus qu'au cap (yaw).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Erreur quadratique moyenne (RMSE) maximale, en centièmes de degré :",
+      "items": [
+        {
+          "label": "Roulis",
+          "value": 70.9
+        },
+        {
+          "label": "Tangage",
+          "value": 70.9
+        }
+      ],
+      "caption": "Moins de 0,709° en roulis et en tangage, même avec de fortes perturbations magnétiques."
+    }
+  },
+  {
+    "id": "2026-12-08-ia-2",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "neurone-artificiel",
+    "title": "Défi : le poids",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "Dans un neurone, le poids d'une entrée vaut presque 0. Que se passe-t-il ?",
+    "choices": [
+      "Cette entrée influence très peu la sortie",
+      "Cette entrée devient la plus importante",
+      "Le neurone s'arrête de fonctionner",
+      "La sortie vaut toujours 0"
+    ],
+    "answer": 0,
+    "explanation": "L'entrée est multipliée par son poids avant la somme : avec un poids proche de 0, sa contribution est presque nulle."
+  },
+  {
+    "id": "2026-12-08-robotique-2",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "encodeur",
+    "title": "Défi : lire un encodeur",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Un encodeur donne 1000 impulsions par tour. Le robot en compte 250. De quel angle l'axe a-t-il tourné ?",
+    "choices": [
+      "25°",
+      "90°",
+      "180°",
+      "250°"
+    ],
+    "answer": 1,
+    "explanation": "θ = 360° × 250 / 1000 = 90°, soit un quart de tour."
+  },
+  {
+    "id": "2026-12-08-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "courant-electrique",
+    "title": "Défi : calculer un courant",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "6 coulombs traversent un fil en 2 secondes. Quel est le courant ?",
+    "choices": [
+      "12 A",
+      "3 A",
+      "0,33 A",
+      "8 A"
+    ],
+    "answer": 1,
+    "explanation": "I = Q / t = 6 / 2 = 3 A."
+  },
+  {
+    "id": "2026-12-08-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "unites-si",
+    "title": "Défi : unités de base",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Laquelle de ces unités n'est PAS une unité de base du SI ?",
+    "choices": [
+      "Le mètre",
+      "La seconde",
+      "Le newton",
+      "Le kilogramme"
+    ],
+    "answer": 2,
+    "explanation": "Le newton est une unité dérivée : 1 N = 1 kg · m / s². Le mètre, la seconde et le kilogramme sont des unités de base."
+  },
+  {
+    "id": "2026-12-08-informatique-2",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "octet",
+    "title": "Défi : 4 bits",
+    "source": "Khan Academy",
+    "kind": "defi",
+    "question": "Combien de valeurs différentes peut-on écrire avec 4 bits ?",
+    "choices": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "Avec n bits on a 2ⁿ valeurs : 2⁴ = 16, de 0000 à 1111."
+  },
+  {
+    "id": "2026-12-08-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "equation-portance",
+    "title": "Défi : deux fois plus vite",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "defi",
+    "question": "Un avion double sa vitesse, tout le reste égal. Sa portance est multipliée par :",
+    "choices": [
+      "2",
+      "4",
+      "½",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "La portance dépend de V² : (2V)² = 4V², donc la portance est multipliée par 4."
+  },
+  {
+    "id": "2026-12-08-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "raideur",
+    "title": "Défi : robot continu",
+    "source": "arXiv cs.RO, « Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots » (https://arxiv.org/abs/2612.08041) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Dans cette étude, à quoi servent les disques intermédiaires ajoutés à un robot continu (continuum robot) ?",
+    "choices": [
+      "À augmenter sa rigidité latérale",
+      "À le rendre plus léger",
+      "À porter des caméras",
+      "À le faire tourner plus vite"
+    ],
+    "answer": 0,
+    "explanation": "Les disques limitent l'inclinaison locale : avec un disque bien placé, la rigidité latérale est environ 5,83 fois plus grande qu'avec une structure classique à un seul étage."
+  },
+  {
+    "id": "2026-12-08-ia-3",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "fonction-cout",
+    "title": "La fonction de coût",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning",
+    "kind": "lecture",
+    "body": "Pour savoir si un modèle se trompe, on calcule une fonction de coût (loss function). L'erreur quadratique moyenne (mean squared error) fait la moyenne des carrés des écarts entre prédictions et vraies valeurs : plus elle est basse, mieux c'est.",
+    "diagram": {
+      "type": "formule",
+      "expression": "MSE = (1/n) Σ (yᵢ − ŷᵢ)²",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "le nombre d'exemples"
+        },
+        {
+          "symbol": "yᵢ",
+          "meaning": "la vraie valeur de l'exemple i"
+        },
+        {
+          "symbol": "ŷᵢ",
+          "meaning": "la prédiction du modèle"
+        },
+        {
+          "symbol": "Σ",
+          "meaning": "la somme sur tous les exemples"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-robotique-3",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "moteur-courant-continu",
+    "title": "Couple et courant",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "lecture",
+    "body": "Dans un moteur à courant continu (DC motor), le couple (torque) produit est proportionnel au courant qui le traverse. Pour qu'un bras force davantage, son contrôleur augmente donc le courant envoyé au moteur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = kₜ · i",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "le couple du moteur (N·m)"
+        },
+        {
+          "symbol": "kₜ",
+          "meaning": "la constante de couple du moteur"
+        },
+        {
+          "symbol": "i",
+          "meaning": "le courant (A)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "puissance-electrique",
+    "title": "La puissance électrique",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "La puissance (power) consommée par un composant est le produit de la tension à ses bornes par le courant qui le traverse. Elle s'exprime en watts : 1 W = 1 V × 1 A.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = U · I",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "la puissance (W)"
+        },
+        {
+          "symbol": "U",
+          "meaning": "la tension (V)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "le courant (A)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "deuxieme-loi-newton",
+    "title": "Force, masse, accélération",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "La deuxième loi de Newton relie la force totale appliquée à un objet à son accélération. Pour une même force, plus l'objet est lourd, moins il accélère.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = m · a",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "la force totale (N)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "la masse (kg)"
+        },
+        {
+          "symbol": "a",
+          "meaning": "l'accélération (m/s²)"
+        }
+      ]
+    },
+    "analogy": "Pousser un caddie vide ou plein avec la même force : le vide démarre bien plus vite."
+  },
+  {
+    "id": "2026-12-08-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "recherche-dichotomique",
+    "title": "La recherche dichotomique",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "lecture",
+    "body": "Dans une liste triée, la recherche dichotomique (binary search) regarde l'élément du milieu, puis élimine la moitié où la cible ne peut pas être. Pour 1000 éléments, une dizaine de comparaisons suffisent, contre jusqu'à 1000 une par une.",
+    "diagram": {
+      "type": "formule",
+      "expression": "comparaisons ≈ log₂(n)",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "le nombre d'éléments de la liste"
+        },
+        {
+          "symbol": "log₂(n)",
+          "meaning": "combien de fois on peut couper n en deux"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "angle-incidence",
+    "title": "L'angle d'incidence",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "lecture",
+    "body": "Incliner l'aile par rapport à l'air, c'est augmenter l'angle d'incidence (angle of attack) : le coefficient de portance monte. Mais au-delà d'un angle critique, l'écoulement décroche (stall) et la portance chute brutalement.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Coefficient de portance selon l'angle d'incidence :",
+      "items": [
+        {
+          "label": "0°",
+          "value": 20
+        },
+        {
+          "label": "5°",
+          "value": 50
+        },
+        {
+          "label": "10°",
+          "value": 80
+        },
+        {
+          "label": "15°",
+          "value": 100
+        },
+        {
+          "label": "20°",
+          "value": 60
+        }
+      ],
+      "caption": "Chiffres d'illustration : l'allure est typique, les valeurs dépendent du profil."
+    }
+  },
+  {
+    "id": "2026-12-08-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "raideur",
+    "title": "Souple au milieu, rigide au bout",
+    "source": "arXiv cs.RO, « Distal-Stable Beam for Continuum Robots » (https://arxiv.org/abs/2612.08040) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un robot continu (continuum robot) est souple, mais une charge le déforme et décale son extrémité. La « Distal-Stable Beam » reste souple au milieu et devient rigide près du bout : 0,20 N/mm au milieu, 3,17 N/mm au bout.",
+    "diagram": {
+      "type": "formule",
+      "expression": "k = F / x",
+      "legend": [
+        {
+          "symbol": "k",
+          "meaning": "la raideur (stiffness), en N/mm"
+        },
+        {
+          "symbol": "F",
+          "meaning": "la force appliquée"
+        },
+        {
+          "symbol": "x",
+          "meaning": "le déplacement obtenu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-ia-4",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "fonction-cout",
+    "title": "Défi : le but de l'entraînement",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning",
+    "kind": "defi",
+    "question": "Pendant l'entraînement, que cherche-t-on à faire avec la fonction de coût ?",
+    "choices": [
+      "La maximiser",
+      "La minimiser",
+      "La garder constante",
+      "La rendre négative"
+    ],
+    "answer": 1,
+    "explanation": "La fonction de coût mesure l'erreur du modèle : on ajuste les poids pour la rendre la plus petite possible."
+  },
+  {
+    "id": "2026-12-08-robotique-4",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "moteur-courant-continu",
+    "title": "Défi : doubler le courant",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "On double le courant dans un moteur à courant continu. Que devient son couple ?",
+    "choices": [
+      "Il est divisé par deux",
+      "Il reste le même",
+      "Il double",
+      "Il est multiplié par quatre"
+    ],
+    "answer": 2,
+    "explanation": "Le couple vaut τ = kₜ · i : il est proportionnel au courant, donc il double aussi."
+  },
+  {
+    "id": "2026-12-08-electronique-4",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "puissance-electrique",
+    "title": "Défi : puissance d'une lampe",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "Une lampe alimentée en 12 V est traversée par 0,5 A. Quelle puissance consomme-t-elle ?",
+    "choices": [
+      "24 W",
+      "6 W",
+      "12,5 W",
+      "0,04 W"
+    ],
+    "answer": 1,
+    "explanation": "P = U · I = 12 × 0,5 = 6 W."
+  },
+  {
+    "id": "2026-12-08-physique-4",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "deuxieme-loi-newton",
+    "title": "Défi : deux fois plus lourd",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "On applique la même force à un objet deux fois plus massif. Son accélération est :",
+    "choices": [
+      "deux fois plus grande",
+      "la même",
+      "deux fois plus petite",
+      "quatre fois plus petite"
+    ],
+    "answer": 2,
+    "explanation": "a = F / m : si m double à force égale, l'accélération est divisée par deux."
+  },
+  {
+    "id": "2026-12-08-informatique-4",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "recherche-dichotomique",
+    "title": "Défi : la condition",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "De quoi la recherche dichotomique a-t-elle besoin pour fonctionner ?",
+    "choices": [
+      "D'une liste triée",
+      "D'une liste de nombres pairs",
+      "D'une liste de moins de 100 éléments",
+      "D'aucune condition"
+    ],
+    "answer": 0,
+    "explanation": "Elle élimine une moitié en comparant avec le milieu : cela n'a de sens que si la liste est triée."
+  },
+  {
+    "id": "2026-12-08-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "angle-incidence",
+    "title": "Défi : trop cabré",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "defi",
+    "question": "Que se passe-t-il quand l'angle d'incidence dépasse l'angle critique ?",
+    "choices": [
+      "La portance continue d'augmenter",
+      "L'aile décroche et la portance chute",
+      "La traînée disparaît",
+      "L'avion accélère automatiquement"
+    ],
+    "answer": 1,
+    "explanation": "Au-delà de l'angle critique, l'écoulement se décolle de l'aile : c'est le décrochage, et la portance chute."
+  },
+  {
+    "id": "2026-12-08-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "arbre-decision",
+    "title": "Défi : un seul arbre",
+    "source": "arXiv cs.LG, « Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples » (https://arxiv.org/abs/2612.07988) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Que fait la méthode OCT-B pour un arbre de décision (decision tree) ?",
+    "choices": [
+      "Elle moyenne l'erreur d'un seul arbre sur plusieurs échantillons bootstrap",
+      "Elle combine des centaines d'arbres en forêt",
+      "Elle remplace l'arbre par un réseau de neurones",
+      "Elle construit l'arbre nœud par nœud au hasard"
+    ],
+    "answer": 0,
+    "explanation": "OCT-B intègre le bootstrap (bootstrap aggregation) dans l'objectif d'entraînement d'un seul arbre, qui reste lisible : son erreur est moyennée sur B échantillons au lieu d'un seul."
+  },
+  {
+    "id": "2026-12-08-ia-5",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "fonction-activation",
+    "title": "ReLU, l'activation simple",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "lecture",
+    "body": "La fonction ReLU (rectified linear unit) garde les valeurs positives et remplace les négatives par 0. Cette non-linéarité est essentielle : sans elle, empiler des couches linéaires donnerait toujours une simple fonction linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ReLU(x) = max(0, x)",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "la somme pondérée reçue par le neurone"
+        },
+        {
+          "symbol": "max(0, x)",
+          "meaning": "x si x est positif, 0 sinon"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-robotique-5",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "reducteur",
+    "title": "Le réducteur",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "lecture",
+    "body": "Un moteur tourne vite mais force peu. Un réducteur (gearbox) de rapport G divise la vitesse par G et multiplie le couple par G (sans compter les pertes). C'est ce qui permet à un petit moteur de lever un bras lourd.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τₛ = G · τₘ   et   ωₛ = ωₘ / G",
+      "legend": [
+        {
+          "symbol": "G",
+          "meaning": "le rapport de réduction"
+        },
+        {
+          "symbol": "τₘ, τₛ",
+          "meaning": "le couple du moteur et en sortie"
+        },
+        {
+          "symbol": "ωₘ, ωₛ",
+          "meaning": "la vitesse du moteur et en sortie"
+        }
+      ]
+    },
+    "analogy": "Comme un petit braquet de vélo : on pédale vite, la roue tourne lentement, mais la montée est plus facile."
+  },
+  {
+    "id": "2026-12-08-electronique-5",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistances-serie",
+    "title": "Résistances en série",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "Quand des résistances sont branchées en série, l'une après l'autre, le même courant les traverse toutes. Leur résistance équivalente est simplement la somme de leurs valeurs.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R_éq = R₁ + R₂ + …",
+      "legend": [
+        {
+          "symbol": "R_éq",
+          "meaning": "la résistance équivalente (Ω)"
+        },
+        {
+          "symbol": "R₁, R₂",
+          "meaning": "les résistances en série"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-physique-5",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-potentielle",
+    "title": "L'énergie de la hauteur",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Soulever un objet lui donne une énergie potentielle de pesanteur (gravitational potential energy). Elle grandit avec sa masse et sa hauteur, et se transforme en énergie de mouvement s'il tombe.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Eₚ = m · g · h",
+      "legend": [
+        {
+          "symbol": "Eₚ",
+          "meaning": "l'énergie potentielle (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "la masse (kg)"
+        },
+        {
+          "symbol": "g",
+          "meaning": "l'accélération de la pesanteur, environ 9,8 m/s² sur Terre"
+        },
+        {
+          "symbol": "h",
+          "meaning": "la hauteur (m)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-informatique-5",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "complexite-quadratique",
+    "title": "Quand n² explose",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "lecture",
+    "body": "La notation grand O (big O notation) décrit comment le temps d'un algorithme grandit avec la taille n des données. En O(n²), comme comparer chaque élément à tous les autres, doubler n multiplie le travail par environ quatre.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Valeur de n² selon n :",
+      "items": [
+        {
+          "label": "n = 2",
+          "value": 4
+        },
+        {
+          "label": "n = 4",
+          "value": 16
+        },
+        {
+          "label": "n = 6",
+          "value": 36
+        },
+        {
+          "label": "n = 8",
+          "value": 64
+        },
+        {
+          "label": "n = 10",
+          "value": 100
+        }
+      ],
+      "caption": "Valeurs exactes de n²"
+    }
+  },
+  {
+    "id": "2026-12-08-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "equation-trainee",
+    "title": "L'équation de la traînée",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "lecture",
+    "body": "La traînée (drag) freine l'avion. Elle suit la même forme que la portance : elle grandit avec la densité de l'air, une surface de référence, un coefficient de traînée et le carré de la vitesse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "D = ½ · ρ · V² · S · C_D",
+      "legend": [
+        {
+          "symbol": "D",
+          "meaning": "la traînée (N)"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "la masse volumique de l'air"
+        },
+        {
+          "symbol": "V",
+          "meaning": "la vitesse par rapport à l'air"
+        },
+        {
+          "symbol": "S",
+          "meaning": "la surface de référence"
+        },
+        {
+          "symbol": "C_D",
+          "meaning": "le coefficient de traînée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "condensateur",
+    "title": "Un micro-onduleur sans gros condensateur",
+    "source": "arXiv eess.SY, « A Single Stage Current-Fed Dual-Active-Bridge Microinverter with Intrinsic Active Power Decoupling » (https://arxiv.org/abs/2612.08224) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les micro-onduleurs (microinverters) monophasés comptent sur de gros condensateurs électrolytiques pour absorber une ondulation de puissance. Cette équipe réutilise un condensateur déjà présent comme tampon d'énergie actif.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Capacité de découplage nécessaire (passif = 100) :",
+      "items": [
+        {
+          "label": "Découplage passif",
+          "value": 100
+        },
+        {
+          "label": "Nouvelle méthode",
+          "value": 5
+        }
+      ],
+      "caption": "Réduction d'au moins 95 % : 5 est une valeur maximale."
+    },
+    "analogy": "Le condensateur sert de réservoir d'énergie qui lisse les variations."
+  },
+  {
+    "id": "2026-12-08-ia-6",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "fonction-activation",
+    "title": "Défi : ReLU",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "Combien vaut ReLU(−3) ?",
+    "choices": [
+      "−3",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "ReLU(x) = max(0, x) : pour une valeur négative comme −3, le résultat est 0."
+  },
+  {
+    "id": "2026-12-08-robotique-6",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "reducteur",
+    "title": "Défi : réducteur",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Un moteur tourne à 3000 tr/min derrière un réducteur de rapport 100. À quelle vitesse tourne la sortie ?",
+    "choices": [
+      "30 tr/min",
+      "300 tr/min",
+      "3000 tr/min",
+      "300 000 tr/min"
+    ],
+    "answer": 0,
+    "explanation": "La vitesse est divisée par le rapport G : 3000 / 100 = 30 tr/min. En échange, le couple est multiplié par 100 (sans pertes)."
+  },
+  {
+    "id": "2026-12-08-electronique-6",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistances-serie",
+    "title": "Défi : en série",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "On branche en série une résistance de 100 Ω et une de 220 Ω. Quelle est la résistance équivalente ?",
+    "choices": [
+      "120 Ω",
+      "69 Ω",
+      "320 Ω",
+      "22 000 Ω"
+    ],
+    "answer": 2,
+    "explanation": "En série, les résistances s'additionnent : 100 + 220 = 320 Ω."
+  },
+  {
+    "id": "2026-12-08-physique-6",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-potentielle",
+    "title": "Défi : monter une charge",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "On monte une masse de 2 kg de 10 m. En prenant g ≈ 10 m/s², de combien augmente son énergie potentielle ?",
+    "choices": [
+      "20 J",
+      "200 J",
+      "12 J",
+      "2000 J"
+    ],
+    "answer": 1,
+    "explanation": "Eₚ = m · g · h = 2 × 10 × 10 = 200 J."
+  },
+  {
+    "id": "2026-12-08-informatique-6",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "complexite-quadratique",
+    "title": "Défi : doubler les données",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Un algorithme en O(n²) traite 1000 éléments. On passe à 2000 éléments. Son temps est multiplié par environ :",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "En O(n²), le travail suit n² : (2n)² = 4n², donc environ quatre fois plus de temps."
+  },
+  {
+    "id": "2026-12-08-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "equation-trainee",
+    "title": "Défi : en altitude",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "defi",
+    "question": "En altitude, l'air est moins dense. À même vitesse et même coefficient, la traînée est :",
+    "choices": [
+      "plus faible",
+      "plus forte",
+      "identique",
+      "nulle"
+    ],
+    "answer": 0,
+    "explanation": "D = ½ · ρ · V² · S · C_D : si la masse volumique ρ baisse, la traînée baisse aussi."
+  },
+  {
+    "id": "2026-12-08-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "contraintes-lancement",
+    "title": "Défi : tuiles spatiales",
+    "source": "Aerospace America (AIAA), « Rendezvous Robotics prepares for free-flying demo of self-assembling tiles » (https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-for-free-flying-demo-of-self-assembling-tiles/)",
+    "kind": "defi",
+    "question": "Quelle contrainte les tuiles auto-assemblées de Rendezvous Robotics cherchent-elles à contourner ?",
+    "choices": [
+      "Tout doit tenir dans la coiffe (payload fairing) de la fusée",
+      "Le vide spatial empêche les moteurs de fonctionner",
+      "Les satellites ne peuvent pas recevoir de commandes",
+      "Les panneaux solaires ne marchent pas en orbite"
+    ],
+    "answer": 0,
+    "explanation": "Un engin spatial doit tenir dans la coiffe de sa fusée. L'idée : lancer des tuiles qui s'assemblent ensuite, plutôt qu'une grande structure d'un bloc."
+  }
+]

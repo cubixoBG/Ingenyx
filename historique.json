@@ -1,4 +1,68 @@
 {
-  "titres": {},
-  "liens": []
+  "titres": {
+    "ia": [
+      "Le neurone artificiel",
+      "Défi : le poids",
+      "La fonction de coût",
+      "Défi : le but de l'entraînement",
+      "ReLU, l'activation simple",
+      "Défi : ReLU"
+    ],
+    "robotique": [
+      "L'encodeur, compteur d'angle",
+      "Défi : lire un encodeur",
+      "Couple et courant",
+      "Défi : doubler le courant",
+      "Le réducteur",
+      "Défi : réducteur"
+    ],
+    "electronique": [
+      "Le courant, un débit de charges",
+      "Défi : calculer un courant",
+      "La puissance électrique",
+      "Défi : puissance d'une lampe",
+      "Résistances en série",
+      "Défi : en série"
+    ],
+    "physique": [
+      "Le newton, une unité composée",
+      "Défi : unités de base",
+      "Force, masse, accélération",
+      "Défi : deux fois plus lourd",
+      "L'énergie de la hauteur",
+      "Défi : monter une charge"
+    ],
+    "informatique": [
+      "Bits et octets",
+      "Défi : 4 bits",
+      "La recherche dichotomique",
+      "Défi : la condition",
+      "Quand n² explose",
+      "Défi : doubler les données"
+    ],
+    "aeronautique": [
+      "L'équation de la portance",
+      "Défi : deux fois plus vite",
+      "L'angle d'incidence",
+      "Défi : trop cabré",
+      "L'équation de la traînée",
+      "Défi : en altitude"
+    ],
+    "nouvelles-techno": [
+      "Un filtre de Kalman anti-perturbations",
+      "Défi : robot continu",
+      "Souple au milieu, rigide au bout",
+      "Défi : un seul arbre",
+      "Un micro-onduleur sans gros condensateur",
+      "Défi : tuiles spatiales"
+    ]
+  },
+  "liens": [
+    "https://arxiv.org/abs/2612.07988",
+    "https://arxiv.org/abs/2612.08040",
+    "https://arxiv.org/abs/2612.08041",
+    "https://arxiv.org/abs/2612.07990",
+    "https://arxiv.org/abs/2612.08224",
+    "https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-for-free-flying-demo-of-self-assembling-tiles/"
+  ]
 }
