@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingenyx</title>
+<meta name="claude:search" content="Page d'accueil d'Ingenyx, une appli personnelle pour apprendre l'ingénierie en swipant des cartes courtes et des défis. Fond sombre, accents lime et violet, deux téléphones montrent de vraies cartes. Elle présente le fonctionnement, les sept thèmes et la génération nocturne des cartes, avec les derniers lots publiés.">
+<meta name="description" content="Apprendre l'ingénierie en swipant : des cartes courtes avec un schéma, des défis, et de nouvelles cartes chaque nuit.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday : une appli pour apprendre, sûre d'elle, sans esbroufe
+   IDEA le flux de l'appli lui-même : la page est faite des mêmes cartes, puces de thème et boutons lime
+   PICTURE deux téléphones avec de vraies cartes du flux (une lecture, un défi)
+   COLOUR encre #0E0F13, surfaces #161820, lime #D4FF3A dominant, violet #A259FF en appui, couleurs des thèmes (ADR 0010)
+   TYPE Space Grotesk 700 + Inter
+   LAYOUT laptop : titre et appel à gauche, téléphones à droite qui débordent la bande ; téléphone : titre, téléphones, boutons */
+:root{color-scheme:dark;--bg:#0E0F13;--card:#161820;--raised:#1C1F29;--line:#262935;--line2:#3A3E4D;--ink:#F2F3F7;--soft:#C3C7D4;--muted:#A3A8B8;--lime:#D4FF3A;--violet:#A259FF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-block:18px}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+nav a.l{color:var(--soft);text-decoration:none;font-size:15px}
+nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line2);background:var(--raised)}
+.btn.main{background:var(--lime);color:#0E0F13;border-color:var(--lime)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;padding-top:8px}
+.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.lead{font-size:18px;color:var(--soft);max-width:34em;margin-top:22px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.live{margin-top:26px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px color-mix(in srgb,var(--lime) 25%,transparent);flex:none}
+.dot.off{background:var(--line2);box-shadow:none}
+.phones{position:relative;height:clamp(520px,58vw,640px)}
+.phone{position:absolute;width:min(300px,72%);aspect-ratio:9/19;border-radius:40px;background:#07080B;border:1px solid var(--line2);padding:12px;display:flex}
+.phone.back{right:0;top:28px;transform:rotate(6deg);opacity:.92}
+.phone.front{left:4%;top:0;transform:rotate(-3deg);z-index:1}
+.screen{flex:1;border-radius:30px;overflow:hidden;display:flex;flex-direction:column;padding:18px 16px 16px;gap:12px}
+.bar{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14px}
+.bar span{border-bottom:2px solid var(--lime);padding-bottom:3px}
+.chip{align-self:flex-start;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.screen h3{font-size:22px}
+.screen p{font-size:14px;color:var(--soft);line-height:1.45}
+.bars{display:grid;gap:7px;font-size:13px}
+.bars div{display:grid;grid-template-columns:4.6em minmax(0,1fr) 2.4em;align-items:center;gap:8px}
+.bars i{display:block;height:14px;border-radius:4px;background:var(--violet)}
+.bars div:first-child i{background:var(--lime)}
+.bars b{font-weight:600;text-align:right}
+.src{margin-top:auto;font-size:12px;color:var(--muted)}
+.ok{align-self:stretch;text-align:center;background:var(--lime);color:#0E0F13;font-weight:700;border-radius:999px;padding:10px;font-size:14px}
+.choice{border:1px solid var(--line2);border-radius:12px;padding:9px 11px;font-size:13px;color:var(--soft)}
+.choice.good{border-color:var(--lime);color:var(--ink);background:color-mix(in srgb,var(--lime) 12%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;align-content:start}
+.step p{color:var(--soft)}
+.mini{border-radius:14px;padding:16px;min-height:150px;display:grid;gap:8px;align-content:center}
+.formula{font:700 34px "Space Grotesk",sans-serif;text-align:center;color:var(--lime)}
+.legend{font-size:13px;color:var(--soft);display:grid;gap:2px}
+.stack{position:relative;height:150px}
+.stack div{position:absolute;inset:0 18% 18px 0;border-radius:14px;border:1px solid var(--line2)}
+.stack .n{display:grid;place-items:center;font:700 40px "Space Grotesk",sans-serif;color:#0E0F13;background:var(--lime);border:0;inset:18px 0 0 18%}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:32px}
+.theme{border-radius:18px;padding:18px 20px;display:grid;gap:8px}
+.theme h3{font-size:19px}
+.theme p{font-size:14px;line-height:1.5}
+.night{background:var(--card);border-block:1px solid var(--line)}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;position:relative}
+.route::before{content:"";position:absolute;left:12.5%;right:12.5%;top:27px;height:3px;background:linear-gradient(90deg,var(--violet),var(--lime))}
+.stop{display:grid;justify-items:center;text-align:center;gap:10px;padding:0 10px;position:relative}
+.stop .num{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:3px solid var(--violet);font:700 18px "Space Grotesk",sans-serif}
+.stop:last-child .num{border-color:var(--lime)}
+.stop p{font-size:14px;color:var(--soft);max-width:16em}
+.lots{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:start}
+.lots h3{margin-bottom:8px}
+.lots .note{color:var(--soft);font-size:15px}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px}
+.track{display:flex;height:16px;border-radius:5px;background:var(--raised);overflow:hidden}
+.track .c{background:var(--lime)}
+.track .m{background:repeating-linear-gradient(135deg,#F2C94C 0 4px,transparent 4px 8px)}
+.row .v{white-space:nowrap;color:var(--soft);font-variant-numeric:tabular-nums}
+.empty{color:var(--muted);font-size:15px;padding:16px;border:1px dashed var(--line2);border-radius:14px}
+.close{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.close p{color:var(--soft);margin-top:12px;max-width:40em}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.phones{height:560px;max-width:520px;width:100%;margin:0 auto}.steps{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.lots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a.l{display:none}.step{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route::before{left:27px;right:auto;top:28px;bottom:28px;width:3px;height:auto;background:linear-gradient(180deg,var(--violet),var(--lime))}.stop{grid-template-columns:56px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;padding:0}.close{grid-template-columns:minmax(0,1fr)}.phones{height:480px}.phone{width:min(250px,64%)}}
+@media(prefers-reduced-motion:no-preference){.phone.front{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:rotate(-3deg) translateY(-8px)}}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-block:0">
+  <nav class="wrap" aria-label="Navigation principale">
+    <a class="brand" href="#"><img src="favicon.svg" width="34" height="34" alt="">Ingenyx</a>
+    <a class="l" href="#comment">Comment ça marche</a>
+    <a class="l" href="#themes">Thèmes</a>
+    <a class="l" href="#nuit">Chaque nuit</a>
+    <a class="btn" href="https://github.com/cubixoBG/Ingenyx">GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section class="band" style="padding-top:12px">
+  <div class="wrap hero">
+    <div>
+      <h1>Apprendre l'ingénierie en swipant.</h1>
+      <p class="lead">Un flux sans fin de cartes courtes : une notion avec son schéma, puis un défi pour la mettre en pratique. IA, robotique, électronique, physique, informatique, aéronautique et les nouveautés de la recherche. De nouvelles cartes arrivent chaque nuit.</p>
+      <div class="ctas">
+        <a class="btn main" href="#comment">Comment ça marche</a>
+        <a class="btn" href="https://github.com/cubixoBG/Ingenyx">Voir le code</a>
+      </div>
+      <p class="live"><span class="dot off" id="dot"></span><span id="live">Recherche du dernier lot de cartes…</span></p>
+    </div>
+    <div class="phones" aria-label="Deux cartes de l'appli : une notion à lire et un défi">
+      <div class="phone back"><div class="screen" style="background:#120F1C">
+        <div class="bar">Pour toi</div>
+        <span class="chip" style="background:#2E1A4F;color:#D9BFFF">IA &amp; ML · défi</span>
+        <h3>Que fait un LLM à chaque étape ?</h3>
+        <div class="choice">Il recopie une phrase trouvée sur Internet</div>
+        <div class="choice good">Il choisit le prochain token parmi des probabilités</div>
+        <div class="choice">Il écrit toute la réponse d'un seul bloc</div>
+        <p class="src">Le modèle choisit un token, l'ajoute au texte, puis recommence.</p>
+      </div></div>
+      <div class="phone front"><div class="screen" style="background:#120F1C">
+        <div class="bar"><img src="favicon.svg" width="26" height="26" alt=""><span>Pour toi</span><span style="border:0;color:var(--muted);font-weight:500">7 thèmes</span></div>
+        <span class="chip" style="background:#2E1A4F;color:#D9BFFF">IA &amp; ML · à lire</span>
+        <h3>Comment un LLM écrit</h3>
+        <p>Il donne une probabilité à chaque mot (token) possible, en choisit un, l'ajoute au texte… et recommence.</p>
+        <p style="font-size:13px">« Le chat dort sur le… »</p>
+        <div class="bars">
+          <div><span>canapé</span><i style="width:100%"></i><b>42 %</b></div>
+          <div><span>lit</span><i style="width:74%"></i><b>31 %</b></div>
+          <div><span>tapis</span><i style="width:29%"></i><b>12 %</b></div>
+          <div><span>toit</span><i style="width:17%"></i><b>7 %</b></div>
+        </div>
+        <p class="src">Chiffres d'illustration · Vaswani et al., 2017</p>
+        <span class="ok">J'ai compris</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="comment">
+  <div class="wrap">
+    <h2>Lire, essayer, revenir demain</h2>
+    <div class="steps">
+      <article class="step">
+        <div class="mini" style="background:#11140B">
+          <div class="formula">U = R × I</div>
+          <div class="legend"><span>U : tension, en volts ≈ pression de l'eau</span><span>R : résistance ≈ tuyau étroit</span><span>I : courant ≈ débit</span></div>
+        </div>
+        <div><h3>Une notion, un schéma</h3><p>Chaque carte tient sur un écran : deux ou trois phrases, un schéma ou une formule expliquée, une analogie et sa source.</p></div>
+      </article>
+      <article class="step">
+        <div class="mini" style="background:#0C1218">
+          <div class="choice">101 en binaire vaut 3</div>
+          <div class="choice good">101 en binaire vaut 5</div>
+          <div class="choice">101 en binaire vaut 101</div>
+        </div>
+        <div><h3>Un défi juste après</h3><p>Un QCM sur ce que tu viens de lire, corrigé tout de suite avec l'explication. Bientôt des mini-jeux à manipuler, façon Brilliant.</p></div>
+      </article>
+      <article class="step">
+        <div class="mini" style="background:#160C12"><div class="stack"><div></div><div class="n" id="stackN">+42</div></div></div>
+        <div><h3>De nouvelles cartes chaque matin</h3><p>Le flux ne s'arrête jamais : chaque nuit, de nouvelles cartes de cours et d'actualité s'ajoutent, et l'appli les garde pour marcher hors ligne.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="themes">
+  <div class="wrap">
+    <h2>Sept thèmes, un parcours chacun</h2>
+    <div class="themes" id="themeList"></div>
+  </div>
+</section>
+
+<section class="band night" id="nuit">
+  <div class="wrap">
+    <h2>Chaque nuit à 3h, un nouveau lot</h2>
+    <div class="route">
+      <div class="stop"><span class="num">1</span><div><h3>Lire l'actualité</h3><p>Une vingtaine de sources fiables : arXiv, IEEE Spectrum, NASA, Nature, Quanta…</p></div></div>
+      <div class="stop"><span class="num">2</span><div><h3>Écrire</h3><p>Claude écrit 6 cartes par thème en suivant le parcours, sans refaire les anciennes.</p></div></div>
+      <div class="stop"><span class="num">3</span><div><h3>Vérifier</h3><p>Format, sources de la liste blanche, et pour l'actualité une phrase tirée de l'article.</p></div></div>
+      <div class="stop"><span class="num">4</span><div><h3>Ton téléphone</h3><p>L'appli télécharge le lot à l'ouverture et prévient si des cartes manquent.</p></div></div>
+    </div>
+    <div class="lots">
+      <div><h3>Les derniers lots</h3><p class="note">En lime, les cartes publiées. En hachures, celles qui n'ont pas pu être écrites, par exemple quand le quota Claude est dépassé.</p></div>
+      <div class="rows" id="rows"><p class="empty">Chargement…</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap close">
+    <div><h2>Un projet personnel, ouvert</h2><p>Ingenyx est une appli Expo (React Native) faite pour un seul utilisateur. Le code, les décisions et les consignes de génération sont publics.</p></div>
+    <a class="btn main" href="https://github.com/cubixoBG/Ingenyx">Voir le dépôt GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap"><span>Ingenyx · apprendre l'ingénierie en swipant</span><a href="https://github.com/cubixoBG/Ingenyx">github.com/cubixoBG/Ingenyx</a></div>
+</footer>
+
+<script>
+{
+  const themes = [
+    ['IA & ML', '#2E1A4F', '#D9BFFF', 'Neurone artificiel, fonction de coût, descente de gradient, réseaux de neurones, rétropropagation, transformers, LLM.'],
+    ['Robotique', '#3A2A12', '#FFD08A', 'Capteurs, actionneurs et moteurs, boucle ouverte et fermée, PID, cinématique, navigation.'],
+    ['Électronique', '#3A4410', '#E4FF8A', 'Tension, courant, résistance, loi d\'Ohm, lois de Kirchhoff, condensateur, transistor, microcontrôleur.'],
+    ['Physique', '#12303A', '#9FE8FF', 'Grandeurs et unités, mécanique, forces et énergie, ondes et signaux, électromagnétisme.'],
+    ['Informatique', '#12283A', '#9FD4FF', 'Binaire, algorithmes et complexité, structures de données, systèmes et réseaux.'],
+    ['Aéronautique', '#1A2B45', '#A8C8FF', 'Les quatre forces en vol, portance, traînée, stabilité et commandes, moteurs, navigation.'],
+    ['Nouvelles techno', '#3A1A2E', '#FFB3DE', 'Les nouveautés de la recherche et de l\'industrie, expliquées simplement et reliées aux bases.'],
+  ];
+  document.getElementById('themeList').innerHTML = themes.map(([n, bg, fg, d]) => `<div class="theme" style="background:${bg};color:${fg}"><h3>${n.replace('&', '&amp;')}</h3><p>${d}</p></div>`).join('');
+
+  const fr = (d) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+  const rows = document.getElementById('rows');
+  const live = document.getElementById('live');
+  fetch('index.json', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .then((index) => {
+      const lots = (Array.isArray(index?.lots) ? index.lots : []).filter((l) => typeof l?.date === 'string').slice(0, 7);
+      if (!lots.length) {
+        live.textContent = 'Le premier lot de cartes arrive cette nuit.';
+        rows.innerHTML = '<p class="empty">Aucun lot pour l\'instant : le premier arrive cette nuit.</p>';
+        return;
+      }
+      const max = Math.max(...lots.map((l) => (+l.cartes || 0) + (+l.manquantes || 0)), 1);
+      const d = lots[0];
+      document.getElementById('dot').classList.remove('off');
+      live.textContent = `Dernier lot : ${fr(d.date)}, ${+d.cartes || 0} cartes`;
+      document.getElementById('stackN').textContent = `+${+d.cartes || 0}`;
+      rows.innerHTML = '';
+      for (const l of lots) {
+        const c = +l.cartes || 0, m = +l.manquantes || 0;
+        const row = document.createElement('div');
+        row.className = 'row';
+        row.innerHTML = `<span></span><div class="track"><span class="c" style="width:${(c / max) * 100}%"></span><span class="m" style="width:${(m / max) * 100}%"></span></div><span class="v"></span>`;
+        row.children[0].textContent = new Date(l.date + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+        row.children[2].textContent = m ? `${c} cartes, ${m} manquantes` : `${c} cartes`;
+        rows.append(row);
+      }
+    })
+    .catch(() => {
+      live.textContent = 'Lots de cartes injoignables pour le moment.';
+      rows.innerHTML = '<p class="empty">Impossible de lire les derniers lots pour le moment.</p>';
+    });
+}
+</script>
+</body>
+</html>
