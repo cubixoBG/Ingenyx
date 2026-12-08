@@ -6,7 +6,13 @@
       "La fonction de coût",
       "Défi : le but de l'entraînement",
       "ReLU, l'activation simple",
-      "Défi : ReLU"
+      "Défi : ReLU",
+      "La descente de gradient",
+      "Défi : le signe du gradient",
+      "Un pas ni trop court ni trop long",
+      "Défi : le coût s'envole",
+      "Un réseau en couches",
+      "Défi : sans activation"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -14,7 +20,13 @@
       "Couple et courant",
       "Défi : doubler le courant",
       "Le réducteur",
-      "Défi : réducteur"
+      "Défi : réducteur",
+      "Boucle ouverte, boucle fermée",
+      "Défi : une charge imprévue",
+      "Le correcteur proportionnel",
+      "Défi : deux fois plus d'erreur",
+      "Le PID, trois termes",
+      "Défi : l'écart qui reste"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -22,7 +34,13 @@
       "La puissance électrique",
       "Défi : puissance d'une lampe",
       "Résistances en série",
-      "Défi : en série"
+      "Défi : en série",
+      "Résistances en parallèle",
+      "Défi : en parallèle",
+      "La loi des nœuds",
+      "Défi : un nœud",
+      "La loi des mailles",
+      "Défi : le partage de tension"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -30,7 +48,13 @@
       "Force, masse, accélération",
       "Défi : deux fois plus lourd",
       "L'énergie de la hauteur",
-      "Défi : monter une charge"
+      "Défi : monter une charge",
+      "L'énergie du mouvement",
+      "Défi : deux fois plus vite",
+      "L'énergie se conserve",
+      "Défi : la chute",
+      "La puissance, de l'énergie par seconde",
+      "Défi : deux moteurs"
     ],
     "informatique": [
       "Bits et octets",
@@ -38,7 +62,13 @@
       "La recherche dichotomique",
       "Défi : la condition",
       "Quand n² explose",
-      "Défi : doubler les données"
+      "Défi : doubler les données",
+      "Le tri fusion",
+      "Défi : couper en deux",
+      "Le tableau, accès direct",
+      "Défi : insérer au début",
+      "La liste chaînée",
+      "Défi : tableau ou liste ?"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -46,7 +76,13 @@
       "L'angle d'incidence",
       "Défi : trop cabré",
       "L'équation de la traînée",
-      "Défi : en altitude"
+      "Défi : en altitude",
+      "La finesse",
+      "Défi : planer loin",
+      "La traînée induite",
+      "Défi : ailes de planeur",
+      "Trois gouvernes, trois axes",
+      "Défi : incliner les ailes"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -54,7 +90,13 @@
       "Souple au milieu, rigide au bout",
       "Défi : un seul arbre",
       "Un micro-onduleur sans gros condensateur",
-      "Défi : tuiles spatiales"
+      "Défi : tuiles spatiales",
+      "Des exercices de plus en plus durs",
+      "Défi : où le robot échoue-t-il ?",
+      "Deux imprimantes 3D en une",
+      "Défi : le verger virtuel",
+      "Lisser pour résister aux attaques",
+      "Défi : les premières images de Roman"
     ]
   },
   "liens": [
@@ -63,6 +105,12 @@
     "https://arxiv.org/abs/2612.08041",
     "https://arxiv.org/abs/2612.07990",
     "https://arxiv.org/abs/2612.08224",
-    "https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-for-free-flying-demo-of-self-assembling-tiles/"
+    "https://aerospaceamerica.aiaa.org/rendezvous-robotics-prepares-for-free-flying-demo-of-self-assembling-tiles/",
+    "https://arxiv.org/abs/2612.07991",
+    "https://arxiv.org/abs/2612.08005",
+    "https://arxiv.org/abs/2612.08031",
+    "https://arxiv.org/abs/2612.08042",
+    "https://arxiv.org/abs/2612.08044",
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
   ]
 }

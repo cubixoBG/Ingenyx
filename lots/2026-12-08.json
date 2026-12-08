@@ -1001,5 +1001,953 @@
     ],
     "answer": 0,
     "explanation": "Un engin spatial doit tenir dans la coiffe de sa fusée. L'idée : lancer des tuiles qui s'assemblent ensuite, plutôt qu'une grande structure d'un bloc."
+  },
+  {
+    "id": "2026-12-08-1138-ia-1",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "descente-gradient",
+    "title": "La descente de gradient",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Optimisation",
+    "kind": "lecture",
+    "body": "Pour faire baisser la fonction de coût, on calcule son gradient : la direction où elle augmente le plus vite. On fait un petit pas dans le sens opposé, d'une taille fixée par le taux d'apprentissage (learning rate), et on recommence.",
+    "diagram": {
+      "type": "formule",
+      "expression": "w ← w − η · ∂J/∂w",
+      "legend": [
+        {
+          "symbol": "w",
+          "meaning": "un poids du modèle"
+        },
+        {
+          "symbol": "η",
+          "meaning": "le taux d'apprentissage"
+        },
+        {
+          "symbol": "∂J/∂w",
+          "meaning": "le gradient du coût par rapport à ce poids"
+        }
+      ]
+    },
+    "analogy": "Comme descendre une colline dans le brouillard : on tâte la pente sous ses pieds et on avance vers le bas."
+  },
+  {
+    "id": "2026-12-08-1138-robotique-1",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "boucle-fermee",
+    "title": "Boucle ouverte, boucle fermée",
+    "source": "Lynch & Park, Modern Robotics, chap. 11 Robot Control",
+    "kind": "lecture",
+    "body": "En boucle ouverte (open loop), le contrôleur envoie une commande sans vérifier le résultat. En boucle fermée (closed loop), un capteur mesure la sortie et le contrôleur corrige à partir de l'erreur : l'écart entre la consigne et la mesure.",
+    "diagram": {
+      "type": "formule",
+      "expression": "e(t) = r(t) − y(t)",
+      "legend": [
+        {
+          "symbol": "e",
+          "meaning": "l'erreur"
+        },
+        {
+          "symbol": "r",
+          "meaning": "la consigne (reference)"
+        },
+        {
+          "symbol": "y",
+          "meaning": "la sortie mesurée par le capteur"
+        }
+      ]
+    },
+    "analogy": "Comme conduire les yeux fermés en suivant un plan, ou les yeux ouverts en corrigeant sa trajectoire."
+  },
+  {
+    "id": "2026-12-08-1138-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistances-parallele",
+    "title": "Résistances en parallèle",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "En parallèle, chaque résistance reçoit la même tension et le courant se partage entre les branches. La résistance équivalente est plus petite que la plus petite d'entre elles : on offre plus de chemins au courant.",
+    "diagram": {
+      "type": "formule",
+      "expression": "1/R_eq = 1/R₁ + 1/R₂",
+      "legend": [
+        {
+          "symbol": "R_eq",
+          "meaning": "la résistance équivalente (Ω)"
+        },
+        {
+          "symbol": "R₁, R₂",
+          "meaning": "les résistances en parallèle (Ω)"
+        }
+      ]
+    },
+    "analogy": "Comme ouvrir une deuxième caisse au supermarché : la file avance plus vite."
+  },
+  {
+    "id": "2026-12-08-1138-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-cinetique",
+    "title": "L'énergie du mouvement",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Un objet en mouvement possède une énergie cinétique (kinetic energy) proportionnelle à sa masse et au carré de sa vitesse. Doubler la vitesse multiplie donc cette énergie par quatre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Ec = ½ · m · v²",
+      "legend": [
+        {
+          "symbol": "Ec",
+          "meaning": "l'énergie cinétique (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "la masse (kg)"
+        },
+        {
+          "symbol": "v",
+          "meaning": "la vitesse (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-fusion",
+    "title": "Le tri fusion",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 2",
+    "kind": "lecture",
+    "body": "Le tri fusion (merge sort) coupe la liste en deux, trie chaque moitié de la même façon, puis fusionne les deux moitiés triées. Son temps croît comme n log n : sur de grandes listes, c'est bien moins que n².",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(n) = O(n log n)",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "le nombre d'éléments à trier"
+        },
+        {
+          "symbol": "log n",
+          "meaning": "le nombre de découpages en deux"
+        },
+        {
+          "symbol": "O",
+          "meaning": "l'ordre de grandeur du temps"
+        }
+      ]
+    },
+    "analogy": "Comme trier un paquet de copies à deux : chacun trie sa moitié, puis on fusionne les deux piles."
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "finesse",
+    "title": "La finesse",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "lecture",
+    "body": "La finesse (lift-to-drag ratio) est le rapport entre la portance et la traînée. Moteur coupé, en air calme, un planeur de finesse 10 parcourt environ 10 mètres vers l'avant pour chaque mètre d'altitude perdu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f = L / D",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "la finesse"
+        },
+        {
+          "symbol": "L",
+          "meaning": "la portance (lift)"
+        },
+        {
+          "symbol": "D",
+          "meaning": "la traînée (drag)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-curriculum",
+    "title": "Des exercices de plus en plus durs",
+    "source": "arXiv cs.LG, « Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models » (https://arxiv.org/abs/2612.08005) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Au début d'un ajustement par renforcement (reinforcement learning) sur des problèmes durs, un LLM réussit rarement : la récompense est trop rare pour apprendre. Ici, on commence par des exemples faciles et on augmente la difficulté selon la précision atteinte.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Réussite au premier essai (pass@1) sur le jeu de calcul Countdown, en % :",
+      "items": [
+        {
+          "label": "Questions moyennes",
+          "value": 44.7
+        },
+        {
+          "label": "Questions difficiles",
+          "value": 51.2
+        }
+      ],
+      "caption": "Meilleurs résultats rapportés (« jusqu'à ») par la méthode combinée."
+    }
+  },
+  {
+    "id": "2026-12-08-1138-ia-2",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "descente-gradient",
+    "title": "Défi : le signe du gradient",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "Le gradient du coût par rapport à un poids est positif. Que fait la descente de gradient sur ce poids ?",
+    "choices": [
+      "Elle l'augmente",
+      "Elle le diminue",
+      "Elle ne le change pas",
+      "Elle le remet à zéro"
+    ],
+    "answer": 1,
+    "explanation": "On avance dans le sens opposé au gradient : s'il est positif, augmenter le poids ferait monter le coût, donc on le diminue."
+  },
+  {
+    "id": "2026-12-08-1138-robotique-2",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "boucle-fermee",
+    "title": "Défi : une charge imprévue",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Un bras robotique soulève une charge plus lourde que prévu et se retrouve plus bas que la position voulue. Quel type de commande peut s'en rendre compte et corriger ?",
+    "choices": [
+      "La boucle ouverte",
+      "La boucle fermée",
+      "Aucune des deux"
+    ],
+    "answer": 1,
+    "explanation": "Seule la boucle fermée mesure la position réelle : elle voit l'erreur entre consigne et mesure et agit pour la réduire."
+  },
+  {
+    "id": "2026-12-08-1138-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistances-parallele",
+    "title": "Défi : en parallèle",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "On branche deux résistances de 100 Ω en parallèle. Quelle est la résistance équivalente ?",
+    "choices": [
+      "50 Ω",
+      "100 Ω",
+      "200 Ω",
+      "0 Ω"
+    ],
+    "answer": 0,
+    "explanation": "1/R_eq = 1/100 + 1/100 = 2/100, donc R_eq = 50 Ω : deux chemins identiques divisent la résistance par deux."
+  },
+  {
+    "id": "2026-12-08-1138-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "energie-cinetique",
+    "title": "Défi : deux fois plus vite",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Une voiture passe de 50 km/h à 100 km/h. Par combien son énergie cinétique est-elle multipliée ?",
+    "choices": [
+      "Par 2",
+      "Par 4",
+      "Par 8",
+      "Elle ne change pas"
+    ],
+    "answer": 1,
+    "explanation": "L'énergie cinétique dépend du carré de la vitesse : 2² = 4."
+  },
+  {
+    "id": "2026-12-08-1138-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-fusion",
+    "title": "Défi : couper en deux",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Le tri fusion coupe une liste de 1 024 éléments en deux, puis chaque moitié en deux, et ainsi de suite. Combien de niveaux de découpage faut-il pour arriver à des listes d'un seul élément ?",
+    "choices": [
+      "10",
+      "32",
+      "512",
+      "1 024"
+    ],
+    "answer": 0,
+    "explanation": "1 024 = 2¹⁰ : il faut 10 divisions par deux. C'est le log₂ n de la formule n log n."
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "finesse",
+    "title": "Défi : planer loin",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Un planeur de finesse 40 vole à 1 000 m d'altitude, en air calme et sans ascendance. Quelle distance peut-il parcourir environ avant de toucher le sol ?",
+    "choices": [
+      "1 km",
+      "4 km",
+      "40 km",
+      "400 km"
+    ],
+    "answer": 2,
+    "explanation": "Avec une finesse de 40, chaque mètre perdu donne environ 40 m d'avancée : 1 000 m × 40 = 40 km."
+  },
+  {
+    "id": "2026-12-08-1138-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "clonage-comportement",
+    "title": "Défi : où le robot échoue-t-il ?",
+    "source": "arXiv cs.RO, « Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation » (https://arxiv.org/abs/2612.08042) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "PhaseDiag évalue des robots entraînés par clonage de comportement (behavior cloning). Qu'apporte son évaluation étape par étape par rapport au seul taux de réussite ?",
+    "choices": [
+      "Savoir à quelle étape de la tâche le robot échoue",
+      "Entraîner le robot deux fois plus vite",
+      "Se passer de démonstrations"
+    ],
+    "answer": 0,
+    "explanation": "Un taux de réussite global ne dit ni où ni comment le robot échoue. En évaluant chaque étape, PhaseDiag a aussi montré qu'entraîner plus longtemps n'améliore pas toutes les mesures."
+  },
+  {
+    "id": "2026-12-08-1138-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "taux-apprentissage",
+    "title": "Un pas ni trop court ni trop long",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "lecture",
+    "body": "Avec un taux d'apprentissage trop petit, l'entraînement avance très lentement. Trop grand, les pas enjambent le minimum : le coût oscille, voire diverge. C'est un hyperparamètre (hyperparameter) : on le choisit au lieu de l'apprendre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "pas = η × gradient",
+      "legend": [
+        {
+          "symbol": "η",
+          "meaning": "le taux d'apprentissage, choisi à l'avance"
+        },
+        {
+          "symbol": "pas",
+          "meaning": "la correction appliquée au poids à chaque itération"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "correcteur-proportionnel",
+    "title": "Le correcteur proportionnel",
+    "source": "Lynch & Park, Modern Robotics, chap. 11 Robot Control",
+    "kind": "lecture",
+    "body": "Le correcteur proportionnel (P) envoie une commande proportionnelle à l'erreur : grosse erreur, grosse correction. Le gain Kp règle sa vigueur : trop faible, la réponse est lente ; trop fort, le système peut dépasser la consigne et osciller.",
+    "diagram": {
+      "type": "formule",
+      "expression": "u = Kp · e",
+      "legend": [
+        {
+          "symbol": "u",
+          "meaning": "la commande envoyée au moteur"
+        },
+        {
+          "symbol": "Kp",
+          "meaning": "le gain proportionnel"
+        },
+        {
+          "symbol": "e",
+          "meaning": "l'erreur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "loi-des-noeuds",
+    "title": "La loi des nœuds",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Première loi de Kirchhoff (Kirchhoff's current law) : en un nœud du circuit, la somme des courants qui entrent égale la somme des courants qui sortent. Les charges ne s'accumulent pas dans un fil.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Σ I_entrants = Σ I_sortants",
+      "legend": [
+        {
+          "symbol": "I_entrants",
+          "meaning": "les courants qui arrivent au nœud (A)"
+        },
+        {
+          "symbol": "I_sortants",
+          "meaning": "les courants qui en repartent (A)"
+        }
+      ]
+    },
+    "analogy": "Comme un carrefour de tuyaux : toute l'eau qui arrive doit repartir."
+  },
+  {
+    "id": "2026-12-08-1138-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "conservation-energie",
+    "title": "L'énergie se conserve",
+    "source": "The Feynman Lectures on Physics, vol. I, chap. 4",
+    "kind": "lecture",
+    "body": "Sans frottement, l'énergie mécanique d'un objet reste constante : ce qu'il perd en énergie potentielle en tombant, il le gagne en énergie cinétique. Avec des frottements, une partie se transforme en chaleur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Em = Ec + Ep = constante",
+      "legend": [
+        {
+          "symbol": "Em",
+          "meaning": "l'énergie mécanique"
+        },
+        {
+          "symbol": "Ec",
+          "meaning": "l'énergie cinétique, liée à la vitesse"
+        },
+        {
+          "symbol": "Ep",
+          "meaning": "l'énergie potentielle, liée à la hauteur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "tableau",
+    "title": "Le tableau, accès direct",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 10",
+    "kind": "lecture",
+    "body": "Un tableau (array) range ses éléments côte à côte en mémoire. Connaissant l'adresse du début et la taille d'un élément, on calcule directement l'adresse du i-ème : l'accès prend un temps constant, O(1), quelle que soit la longueur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "adresse(i) = début + i × taille",
+      "legend": [
+        {
+          "symbol": "début",
+          "meaning": "l'adresse du premier élément"
+        },
+        {
+          "symbol": "i",
+          "meaning": "l'indice, en partant de 0"
+        },
+        {
+          "symbol": "taille",
+          "meaning": "la place d'un élément en mémoire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "trainee-induite",
+    "title": "La traînée induite",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "lecture",
+    "body": "Produire de la portance crée des tourbillons en bout d'aile (wingtip vortices), à l'origine d'une traînée dite induite (induced drag). Son coefficient croît avec le carré du coefficient de portance et baisse quand l'aile est plus allongée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "C_Di = C_L² / (π · e · AR)",
+      "legend": [
+        {
+          "symbol": "C_Di",
+          "meaning": "le coefficient de traînée induite"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "le coefficient de portance"
+        },
+        {
+          "symbol": "AR",
+          "meaning": "l'allongement (aspect ratio) : envergure² / surface"
+        },
+        {
+          "symbol": "e",
+          "meaning": "le facteur d'efficacité de l'aile, inférieur à 1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "fabrication-additive",
+    "title": "Deux imprimantes 3D en une",
+    "source": "arXiv cs.RO, « Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics » (https://arxiv.org/abs/2612.08031) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Cette fabrication additive (additive manufacturing) combine deux procédés : l'impression LCD construit vite la structure 3D, rigide, élastique ou en hydrogel, puis un jet d'aérosol (aerosol jet printing) y dépose des pistes conductrices et des canaux fins.",
+    "diagram": {
+      "type": "formule",
+      "expression": "CAM = LCD + AJP",
+      "legend": [
+        {
+          "symbol": "LCD",
+          "meaning": "impression qui bâtit rapidement la matrice 3D"
+        },
+        {
+          "symbol": "AJP",
+          "meaning": "jet d'aérosol qui dépose localement des motifs fins, conducteurs ou sacrificiels"
+        },
+        {
+          "symbol": "15 µm",
+          "meaning": "largeur des canaux microfluidiques les plus étroits obtenus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "taux-apprentissage",
+    "title": "Défi : le coût s'envole",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "Pendant l'entraînement, le coût augmente à chaque itération au lieu de baisser. Quelle cause est la plus probable ?",
+    "choices": [
+      "Un taux d'apprentissage trop grand",
+      "Un taux d'apprentissage trop petit",
+      "L'activation ReLU"
+    ],
+    "answer": 0,
+    "explanation": "Des pas trop grands enjambent le minimum et peuvent faire diverger le coût. Un taux trop petit ralentit la baisse mais ne la transforme pas en hausse."
+  },
+  {
+    "id": "2026-12-08-1138-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "correcteur-proportionnel",
+    "title": "Défi : deux fois plus d'erreur",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Avec un correcteur proportionnel de gain fixe, l'erreur passe de 5° à 10°. Que devient la commande ?",
+    "choices": [
+      "Elle double",
+      "Elle reste identique",
+      "Elle est divisée par deux",
+      "Elle quadruple"
+    ],
+    "answer": 0,
+    "explanation": "La commande vaut Kp × e : à gain fixe, doubler l'erreur double la commande."
+  },
+  {
+    "id": "2026-12-08-1138-electronique-4",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "loi-des-noeuds",
+    "title": "Défi : un nœud",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "Un courant de 3 A arrive à un nœud d'où partent deux branches. La première emporte 1 A. Combien passe dans la seconde ?",
+    "choices": [
+      "1 A",
+      "2 A",
+      "3 A",
+      "4 A"
+    ],
+    "answer": 1,
+    "explanation": "Tout ce qui entre doit sortir : 3 A = 1 A + 2 A."
+  },
+  {
+    "id": "2026-12-08-1138-physique-4",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "conservation-energie",
+    "title": "Défi : la chute",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Une balle lâchée, sans frottement, perd 20 J d'énergie potentielle en tombant. Combien d'énergie cinétique a-t-elle gagné ?",
+    "choices": [
+      "20 J",
+      "10 J",
+      "40 J",
+      "0 J"
+    ],
+    "answer": 0,
+    "explanation": "L'énergie mécanique est conservée : les 20 J perdus en énergie potentielle se retrouvent en énergie cinétique."
+  },
+  {
+    "id": "2026-12-08-1138-informatique-4",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "tableau",
+    "title": "Défi : insérer au début",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "On veut insérer un élément au tout début d'un tableau qui en contient déjà n. Que faut-il faire ?",
+    "choices": [
+      "Décaler les n éléments d'une case",
+      "Rien : l'insertion est instantanée",
+      "Trier tout le tableau"
+    ],
+    "answer": 0,
+    "explanation": "Les éléments sont côte à côte : pour libérer la première case, il faut tous les décaler, ce qui coûte O(n)."
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "trainee-induite",
+    "title": "Défi : ailes de planeur",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "defi",
+    "question": "Pourquoi les planeurs ont-ils des ailes très longues et étroites ?",
+    "choices": [
+      "Ce grand allongement réduit la traînée induite",
+      "Pour emporter plus de carburant",
+      "Pour augmenter la traînée et ralentir"
+    ],
+    "answer": 0,
+    "explanation": "La traînée induite baisse quand l'allongement AR augmente. Moins de traînée, c'est une meilleure finesse, essentielle pour planer loin."
+  },
+  {
+    "id": "2026-12-08-1138-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "simulation-robotique",
+    "title": "Défi : le verger virtuel",
+    "source": "arXiv cs.RO, « OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards » (https://arxiv.org/abs/2612.08044) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "OrchardWorld-Sim entraîne un modèle pour robot cueilleur de pommes dans des vergers simulés. Pourquoi ne pas tout apprendre dans de vrais vergers ?",
+    "choices": [
+      "Y collecter des données est coûteux, saisonnier et difficile à reproduire sans risque",
+      "Les robots ne savent pas détecter de vraies pommes",
+      "La simulation rend les pommes plus faciles à cueillir"
+    ],
+    "answer": 0,
+    "explanation": "Les données d'interaction réelles sont chères et ne s'obtiennent qu'à la saison. En simulation, les auteurs ont rassemblé 20 394 décisions sur 4 880 arbres générés aléatoirement."
+  },
+  {
+    "id": "2026-12-08-1138-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "perceptron-multicouche",
+    "title": "Un réseau en couches",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Perceptrons multicouches",
+    "kind": "lecture",
+    "body": "Un perceptron multicouche (multilayer perceptron) empile des couches de neurones : chacune reçoit les sorties de la précédente. Entre deux couches, une activation non linéaire est indispensable, sinon l'empilement reviendrait à une seule couche linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "h = σ(W₁x + b₁) ; y = W₂h + b₂",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "les entrées"
+        },
+        {
+          "symbol": "W₁, W₂",
+          "meaning": "les matrices de poids des deux couches"
+        },
+        {
+          "symbol": "b₁, b₂",
+          "meaning": "les biais"
+        },
+        {
+          "symbol": "σ",
+          "meaning": "l'activation non linéaire, par exemple ReLU"
+        },
+        {
+          "symbol": "h",
+          "meaning": "la couche cachée (hidden layer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "pid",
+    "title": "Le PID, trois termes",
+    "source": "Lynch & Park, Modern Robotics, chap. 11 Robot Control",
+    "kind": "lecture",
+    "body": "Le PID ajoute deux termes au proportionnel. L'intégral cumule l'erreur passée pour effacer un écart qui persiste. Le dérivé réagit à la vitesse de variation de l'erreur, ce qui amortit les oscillations. Chaque terme a son propre gain.",
+    "diagram": {
+      "type": "formule",
+      "expression": "u = Kp·e + Ki·∫e dt + Kd·de/dt",
+      "legend": [
+        {
+          "symbol": "Kp",
+          "meaning": "gain proportionnel : l'erreur actuelle"
+        },
+        {
+          "symbol": "Ki",
+          "meaning": "gain intégral : l'erreur accumulée"
+        },
+        {
+          "symbol": "Kd",
+          "meaning": "gain dérivé : la variation de l'erreur"
+        },
+        {
+          "symbol": "u",
+          "meaning": "la commande"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "loi-des-mailles",
+    "title": "La loi des mailles",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Seconde loi de Kirchhoff (Kirchhoff's voltage law) : le long d'une boucle fermée du circuit, la somme des tensions vaut zéro. La tension fournie par la source se répartit donc entre les composants de la boucle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Σ U = 0",
+      "legend": [
+        {
+          "symbol": "U",
+          "meaning": "chaque tension rencontrée en parcourant la boucle, comptée avec son signe (V)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "puissance",
+    "title": "La puissance, de l'énergie par seconde",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "La puissance (power) mesure la vitesse à laquelle on transfère de l'énergie. Un watt vaut un joule par seconde. Monter la même charge deux fois plus vite demande la même énergie, mais deux fois plus de puissance.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = E / t",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "la puissance (W)"
+        },
+        {
+          "symbol": "E",
+          "meaning": "l'énergie transférée (J)"
+        },
+        {
+          "symbol": "t",
+          "meaning": "la durée (s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "liste-chainee",
+    "title": "La liste chaînée",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 10",
+    "kind": "lecture",
+    "body": "Dans une liste chaînée (linked list), chaque élément garde l'adresse du suivant. Insérer en tête ne demande que de changer un lien : O(1). En revanche, pour atteindre le i-ème élément, il faut suivre i liens un par un : O(i).",
+    "diagram": {
+      "type": "formule",
+      "expression": "accès au i-ème = O(i) ; insertion en tête = O(1)",
+      "legend": [
+        {
+          "symbol": "i",
+          "meaning": "la position de l'élément cherché"
+        },
+        {
+          "symbol": "O(1)",
+          "meaning": "un temps constant"
+        }
+      ]
+    },
+    "analogy": "Comme une chasse au trésor : chaque indice mène au suivant, impossible de sauter directement au dixième."
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "gouvernes",
+    "title": "Trois gouvernes, trois axes",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 6",
+    "kind": "lecture",
+    "body": "Les gouvernes (control surfaces) font tourner l'avion autour de trois axes passant par son centre de gravité : les ailerons commandent le roulis (roll), la gouverne de profondeur le tangage (pitch), la gouverne de direction le lacet (yaw).",
+    "diagram": {
+      "type": "formule",
+      "expression": "ailerons → roulis ; profondeur → tangage ; direction → lacet",
+      "legend": [
+        {
+          "symbol": "roulis",
+          "meaning": "rotation autour de l'axe longitudinal, du nez à la queue"
+        },
+        {
+          "symbol": "tangage",
+          "meaning": "rotation autour de l'axe latéral, d'une aile à l'autre"
+        },
+        {
+          "symbol": "lacet",
+          "meaning": "rotation autour de l'axe vertical"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "attaque-adverse",
+    "title": "Lisser pour résister aux attaques",
+    "source": "arXiv cs.LG, « Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks » (https://arxiv.org/abs/2612.07991) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Une attaque adverse (adversarial attack) modifie légèrement les données d'entrée pour tromper un classifieur. Le lissage aléatoire (randomized smoothing) offre une défense certifiable, mais augmente les faux positifs. Cette variante adaptative les réduit nettement.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Ce que couvre l'évaluation (en nombre) :",
+      "items": [
+        {
+          "label": "Attaques testées",
+          "value": 8
+        },
+        {
+          "label": "Classifieurs",
+          "value": 2
+        },
+        {
+          "label": "Jeux de données",
+          "value": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-1138-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "perceptron-multicouche",
+    "title": "Défi : sans activation",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "On empile trois couches linéaires sans aucune fonction d'activation. À quoi ce réseau est-il équivalent ?",
+    "choices": [
+      "À une seule couche linéaire",
+      "À un réseau trois fois plus expressif",
+      "À un réseau qui ne peut rien apprendre"
+    ],
+    "answer": 0,
+    "explanation": "Composer des fonctions linéaires donne encore une fonction linéaire : sans activation non linéaire entre elles, les couches supplémentaires n'ajoutent aucune capacité."
+  },
+  {
+    "id": "2026-12-08-1138-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "pid",
+    "title": "Défi : l'écart qui reste",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Un moteur commandé par un correcteur P seul s'arrête toujours un peu avant la consigne. Quel terme ajouter pour supprimer cet écart permanent ?",
+    "choices": [
+      "Le terme intégral",
+      "Le terme dérivé",
+      "Aucun : il suffit de baisser Kp"
+    ],
+    "answer": 0,
+    "explanation": "Le terme intégral cumule l'erreur tant qu'elle persiste : la commande grandit jusqu'à ce que l'écart disparaisse. Le dérivé, lui, amortit mais ne corrige pas un écart constant."
+  },
+  {
+    "id": "2026-12-08-1138-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "loi-des-mailles",
+    "title": "Défi : le partage de tension",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "Une pile de 9 V alimente deux résistances en série. On mesure 6 V aux bornes de la première. Combien aux bornes de la seconde ?",
+    "choices": [
+      "3 V",
+      "6 V",
+      "9 V",
+      "15 V"
+    ],
+    "answer": 0,
+    "explanation": "D'après la loi des mailles, les 9 V de la pile se répartissent entre les deux résistances : 9 − 6 = 3 V."
+  },
+  {
+    "id": "2026-12-08-1138-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "puissance",
+    "title": "Défi : deux moteurs",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Deux moteurs montent la même charge à la même hauteur. Le premier met 10 s, le second 5 s. Que peut-on dire ?",
+    "choices": [
+      "Le second fournit deux fois plus de puissance",
+      "Le second fournit deux fois plus d'énergie",
+      "Les deux ont la même puissance"
+    ],
+    "answer": 0,
+    "explanation": "L'énergie nécessaire est la même (même charge, même hauteur). Le second la fournit en deux fois moins de temps : P = E / t est donc doublée."
+  },
+  {
+    "id": "2026-12-08-1138-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "liste-chainee",
+    "title": "Défi : tableau ou liste ?",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Un programme lit très souvent l'élément numéro 5 000 d'une grande collection, sans jamais en ajouter. Quelle structure choisir ?",
+    "choices": [
+      "Un tableau",
+      "Une liste chaînée"
+    ],
+    "answer": 0,
+    "explanation": "Le tableau accède à n'importe quel élément en O(1). La liste chaînée devrait suivre 5 000 liens à chaque lecture."
+  },
+  {
+    "id": "2026-12-08-1138-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "gouvernes",
+    "title": "Défi : incliner les ailes",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Le pilote veut incliner les ailes pour amorcer un virage. Quelle gouverne commande ce mouvement de roulis ?",
+    "choices": [
+      "Les ailerons",
+      "La gouverne de profondeur",
+      "La gouverne de direction"
+    ],
+    "answer": 0,
+    "explanation": "Les ailerons, au bord de fuite des ailes, braquent en sens opposés : une aile porte plus, l'autre moins, et l'avion s'incline."
+  },
+  {
+    "id": "2026-12-08-1138-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "telescope-spatial",
+    "title": "Défi : les premières images de Roman",
+    "source": "NASA, « NASA Releases First Images From Nancy Grace Roman Space Telescope » (https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)",
+    "kind": "defi",
+    "question": "Le télescope spatial Nancy Grace Roman a dévoilé ses premières images. À quoi serviront, à terme, les technologies qu'il met à l'épreuve ?",
+    "choices": [
+      "Photographier directement des planètes hors du système solaire",
+      "Prévoir la météo sur Terre",
+      "Communiquer avec des rovers sur Mars"
+    ],
+    "answer": 0,
+    "explanation": "Selon la NASA, ces sept premières vues montrent la capacité de Roman à cartographier rapidement le ciel en haute résolution et valident des technologies destinées à imager directement des exoplanètes."
   }
 ]
