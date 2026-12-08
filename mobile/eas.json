@@ -6,7 +6,10 @@
     "apk": {
       "distribution": "internal",
       "autoIncrement": true,
-      "android": { "buildType": "apk" }
+      "android": {
+        "buildType": "apk"
+      },
+      "channel": "apk"
     }
   }
 }
