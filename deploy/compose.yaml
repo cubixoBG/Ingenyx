@@ -1,4 +1,4 @@
-# Ingenyx sur le VPS (ADR 0013) : nginx sert en HTTPS les lots de cartes publiés par deploy/publier.sh.
+# Ingenyx sur le VPS (ADR 0013) : nginx sert en HTTPS la page d'accueil (site/) et les lots de cartes publiés par deploy/publier.sh.
 # Aucun port publié : seul le proxy de Coolify (Traefik) accède à nginx, par le réseau "coolify".
 name: ingenyx
 services:
@@ -6,7 +6,8 @@ services:
     image: nginx:1.29-alpine
     restart: unless-stopped
     volumes:
-      - ../data/public:/usr/share/nginx/html:ro
+      - ../data/public:/usr/share/nginx/lots:ro
+      - ../site:/usr/share/nginx/site:ro
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
     networks: [coolify]
     labels:
