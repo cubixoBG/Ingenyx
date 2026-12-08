@@ -17,4 +17,5 @@ Un fichier par décision : `NNNN-titre-court.md`. Une décision remplacée n'est
 | [0011](0011-flux-tiktok-x-brilliant.md) | Flux TikTok × Brilliant : cartes à lire et mini-jeux, en boucle | Acceptée |
 | [0012](0012-expo-react-native.md) | Appli en Expo (React Native) au lieu d'une PWA | Acceptée |
 | [0013](0013-generation-par-tache-planifiee.md) | Génération par une tâche planifiée Claude Code (abonnement) au lieu de l'API | Acceptée |
-| [0014](0014-mises-a-jour-de-l-apk.md) | Mises à jour de l'APK : version.json sur le VPS | Acceptée |
+| [0014](0014-mises-a-jour-de-l-apk.md) | Mises à jour de l'APK : version.json sur le VPS | Acceptée, complétée par 0015 |
+| [0015](0015-mises-a-jour-a-distance-eas-update.md) | Mises à jour du code à distance : EAS Update | Acceptée |

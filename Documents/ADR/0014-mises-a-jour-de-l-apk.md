@@ -1,7 +1,7 @@
 # 0014. Mises à jour de l'APK : version.json sur le VPS
 
 - **Date** : 2026-12-08
-- **Statut** : Acceptée (demandée par Morgan le 2026-12-08)
+- **Statut** : Acceptée (demandée par Morgan le 2026-12-08), complétée par 0015
 
 ## Contexte
 L'appli sera distribuée en APK Android, téléchargé depuis la page d'accueil (https://ingenyx.morgan-bonne.fr). Les cartes arrivent déjà sans mise à jour (lots du VPS, ADR 0008 et 0013), mais le code de l'appli resterait figé : une nouvelle version (par exemple les mini-jeux, phase 4) doit pouvoir être proposée.
