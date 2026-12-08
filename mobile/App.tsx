@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useState } from 'react';
-import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { verifierMiseAJour, type MiseAJour } from './src/appUpdate';
 import { loadCards } from './src/cards/loadCards';
@@ -9,6 +9,7 @@ import type { Theme } from './src/cards/schema';
 import starter from './src/cards/starter.json';
 import { Feed } from './src/components/Feed';
 import { ThemePicker } from './src/components/ThemePicker';
+import { UpdateScreen } from './src/components/UpdateScreen';
 import { TopBar } from './src/components/TopBar';
 import { loadThemes, saveThemes } from './src/feed/themePrefs';
 import { ALL_THEMES, filterByThemes, toggleTheme } from './src/feed/themes';
@@ -19,13 +20,15 @@ function Home() {
   const [lots, setLots] = useState<unknown[]>([]);
   const [alerte, setAlerte] = useState<string | null>(null);
   const [maj, setMaj] = useState<MiseAJour | null>(null);
+  const [majVue, setMajVue] = useState(false); // bandeau fermé avec « Plus tard »
+  const [pageMaj, setPageMaj] = useState(false);
   // Cartes des lots du VPS d'abord (les plus récentes), puis les cartes de départ.
   const { cards, rejected } = useMemo(() => loadCards([...lots, ...starter]), [lots]);
   if (__DEV__ && rejected.length) console.warn('Cartes rejetées :', rejected);
 
   useEffect(() => {
     lotsEnCache().then(setLots);
-    verifierMiseAJour().then(setMaj);
+    verifierMiseAJour().then((v) => setMaj(v.maj));
     synchroniserLots().then(async ({ change, alerte }) => {
       setAlerte(alerte);
       if (change) setLots(await lotsEnCache());
@@ -55,14 +58,14 @@ function Home() {
     <View style={styles.root}>
       {/* La clé remonte le flux quand la sélection ou les cartes changent, pour repartir de la première carte. */}
       <Feed key={`${selected.join(',')}-${visible.length}`} cards={visible} topInset={insets.top} />
-      <TopBar topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} />
+      <TopBar topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
       <View pointerEvents="box-none" style={[styles.bandeaux, { top: insets.top + 56 }]}>
-        {maj && (
+        {maj && !majVue && (
           <View style={[styles.alerte, styles.maj]}>
-            <Pressable accessibilityRole="link" accessibilityHint="Télécharge la nouvelle version" onPress={() => Linking.openURL(maj.apk)} style={styles.majTexte}>
-              <Text style={styles.alerteTexte}>Nouvelle version {maj.version} disponible{maj.notes ? ` : ${maj.notes}` : ''}. Touche pour télécharger l'APK.</Text>
+            <Pressable accessibilityRole="button" accessibilityHint="Ouvre la page des mises à jour" onPress={() => setPageMaj(true)} style={styles.majTexte}>
+              <Text style={styles.alerteTexte}>Nouvelle version {maj.version} disponible. Touche pour l'installer.</Text>
             </Pressable>
-            <Pressable accessibilityRole="button" onPress={() => setMaj(null)} hitSlop={8}>
+            <Pressable accessibilityRole="button" onPress={() => setMajVue(true)} hitSlop={8}>
               <Text style={styles.plusTard}>Plus tard</Text>
             </Pressable>
           </View>
@@ -73,6 +76,7 @@ function Home() {
           </Pressable>
         )}
       </View>
+      <UpdateScreen visible={pageMaj} onClose={() => setPageMaj(false)} onResultat={(v) => !v.erreur && setMaj(v.maj)} />
       <ThemePicker visible={pickerOpen} selected={selected} counts={counts} onToggle={onToggle} onClose={() => setPickerOpen(false)} />
       <StatusBar style="light" />
     </View>

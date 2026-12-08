@@ -26,11 +26,14 @@ export function miseAJourDisponible(distant: unknown, locale = VERSION): MiseAJo
   return { version: m.version, apk: m.apk, notes: typeof m.notes === 'string' ? m.notes : undefined };
 }
 
-export async function verifierMiseAJour(): Promise<MiseAJour | null> {
+export type Verification = { maj: MiseAJour | null; erreur: boolean };
+
+export async function verifierMiseAJour(): Promise<Verification> {
   try {
     const res = await fetch(`${LOTS_URL}/version.json`, { cache: 'no-store' });
-    return res.ok ? miseAJourDisponible(await res.json()) : null;
+    if (!res.ok) return { maj: null, erreur: true };
+    return { maj: miseAJourDisponible(await res.json()), erreur: false };
   } catch {
-    return null; // hors ligne : on réessaiera au prochain lancement
+    return { maj: null, erreur: true }; // hors ligne
   }
 }
