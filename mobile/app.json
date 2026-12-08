@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "fr.morganbonne.ingenyx",
       "adaptiveIcon": {
         "backgroundColor": "#D4FF3A",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -26,6 +27,12 @@
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#0E0F13"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bd9b0dcb-d8e1-4f3c-a366-911e15a63d3a"
+      }
+    },
+    "owner": "morganbo"
   }
 }
