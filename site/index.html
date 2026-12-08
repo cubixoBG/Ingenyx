@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ingenyx</title>
-<meta name="claude:search" content="Page d'accueil d'Ingenyx, une appli personnelle pour apprendre l'ingénierie en swipant des cartes courtes et des défis. Fond sombre, accents lime et violet, deux téléphones montrent de vraies cartes. Elle présente le fonctionnement, les sept thèmes et la génération nocturne des cartes, avec les derniers lots publiés.">
+<meta name="claude:search" content="Page d'accueil d'Ingenyx, une appli personnelle pour apprendre l'ingénierie en swipant des cartes courtes et des défis. Fond sombre, accents lime et violet, deux téléphones montrent de vraies cartes. Elle présente le fonctionnement, les sept thèmes, la génération nocturne des cartes avec les derniers lots publiés, et l'APK Android à venir.">
 <meta name="description" content="Apprendre l'ingénierie en swipant : des cartes courtes avec un schéma, des défis, et de nouvelles cartes chaque nuit.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,9 +94,17 @@ nav a.l:hover{color:var(--ink)}
 .empty{color:var(--muted);font-size:15px;padding:16px;border:1px dashed var(--line2);border-radius:14px}
 .close{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
 .close p{color:var(--soft);margin-top:12px;max-width:40em}
+.apk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.apk p{color:var(--soft);margin:14px 0 24px;max-width:36em}
+.btn.soon{cursor:not-allowed;color:var(--muted);border-style:dashed;background:transparent}
+.plan{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.plan li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.plan li span{color:var(--soft);font-size:15px}
+.plan li.done{border-color:var(--lime)}
+.plan li.done b{color:var(--lime)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.phones{height:560px;max-width:520px;width:100%;margin:0 auto}.steps{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.lots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero,.apk{grid-template-columns:minmax(0,1fr)}.phones{height:560px;max-width:520px;width:100%;margin:0 auto}.steps{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.lots{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav a.l{display:none}.step{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr);gap:22px}.route::before{left:27px;right:auto;top:28px;bottom:28px;width:3px;height:auto;background:linear-gradient(180deg,var(--violet),var(--lime))}.stop{grid-template-columns:56px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;padding:0}.close{grid-template-columns:minmax(0,1fr)}.phones{height:480px}.phone{width:min(250px,64%)}}
 @media(prefers-reduced-motion:no-preference){.phone.front{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:rotate(-3deg) translateY(-8px)}}}
 </style>
@@ -108,6 +116,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
     <a class="l" href="#comment">Comment ça marche</a>
     <a class="l" href="#themes">Thèmes</a>
     <a class="l" href="#nuit">Chaque nuit</a>
+    <a class="l" href="#apk">Android</a>
     <a class="btn" href="https://github.com/cubixoBG/Ingenyx">GitHub</a>
   </nav>
 </header>
@@ -200,6 +209,21 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
       <div><h3>Les derniers lots</h3><p class="note">En lime, les cartes publiées. En hachures, celles qui n'ont pas pu être écrites, par exemple quand le quota Claude est dépassé.</p></div>
       <div class="rows" id="rows"><p class="empty">Chargement…</p></div>
     </div>
+  </div>
+</section>
+
+<section class="band" id="apk">
+  <div class="wrap apk">
+    <div>
+      <h2>Bientôt sur Android</h2>
+      <p>Pour l'instant, Ingenyx tourne dans Expo Go, l'appli de test d'Expo. Un APK arrivera ici : un fichier à télécharger et à installer directement sur un téléphone Android, sans passer par le Play Store.</p>
+      <span class="btn soon" aria-disabled="true">APK bientôt disponible</span>
+    </div>
+    <ol class="plan">
+      <li class="done"><b>Aujourd'hui</b><span>L'appli dans Expo Go, avec les nouveaux lots chaque nuit.</span></li>
+      <li><b>Ensuite</b><span>Un APK Android à télécharger depuis cette page.</span></li>
+      <li><b>Plus tard</b><span>La progression et les révisions espacées dans l'appli installée.</span></li>
+    </ol>
   </div>
 </section>
 
