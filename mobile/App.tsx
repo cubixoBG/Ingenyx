@@ -8,7 +8,7 @@ import { lotsEnCache, synchroniserLots } from './src/cards/remoteLots';
 import type { Theme } from './src/cards/schema';
 import starter from './src/cards/starter.json';
 import { Feed } from './src/components/Feed';
-import { Neige, periodeDesFetes } from './src/components/Noel';
+import { Guirlande, Neige, periodeDesFetes } from './src/components/Noel';
 import { ThemePicker } from './src/components/ThemePicker';
 import { UpdateScreen } from './src/components/UpdateScreen';
 import { TopBar } from './src/components/TopBar';
@@ -62,7 +62,8 @@ function Home() {
       <Feed key={`${selected.join(',')}-${visible.length}`} cards={visible} topInset={insets.top} />
       {fetes && <Neige />}
       <TopBar fetes={fetes} topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
-      <View pointerEvents="box-none" style={[styles.bandeaux, { top: insets.top + 56 }]}>
+      {fetes && <Guirlande top={insets.top + 50} />}
+      <View pointerEvents="box-none" style={[styles.bandeaux, { top: insets.top + (fetes ? 76 : 56) }]}>
         {maj && !majVue && (
           <View style={[styles.alerte, styles.maj]}>
             <Pressable accessibilityRole="button" accessibilityHint="Ouvre la page des mises à jour" onPress={() => setPageMaj(true)} style={styles.majTexte}>

@@ -2,7 +2,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { colors } from '../theme';
 import { Logo } from './Logo';
-import { Bonnet } from './Noel';
+import { Bonnet, Sapin } from './Noel';
 
 type Props = { topInset: number; themeCount: number; totalThemes: number; onOpenThemes: () => void; onOpenUpdates: () => void; updateAvailable: boolean; fetes?: boolean };
 
@@ -15,7 +15,10 @@ export function TopBar({ topInset, themeCount, totalThemes, onOpenThemes, onOpen
         <Logo size={30} />
         {fetes && <Bonnet size={22} />}
       </View>
-      <Text style={styles.tab} accessibilityRole="header">Pour toi</Text>
+      <View style={styles.tabRow}>
+        {fetes && <Sapin size={18} />}
+        <Text style={styles.tab} accessibilityRole="header">Pour toi</Text>
+      </View>
       <View style={styles.actions}>
       <Pressable
         accessibilityRole="button"
@@ -53,6 +56,7 @@ const styles = StyleSheet.create({
   tab: { color: colors.text, fontSize: 16, fontWeight: '700', paddingBottom: 4, borderBottomWidth: 2, borderBottomColor: colors.lime },
   filter: { minHeight: 36, flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12, borderRadius: 999, backgroundColor: 'rgba(28,31,41,0.85)', borderWidth: 1, borderColor: colors.borderStrong },
   filterText: { color: colors.text, fontSize: 13, fontWeight: '600' },
+  tabRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   actions: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   iconBtn: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(28,31,41,0.85)', borderWidth: 1, borderColor: colors.borderStrong },
   badge: { position: 'absolute', top: 4, right: 4, width: 9, height: 9, borderRadius: 5, backgroundColor: colors.lime, borderWidth: 1.5, borderColor: colors.ink },
