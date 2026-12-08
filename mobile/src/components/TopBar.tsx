@@ -2,15 +2,19 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
 import { colors } from '../theme';
 import { Logo } from './Logo';
+import { Bonnet } from './Noel';
 
-type Props = { topInset: number; themeCount: number; totalThemes: number; onOpenThemes: () => void; onOpenUpdates: () => void; updateAvailable: boolean };
+type Props = { topInset: number; themeCount: number; totalThemes: number; onOpenThemes: () => void; onOpenUpdates: () => void; updateAvailable: boolean; fetes?: boolean };
 
 // Barre du haut posée sur le flux, façon TikTok (ADR 0011).
-export function TopBar({ topInset, themeCount, totalThemes, onOpenThemes, onOpenUpdates, updateAvailable }: Props) {
+export function TopBar({ topInset, themeCount, totalThemes, onOpenThemes, onOpenUpdates, updateAvailable, fetes }: Props) {
   const label = themeCount === totalThemes ? 'Tous' : String(themeCount);
   return (
     <View pointerEvents="box-none" style={[styles.bar, { paddingTop: topInset + 8 }]}>
-      <Logo size={30} />
+      <View>
+        <Logo size={30} />
+        {fetes && <Bonnet size={22} />}
+      </View>
       <Text style={styles.tab} accessibilityRole="header">Pour toi</Text>
       <View style={styles.actions}>
       <Pressable
