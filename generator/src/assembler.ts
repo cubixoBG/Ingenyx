@@ -11,7 +11,10 @@ import type { Article } from './rss.ts';
 
 const [lots, brut] = process.argv.slice(2);
 if (!lots || !brut) throw new Error('Usage : assembler.ts <dossier-lots> <dossier-brut>');
-const date = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }); // AAAA-MM-JJ
+const maintenant = new Date();
+const date = maintenant.toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }); // AAAA-MM-JJ
+// L'heure dans les ids : un second passage le même jour ajoute ses cartes sans collision d'id.
+const heure = maintenant.toLocaleTimeString('fr-FR', { timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit' }).replace(':', '');
 
 const bruts: Partial<Record<Theme, unknown>> = {};
 for (const t of ALL_THEMES) {
@@ -20,7 +23,7 @@ for (const t of ALL_THEMES) {
 }
 const articles = await lireJson<Article[]>(path.join(brut, 'articles.json'), []);
 const sources = (t: Theme) => (t === 'nouvelles-techno' ? [] : PARCOURS[t].sources);
-const bilan = assemblerLot(bruts, ALL_THEMES, sources, articles, date, CARTES_PAR_THEME);
+const bilan = assemblerLot(bruts, ALL_THEMES, sources, articles, `${date}-${heure}`, CARTES_PAR_THEME);
 
 for (const t of ALL_THEMES) {
   const rejets = bilan.rejets[t] ?? [];
@@ -28,11 +31,13 @@ for (const t of ALL_THEMES) {
   for (const r of rejets) console.log(`  rejet : ${r.raison}`);
 }
 
-if (bilan.lot.length) await ecrireJson(path.join(lots, 'lots', `${date}.json`), bilan.lot);
+const fichierLot = path.join(lots, 'lots', `${date}.json`);
+const lot = [...(await lireJson<unknown[]>(fichierLot, [])), ...bilan.lot]; // un second passage du jour complète le lot
+if (lot.length) await ecrireJson(fichierLot, lot);
 // L'entrée du jour est écrite même sans carte : l'appli affiche alors ce qui manque.
 const index = await lireJson<Index>(path.join(lots, 'index.json'), { lots: [] });
 index.lots = [
-  { date, fichier: `lots/${date}.json`, cartes: bilan.lot.length, manquantes: bilan.manquantes, themesIncomplets: bilan.themesIncomplets },
+  { date, fichier: `lots/${date}.json`, cartes: lot.length, manquantes: bilan.manquantes, themesIncomplets: bilan.themesIncomplets },
   ...index.lots.filter((l) => l.date !== date),
 ];
 await ecrireJson(path.join(lots, 'index.json'), index);
@@ -42,4 +47,4 @@ for (const t of ALL_THEMES) historique.titres[t] = [...new Set([...(historique.t
 historique.liens = [...new Set([...historique.liens, ...bilan.liens])];
 await ecrireJson(path.join(lots, 'historique.json'), historique);
 
-console.log(`Lot ${date} : ${bilan.lot.length} cartes, ${bilan.manquantes} manquantes.`);
+console.log(`Lot ${date} : ${bilan.lot.length} nouvelles cartes (${lot.length} au total), ${bilan.manquantes} manquantes.`);
