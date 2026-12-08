@@ -1,5 +1,5 @@
 import { describe, expect, it, jest } from '@jest/globals';
-import { alerteLots, lotsAGarder } from '../src/cards/remoteLots';
+import { alerteLots, lotAJour, lotsAGarder } from '../src/cards/remoteLots';
 
 jest.mock('@react-native-async-storage/async-storage', () => require('@react-native-async-storage/async-storage/jest/async-storage-mock'));
 
@@ -30,5 +30,13 @@ describe('lots du VPS', () => {
     // À 5h, le lot de la veille est encore le dernier attendu.
     expect(alerteLots(index('2026-12-07', 0), new Date(2026, 11, 8, 5, 0))).toBeNull();
     expect(alerteLots({ lots: [] }, matin)).toBeNull();
+  });
+
+  it('retélécharge un lot du jour qui a grossi', () => {
+    expect(lotAJour(null, 42)).toBe(false);
+    expect(lotAJour('[1,2,3]', 3)).toBe(true);
+    expect(lotAJour('[1,2,3]', 6)).toBe(false);
+    expect(lotAJour('[1,2,3]', undefined)).toBe(true);
+    expect(lotAJour('pas du json', 3)).toBe(false);
   });
 });
