@@ -226,7 +226,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
     ['Aéronautique', '#1A2B45', '#A8C8FF', 'Les quatre forces en vol, portance, traînée, stabilité et commandes, moteurs, navigation.'],
     ['Nouvelles techno', '#3A1A2E', '#FFB3DE', 'Les nouveautés de la recherche et de l\'industrie, expliquées simplement et reliées aux bases.'],
   ];
-  document.getElementById('themeList').innerHTML = themes.map(([n, bg, fg, d]) => `<div class="theme" style="background:${bg};color:${fg}"><h3>${n.replace('&', '&amp;')}</h3><p>${d}</p></div>`).join('');
+  document.getElementById('themeList').innerHTML = themes.map(([n, bg, fg, d]) => `<div class="theme" style="background:${bg};color:${fg}"><h3>${n.replace('&', '&amp;')}</h3><p>${d}</p></div>`).join('')
+    + '<div class="theme" style="border:1px dashed var(--line2);color:var(--soft)"><h3 style="color:var(--ink)">D\'autres arriveront</h3><p>De nouveaux thèmes s\'ajouteront au fil du projet.</p></div>';
 
   const fr = (d) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
   const rows = document.getElementById('rows');
