@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import { useEffect, useMemo, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { verifierMiseAJour, type MiseAJour } from './src/appUpdate';
 import { loadCards } from './src/cards/loadCards';
@@ -57,7 +57,7 @@ function Home() {
   );
 
   return (
-    <View style={styles.root}>
+    <View style={[styles.root, Platform.OS === 'web' && styles.web]}>
       {/* La clé remonte le flux quand la sélection ou les cartes changent, pour repartir de la première carte. */}
       <Feed key={`${selected.join(',')}-${visible.length}`} cards={visible} topInset={insets.top} />
       {fetes && <Neige />}
@@ -89,7 +89,7 @@ function Home() {
 
 export default function App() {
   return (
-    <SafeAreaProvider>
+    <SafeAreaProvider style={styles.root}>
       <Home />
     </SafeAreaProvider>
   );
@@ -97,6 +97,8 @@ export default function App() {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.ink },
+  // Sur un écran d'ordinateur, le flux garde une largeur de téléphone pour rester lisible.
+  web: { width: '100%', maxWidth: 480, alignSelf: 'center', overflow: 'hidden' },
   bandeaux: { position: 'absolute', left: 16, right: 16, gap: 8 },
   alerte: { padding: 12, borderRadius: 12, backgroundColor: colors.raised, borderWidth: 1, borderColor: colors.warning },
   alerteTexte: { color: colors.text, fontSize: 13 },
