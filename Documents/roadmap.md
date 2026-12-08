@@ -70,12 +70,12 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 - [x] Bandeau dans l'appli si le lot de la nuit manque ou est incomplet
 - [ ] Cartes de veille reliées aux notions vues (prérequis : phase 3)
 - [ ] Stock tampon calculé sur les cartes non vues (prérequis : phase 3)
+- [x] APK Android (EAS Build) téléchargeable sur https://ingenyx.morgan-bonne.fr, mises à jour proposées dans l'appli ([ADR 0014](ADR/0014-mises-a-jour-de-l-apk.md))
 
 **Critères de fin** : pendant une semaine, je ne tombe jamais à court de nouvelles cartes, sans intervention ; la génération tient dans le quota de l'abonnement.
 
 ## Plus tard (idées non planifiées)
 
-- APK Android à télécharger depuis la page d'accueil (https://ingenyx.morgan-bonne.fr), annoncé comme « bientôt disponible » ; le bandeau « Nouvelle version disponible » est déjà dans l'appli ([ADR 0014](ADR/0014-mises-a-jour-de-l-apk.md))
 - Moteurs supplémentaires (bras robot, petit réseau de neurones, ondes)
 - Statistiques de progression
 - Thèmes robotique, physique et informatique complets
