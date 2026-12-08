@@ -75,7 +75,7 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 ## Plus tard (idées non planifiées)
 
-- APK Android à télécharger depuis la page d'accueil (https://ingenyx.morgan-bonne.fr), annoncé comme « bientôt disponible »
+- APK Android à télécharger depuis la page d'accueil (https://ingenyx.morgan-bonne.fr), annoncé comme « bientôt disponible » ; le bandeau « Nouvelle version disponible » est déjà dans l'appli ([ADR 0014](ADR/0014-mises-a-jour-de-l-apk.md))
 - Moteurs supplémentaires (bras robot, petit réseau de neurones, ondes)
 - Statistiques de progression
 - Thèmes robotique, physique et informatique complets
