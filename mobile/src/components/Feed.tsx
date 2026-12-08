@@ -1,5 +1,5 @@
-import { useCallback, useMemo, useRef, useState } from 'react';
-import { FlatList, StyleSheet, View, type LayoutChangeEvent, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { FlatList, Platform, StyleSheet, View, type LayoutChangeEvent, type NativeScrollEvent, type NativeSyntheticEvent } from 'react-native';
 import type { Card } from '../cards/schema';
 import { buildLoop, initialIndex, recenter, type LoopItem } from '../feed/loop';
 import { CardPage } from './CardPage';
@@ -12,6 +12,11 @@ export function Feed({ cards, topInset }: Props) {
   const listRef = useRef<FlatList<LoopItem<Card>>>(null);
   const indexRef = useRef(initialIndex(cards.length));
   const data = useMemo(() => buildLoop(cards), [cards]);
+
+  // Sur le web, initialScrollIndex ne fait pas défiler la liste : on la place à la main sur la carte de départ.
+  useEffect(() => {
+    if (Platform.OS === 'web' && height) requestAnimationFrame(() => listRef.current?.scrollToIndex({ index: indexRef.current, animated: false }));
+  }, [height]);
 
   const onLayout = (e: LayoutChangeEvent) => setHeight(Math.round(e.nativeEvent.layout.height));
 
