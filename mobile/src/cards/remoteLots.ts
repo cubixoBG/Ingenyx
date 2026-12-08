@@ -77,7 +77,7 @@ export async function synchroniserLots(): Promise<{ change: boolean; alerte: str
     const existantes = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith(PREFIX));
     for (const lot of garder) {
       if (lotAJour(await AsyncStorage.getItem(PREFIX + lot.date), lot.cartes)) continue;
-      const r = await fetch(`${LOTS_URL}/${lot.fichier}`);
+      const r = await fetch(`${LOTS_URL}/${lot.fichier}`, { cache: 'no-store' }); // un lot du jour peut grossir
       if (!r.ok) continue;
       await AsyncStorage.setItem(PREFIX + lot.date, await r.text());
       change = true;
