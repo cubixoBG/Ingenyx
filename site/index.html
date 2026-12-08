@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ingenyx</title>
-<meta name="claude:search" content="Page d'accueil d'Ingenyx, une appli personnelle pour apprendre l'ingénierie en swipant des cartes courtes et des défis. Fond sombre, accents lime et violet, deux téléphones montrent de vraies cartes. Elle présente le fonctionnement, les sept thèmes, la génération nocturne des cartes avec les derniers lots publiés, et l'APK Android à venir.">
+<meta name="claude:search" content="Page d'accueil d'Ingenyx, une appli personnelle pour apprendre l'ingénierie en swipant des cartes courtes et des défis. Fond sombre, accents lime et violet, deux téléphones montrent de vraies cartes. Elle présente le fonctionnement, les sept thèmes, la génération nocturne des cartes avec les derniers lots publiés, et l'APK Android à télécharger.">
 <meta name="description" content="Apprendre l'ingénierie en swipant : des cartes courtes avec un schéma, des défis, et de nouvelles cartes chaque nuit.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,7 +96,7 @@ nav a.l:hover{color:var(--ink)}
 .close p{color:var(--soft);margin-top:12px;max-width:40em}
 .apk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
 .apk p{color:var(--soft);margin:14px 0 24px;max-width:36em}
-.btn.soon{cursor:not-allowed;color:var(--muted);border-style:dashed;background:transparent}
+.apk .apkmeta{margin:12px 0 0;font-size:14px;color:var(--muted)}
 .plan{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .plan li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .plan li span{color:var(--soft);font-size:15px}
@@ -128,8 +128,8 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
       <h1>Apprendre l'ingénierie en swipant.</h1>
       <p class="lead">Un flux sans fin de cartes courtes : une notion avec son schéma, puis un défi pour la mettre en pratique. IA, robotique, électronique, physique, informatique, aéronautique et les nouveautés de la recherche. De nouvelles cartes arrivent chaque nuit.</p>
       <div class="ctas">
-        <a class="btn main" href="#comment">Comment ça marche</a>
-        <a class="btn" href="https://github.com/cubixoBG/Ingenyx">Voir le code</a>
+        <a class="btn main" href="ingenyx.apk" download>Télécharger pour Android</a>
+        <a class="btn" href="#comment">Comment ça marche</a>
       </div>
       <p class="live"><span class="dot off" id="dot"></span><span id="live">Recherche du dernier lot de cartes…</span></p>
     </div>
@@ -215,14 +215,15 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-con
 <section class="band" id="apk">
   <div class="wrap apk">
     <div>
-      <h2>Bientôt sur Android</h2>
-      <p>Pour l'instant, Ingenyx tourne dans Expo Go, l'appli de test d'Expo. Un APK arrivera ici : un fichier à télécharger et à installer directement sur un téléphone Android, sans passer par le Play Store.</p>
-      <span class="btn soon" aria-disabled="true">APK bientôt disponible</span>
+      <h2>Installer sur Android</h2>
+      <p>Ingenyx s'installe directement sur un téléphone Android, sans passer par le Play Store. Télécharge l'APK depuis le téléphone et ouvre-le : la première fois, Android demande d'autoriser l'installation depuis le navigateur. Les nouvelles versions se proposent ensuite dans l'appli, depuis la page Mises à jour.</p>
+      <a class="btn main" href="ingenyx.apk" download>Télécharger l'APK</a>
+      <p class="apkmeta">Version 1.0.0 · 74 Mo · Android</p>
     </div>
     <ol class="plan">
-      <li class="done"><b>Aujourd'hui</b><span>L'appli dans Expo Go, avec les nouveaux lots chaque nuit.</span></li>
-      <li><b>Ensuite</b><span>Un APK Android à télécharger depuis cette page.</span></li>
-      <li><b>Plus tard</b><span>La progression et les révisions espacées dans l'appli installée.</span></li>
+      <li class="done"><b>Disponible</b><span>L'APK Android, les nouveaux lots chaque nuit et les mises à jour dans l'appli.</span></li>
+      <li><b>Ensuite</b><span>Les mini-jeux à manipuler, façon Brilliant.</span></li>
+      <li><b>Plus tard</b><span>La progression et les révisions espacées.</span></li>
     </ol>
   </div>
 </section>
