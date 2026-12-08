@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { choisirArticles, entrelacer, validerFondamentaux, validerVeille } from './lot.ts';
+import { assemblerLot, choisirArticles, entrelacer, validerFondamentaux, validerVeille } from './lot.ts';
 import { lireFlux, type Article } from './rss.ts';
 
 const defi = (source: string) => ({
@@ -60,4 +60,14 @@ test('lireFlux lit le RSS et l\'Atom', () => {
   assert.equal(r.resume, 'Résumé');
   assert.ok(r.date);
   assert.equal(lireFlux(atom, 'A')[0].lien, 'https://b/2');
+});
+
+test('assemblerLot compte les cartes manquantes et les thèmes pas écrits', () => {
+  const sources = () => ['MDN Web Docs'];
+  const bruts = { ia: { cartes: [defi('MDN Web Docs'), defi('MDN Web Docs'), defi('MDN Web Docs')] }, informatique: { cartes: [defi('MDN Web Docs'), defi('MDN Web Docs')] } };
+  const bilan = assemblerLot(bruts, ['ia', 'informatique', 'physique'], sources, [], '2026-12-08', 2);
+  assert.equal(bilan.lot.length, 4); // 2 par thème au plus
+  assert.equal(bilan.manquantes, 2); // physique pas écrit
+  assert.deepEqual(bilan.themesIncomplets, ['physique']);
+  assert.deepEqual(bilan.lot.map((c) => c.theme), ['ia', 'informatique', 'ia', 'informatique']);
 });

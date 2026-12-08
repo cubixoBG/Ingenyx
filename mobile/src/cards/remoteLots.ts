@@ -6,7 +6,7 @@ export const LOTS_URL = 'https://ingenyx.morgan-bonne.fr';
 export const LOTS_GARDES = 7;
 const PREFIX = 'ingenyx.lot.';
 
-type Index = { lots: { date: string; fichier: string }[] };
+type Index = { lots: { date: string; fichier: string; manquantes?: number }[] };
 
 // Les lots à garder, du plus récent au plus ancien.
 export function lotsAGarder(index: unknown, n = LOTS_GARDES): Index['lots'] {
@@ -16,6 +16,21 @@ export function lotsAGarder(index: unknown, n = LOTS_GARDES): Index['lots'] {
     .filter((l) => typeof l?.date === 'string' && typeof l?.fichier === 'string')
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, n);
+}
+
+const jour = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+// Message à afficher si le lot de la nuit manque ou est incomplet (quota de l'abonnement Claude dépassé, ADR 0013).
+// Le lot est écrit vers 3h : avant 7h, on juge encore celui de la veille.
+export function alerteLots(index: unknown, maintenant: Date): string | null {
+  const [dernier] = lotsAGarder(index, 1);
+  if (!dernier) return null;
+  const attendu = new Date(maintenant);
+  if (maintenant.getHours() < 7) attendu.setDate(attendu.getDate() - 1);
+  if (dernier.date < jour(attendu)) return 'Pas de nouvelles cartes cette nuit : le quota Claude était sans doute dépassé.';
+  const n = dernier.manquantes ?? 0;
+  if (n > 0) return `${n} carte${n > 1 ? 's' : ''} n'${n > 1 ? 'ont' : 'a'} pas pu être faite${n > 1 ? 's' : ''} cette nuit (quota Claude dépassé ou source indisponible).`;
+  return null;
 }
 
 // Cartes brutes des lots déjà téléchargés, les plus récentes d'abord (validées ensuite par loadCards).
@@ -36,16 +51,18 @@ export async function lotsEnCache(): Promise<unknown[]> {
   }
 }
 
-// Télécharge les nouveaux lots et oublie les trop vieux. Renvoie true si le cache a changé.
-export async function synchroniserLots(): Promise<boolean> {
+// Télécharge les nouveaux lots et oublie les trop vieux. Renvoie si le cache a changé, et l'alerte éventuelle.
+export async function synchroniserLots(): Promise<{ change: boolean; alerte: string | null }> {
+  let change = false;
   try {
     const res = await fetch(`${LOTS_URL}/index.json`, { cache: 'no-store' });
-    if (!res.ok) return false;
-    const garder = lotsAGarder(await res.json());
-    if (!garder.length) return false;
+    if (!res.ok) return { change, alerte: null };
+    const index: unknown = await res.json();
+    const alerte = alerteLots(index, new Date());
+    const garder = lotsAGarder(index);
+    if (!garder.length) return { change, alerte };
     const cles = garder.map((l) => PREFIX + l.date);
     const existantes = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith(PREFIX));
-    let change = false;
     for (const lot of garder) {
       if (existantes.includes(PREFIX + lot.date)) continue;
       const r = await fetch(`${LOTS_URL}/${lot.fichier}`);
@@ -58,8 +75,8 @@ export async function synchroniserLots(): Promise<boolean> {
       await AsyncStorage.multiRemove(perimes);
       change = true;
     }
-    return change;
+    return { change, alerte };
   } catch {
-    return false; // hors ligne : on garde ce qu'on a
+    return { change, alerte: null }; // hors ligne : on garde ce qu'on a
   }
 }

@@ -1,11 +1,7 @@
 import type { Theme } from '../../mobile/src/cards/schema.ts';
 
-// Génération nocturne : voir Documents/ADR/0008. Modèle léger pour le volume (ADR 0008).
-export const MODELE = 'claude-haiku-5-5';
-// Prix Claude Haiku 5.5 en dollars par million de tokens (prompts < 100K tokens).
-export const PRIX_ENTREE = 0.1;
-export const PRIX_SORTIE = 0.5;
-export const CARTES_PAR_THEME = 20;
+// Génération nocturne par une tâche planifiée Claude Code : voir Documents/ADR/0013.
+export const CARTES_PAR_THEME = 6;
 
 type ThemeFondamental = Exclude<Theme, 'nouvelles-techno'>;
 

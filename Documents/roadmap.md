@@ -61,20 +61,17 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 **Critères de fin** : chaque moteur fonctionne au doigt sur téléphone ; une carte aux paramètres invalides est refusée par la validation.
 
-## Phase 5 : génération automatique (VPS)
+## Phase 5 : génération automatique
 
-- [x] Script Node/TypeScript de génération par lots (API Claude + validation Zod), dans `generator/`
-- [x] Mode `--brouillon` pour relire un lot avant publication
+- [x] Validation des cartes générées (Zod, sources de la liste blanche, preuve pour la veille), dans `generator/`
 - [x] Veille : lecture des flux RSS de [sources.md](sources.md) (vérifiés le 2026-12-07), thème « nouvelles techno »
-- [ ] Cartes de veille reliées aux notions vues (prérequis : phase 3)
-- [x] Volume : 20 cartes par thème et par nuit ; plafond de dépense mensuel
-- [ ] Stock tampon calculé sur les cartes non vues (prérequis : phase 3)
-- [x] Cron nocturne et logs
-- [ ] Alerte simple en cas d'échec
+- [x] Tâche planifiée Claude Code chaque nuit, 6 cartes par thème, sur l'abonnement ([ADR 0013](ADR/0013-generation-par-tache-planifiee.md))
 - [x] Hébergement HTTPS des lots sur le VPS ; téléchargement des nouveaux lots à l'ouverture
-- [ ] Mesure du coût réel par lot
+- [x] Bandeau dans l'appli si le lot de la nuit manque ou est incomplet
+- [ ] Cartes de veille reliées aux notions vues (prérequis : phase 3)
+- [ ] Stock tampon calculé sur les cartes non vues (prérequis : phase 3)
 
-**Critères de fin** : pendant une semaine, je ne tombe jamais à court de nouvelles cartes, sans intervention ; le coût mensuel est connu et sous le plafond.
+**Critères de fin** : pendant une semaine, je ne tombe jamais à court de nouvelles cartes, sans intervention ; la génération tient dans le quota de l'abonnement.
 
 ## Plus tard (idées non planifiées)
 

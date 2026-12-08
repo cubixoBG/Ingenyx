@@ -1,5 +1,5 @@
 import { describe, expect, it, jest } from '@jest/globals';
-import { lotsAGarder } from '../src/cards/remoteLots';
+import { alerteLots, lotsAGarder } from '../src/cards/remoteLots';
 
 jest.mock('@react-native-async-storage/async-storage', () => require('@react-native-async-storage/async-storage/jest/async-storage-mock'));
 
@@ -19,5 +19,16 @@ describe('lots du VPS', () => {
   it('renvoie une liste vide pour un index illisible', () => {
     expect(lotsAGarder(null)).toEqual([]);
     expect(lotsAGarder({ lots: 'non' })).toEqual([]);
+  });
+
+  it('prévient quand le lot de la nuit manque ou est incomplet', () => {
+    const index = (date: string, manquantes: number) => ({ lots: [{ date, fichier: `lots/${date}.json`, manquantes }] });
+    const matin = new Date(2026, 11, 8, 9, 0);
+    expect(alerteLots(index('2026-12-08', 0), matin)).toBeNull();
+    expect(alerteLots(index('2026-12-08', 5), matin)).toMatch(/^5 cartes n'ont pas pu/);
+    expect(alerteLots(index('2026-12-07', 0), matin)).toMatch(/quota/);
+    // À 5h, le lot de la veille est encore le dernier attendu.
+    expect(alerteLots(index('2026-12-07', 0), new Date(2026, 11, 8, 5, 0))).toBeNull();
+    expect(alerteLots({ lots: [] }, matin)).toBeNull();
   });
 });
