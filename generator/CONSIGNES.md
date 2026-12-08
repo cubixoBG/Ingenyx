@@ -9,7 +9,8 @@ Ne modifie **jamais** le code ni la branche de travail du dépôt. Tu n'écris q
 ```bash
 bash generator/preparer.sh            # dépendances + branche claude/lots dans ../lots
 mkdir -p /tmp/brut
-npx --prefix generator tsx generator/src/articles.ts ../lots /tmp/brut
+# NODE_USE_ENV_PROXY : le fetch de Node passe alors par le proxy réseau de l'environnement cloud.
+NODE_USE_ENV_PROXY=1 npx --prefix generator tsx generator/src/articles.ts ../lots /tmp/brut
 ```
 
 `../lots/historique.json` liste, par thème, les titres déjà écrits : ne les refais pas.
