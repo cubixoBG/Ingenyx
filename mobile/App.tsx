@@ -8,6 +8,7 @@ import { lotsEnCache, synchroniserLots } from './src/cards/remoteLots';
 import type { Theme } from './src/cards/schema';
 import starter from './src/cards/starter.json';
 import { Feed } from './src/components/Feed';
+import { Neige, periodeDesFetes } from './src/components/Noel';
 import { ThemePicker } from './src/components/ThemePicker';
 import { UpdateScreen } from './src/components/UpdateScreen';
 import { TopBar } from './src/components/TopBar';
@@ -17,6 +18,7 @@ import { colors } from './src/theme';
 
 function Home() {
   const insets = useSafeAreaInsets();
+  const fetes = periodeDesFetes(new Date());
   const [lots, setLots] = useState<unknown[]>([]);
   const [alerte, setAlerte] = useState<string | null>(null);
   const [maj, setMaj] = useState<MiseAJour | null>(null);
@@ -58,7 +60,8 @@ function Home() {
     <View style={styles.root}>
       {/* La clé remonte le flux quand la sélection ou les cartes changent, pour repartir de la première carte. */}
       <Feed key={`${selected.join(',')}-${visible.length}`} cards={visible} topInset={insets.top} />
-      <TopBar topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
+      {fetes && <Neige />}
+      <TopBar fetes={fetes} topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
       <View pointerEvents="box-none" style={[styles.bandeaux, { top: insets.top + 56 }]}>
         {maj && !majVue && (
           <View style={[styles.alerte, styles.maj]}>
