@@ -6,7 +6,7 @@ export const LOTS_URL = 'https://ingenyx.morgan-bonne.fr';
 export const LOTS_GARDES = 7;
 const PREFIX = 'ingenyx.lot.';
 
-type Index = { lots: { date: string; fichier: string; manquantes?: number }[] };
+type Index = { lots: { date: string; fichier: string; cartes?: number; manquantes?: number }[] };
 
 // Les lots à garder, du plus récent au plus ancien.
 export function lotsAGarder(index: unknown, n = LOTS_GARDES): Index['lots'] {
@@ -31,6 +31,18 @@ export function alerteLots(index: unknown, maintenant: Date): string | null {
   const n = dernier.manquantes ?? 0;
   if (n > 0) return `${n} carte${n > 1 ? 's' : ''} n'${n > 1 ? 'ont' : 'a'} pas pu être faite${n > 1 ? 's' : ''} cette nuit (quota Claude dépassé ou source indisponible).`;
   return null;
+}
+
+// Un lot en cache est à jour s'il a autant de cartes que l'index l'annonce (un second passage du jour le complète).
+export function lotAJour(cache: string | null, cartes?: number): boolean {
+  if (cache === null) return false;
+  if (typeof cartes !== 'number') return true;
+  try {
+    const lot: unknown = JSON.parse(cache);
+    return Array.isArray(lot) && lot.length === cartes;
+  } catch {
+    return false;
+  }
 }
 
 // Cartes brutes des lots déjà téléchargés, les plus récentes d'abord (validées ensuite par loadCards).
@@ -64,7 +76,7 @@ export async function synchroniserLots(): Promise<{ change: boolean; alerte: str
     const cles = garder.map((l) => PREFIX + l.date);
     const existantes = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith(PREFIX));
     for (const lot of garder) {
-      if (existantes.includes(PREFIX + lot.date)) continue;
+      if (lotAJour(await AsyncStorage.getItem(PREFIX + lot.date), lot.cartes)) continue;
       const r = await fetch(`${LOTS_URL}/${lot.fichier}`);
       if (!r.ok) continue;
       await AsyncStorage.setItem(PREFIX + lot.date, await r.text());
