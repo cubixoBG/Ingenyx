@@ -9,6 +9,7 @@ L'appli sera distribuée en APK Android, téléchargé depuis la page d'accueil 
 ## Décision
 - Le VPS sert `version.json` (fichier `site/version.json` du dépôt) : `version`, lien `apk`, `notes` facultatives.
 - Au lancement, l'appli compare cette version à la sienne (`version` de `app.json`) et, si elle est plus récente, affiche un bandeau « Nouvelle version disponible » qui ouvre le lien de l'APK. L'APK s'installe par-dessus l'ancien.
+- Une page « Mises à jour » (icône dans la barre du haut, avec une pastille quand une version attend) montre la version installée, cherche une mise à jour à chaque ouverture et propose « Télécharger et installer ». Le bandeau y mène.
 - Le lien n'est accepté que s'il pointe vers `https://ingenyx.morgan-bonne.fr/`.
 - Publier une version : monter `version` dans `mobile/app.json`, construire l'APK, le déposer sur le VPS, puis mettre la même version dans `site/version.json`.
 
