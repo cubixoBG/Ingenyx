@@ -30,7 +30,7 @@ export type Verification = { maj: MiseAJour | null; erreur: boolean };
 
 export async function verifierMiseAJour(): Promise<Verification> {
   try {
-    const res = await fetch(`${LOTS_URL}/version.json`, { cache: 'no-store' });
+    const res = await fetch(`${LOTS_URL}/version.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) return { maj: null, erreur: true };
     return { maj: miseAJourDisponible(await res.json()), erreur: false };
   } catch {
