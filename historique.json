@@ -12,7 +12,13 @@
       "Un pas ni trop court ni trop long",
       "Défi : le coût s'envole",
       "Un réseau en couches",
-      "Défi : sans activation"
+      "Défi : sans activation",
+      "La rétropropagation",
+      "Défi : le sens du calcul",
+      "L'attention",
+      "Défi : diviser par √dₖ",
+      "Le transformer, tout en attention",
+      "Défi : l'ordre des mots"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -26,7 +32,13 @@
       "Le correcteur proportionnel",
       "Défi : deux fois plus d'erreur",
       "Le PID, trois termes",
-      "Défi : l'écart qui reste"
+      "Défi : l'écart qui reste",
+      "Les degrés de liberté",
+      "Défi : un drone libre",
+      "La cinématique directe",
+      "Défi : bras tendu",
+      "La cinématique inverse",
+      "Défi : coude en haut, coude en bas"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -40,7 +52,13 @@
       "La loi des nœuds",
       "Défi : un nœud",
       "La loi des mailles",
-      "Défi : le partage de tension"
+      "Défi : le partage de tension",
+      "Le condensateur",
+      "Défi : charger un condensateur",
+      "La constante de temps RC",
+      "Défi : calculer τ",
+      "L'énergie d'un condensateur",
+      "Défi : deux fois plus de tension"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -54,7 +72,13 @@
       "L'énergie se conserve",
       "Défi : la chute",
       "La puissance, de l'énergie par seconde",
-      "Défi : deux moteurs"
+      "Défi : deux moteurs",
+      "Période et fréquence",
+      "Défi : le secteur à 50 Hz",
+      "La vitesse d'une onde",
+      "Défi : un son à 340 Hz",
+      "Transversale ou longitudinale",
+      "Défi : le son"
     ],
     "informatique": [
       "Bits et octets",
@@ -68,7 +92,13 @@
       "Le tableau, accès direct",
       "Défi : insérer au début",
       "La liste chaînée",
-      "Défi : tableau ou liste ?"
+      "Défi : tableau ou liste ?",
+      "La pile",
+      "Défi : dépiler",
+      "La file",
+      "Défi : pile ou file ?",
+      "La table de hachage",
+      "Défi : la collision"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -82,7 +112,13 @@
       "La traînée induite",
       "Défi : ailes de planeur",
       "Trois gouvernes, trois axes",
-      "Défi : incliner les ailes"
+      "Défi : incliner les ailes",
+      "Le centrage",
+      "Défi : chargé à l'arrière",
+      "Le facteur de charge en virage",
+      "Défi : virage à 60°",
+      "La poussée d'un réacteur",
+      "Défi : sans gain de vitesse"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -96,7 +132,13 @@
       "Deux imprimantes 3D en une",
       "Défi : le verger virtuel",
       "Lisser pour résister aux attaques",
-      "Défi : les premières images de Roman"
+      "Défi : les premières images de Roman",
+      "Désengorger le réseau en millisecondes",
+      "Défi : dire autrement",
+      "Une réflexion dans le temps",
+      "Défi : le drone trompé",
+      "Une alerte sepsis lisible",
+      "Défi : la bulle du Soleil"
     ]
   },
   "liens": [
@@ -111,6 +153,12 @@
     "https://arxiv.org/abs/2612.08031",
     "https://arxiv.org/abs/2612.08042",
     "https://arxiv.org/abs/2612.08044",
-    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "https://arxiv.org/abs/2612.08008",
+    "https://arxiv.org/abs/2612.08029",
+    "https://arxiv.org/abs/2612.08045",
+    "https://arxiv.org/abs/2612.08047",
+    "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
+    "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
   ]
 }

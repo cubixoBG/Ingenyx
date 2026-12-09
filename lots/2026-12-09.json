@@ -1,0 +1,942 @@
+[
+  {
+    "id": "2026-12-09-0310-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "retropropagation",
+    "title": "La rétropropagation",
+    "source": "Dive into Deep Learning (d2l.ai), rétropropagation",
+    "kind": "lecture",
+    "body": "Pour la descente de gradient, il faut la dérivée du coût par rapport à chaque poids. La rétropropagation (backpropagation) les calcule en partant de la sortie et en remontant couche par couche, grâce à la règle de dérivation en chaîne (chain rule).",
+    "diagram": {
+      "type": "formule",
+      "expression": "∂L/∂w = ∂L/∂y × ∂y/∂w",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "le coût (loss)"
+        },
+        {
+          "symbol": "y",
+          "meaning": "la sortie intermédiaire qui dépend de w"
+        },
+        {
+          "symbol": "w",
+          "meaning": "un poids du réseau"
+        }
+      ]
+    },
+    "analogy": "Comme remonter une chaîne de dominos pour savoir de combien chaque pièce a pesé sur la chute finale."
+  },
+  {
+    "id": "2026-12-09-0310-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "degres-de-liberte",
+    "title": "Les degrés de liberté",
+    "source": "Lynch & Park, Modern Robotics, chapitre 2",
+    "kind": "lecture",
+    "body": "Les degrés de liberté (degrees of freedom) comptent les coordonnées indépendantes qui décrivent la position d'un corps. Un solide posé dans un plan en a 3 (x, y et une rotation), un solide libre dans l'espace en a 6 (3 positions, 3 rotations).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Degrés de liberté d'un corps rigide :",
+      "items": [
+        {
+          "label": "Dans un plan",
+          "value": 3
+        },
+        {
+          "label": "Dans l'espace",
+          "value": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "condensateur",
+    "title": "Le condensateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "lecture",
+    "body": "Un condensateur (capacitor) est fait de deux armatures séparées par un isolant. Sous une tension V, il stocke une charge Q proportionnelle à V. Le coefficient est sa capacité (capacitance), en farads.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Q = C × V",
+      "legend": [
+        {
+          "symbol": "Q",
+          "meaning": "la charge stockée (C, coulombs)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "la capacité (F, farads)"
+        },
+        {
+          "symbol": "V",
+          "meaning": "la tension à ses bornes (V)"
+        }
+      ]
+    },
+    "analogy": "Comme un réservoir : plus la pression (la tension) est forte, plus il contient d'eau (de charges)."
+  },
+  {
+    "id": "2026-12-09-0310-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "periode-frequence",
+    "title": "Période et fréquence",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "lecture",
+    "body": "Un phénomène périodique se répète à l'identique. Sa période (period) T est la durée d'un cycle, sa fréquence (frequency) f le nombre de cycles par seconde, en hertz. L'une est l'inverse de l'autre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f = 1 / T",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "la fréquence (Hz)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "la période (s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-informatique-1",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "pile",
+    "title": "La pile",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 10",
+    "kind": "lecture",
+    "body": "Une pile (stack) ne donne accès qu'à son sommet : on empile (push) et on dépile (pop) au même bout. Le dernier élément entré est le premier sorti, c'est le principe LIFO (last in, first out). Les deux opérations prennent un temps constant.",
+    "diagram": {
+      "type": "formule",
+      "expression": "push : O(1)   pop : O(1)",
+      "legend": [
+        {
+          "symbol": "push",
+          "meaning": "ajoute un élément au sommet"
+        },
+        {
+          "symbol": "pop",
+          "meaning": "retire l'élément du sommet"
+        },
+        {
+          "symbol": "O(1)",
+          "meaning": "temps constant, quelle que soit la taille"
+        }
+      ]
+    },
+    "analogy": "Comme une pile d'assiettes : on prend toujours celle du dessus."
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "centrage",
+    "title": "Le centrage",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, masse et centrage",
+    "kind": "lecture",
+    "body": "La position du centre de gravité (center of gravity) change le comportement de l'avion. Centré vers l'avant, il est plus stable mais plus lourd à cabrer. Centré trop en arrière, il devient moins stable et sort plus difficilement d'un décrochage (stall).",
+    "diagram": {
+      "type": "formule",
+      "expression": "CG avant → + stable   CG arrière → − stable",
+      "legend": [
+        {
+          "symbol": "CG",
+          "meaning": "le centre de gravité"
+        },
+        {
+          "symbol": "avant / arrière",
+          "meaning": "sa position dans les limites fixées par le constructeur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "congestion-reseau",
+    "title": "Désengorger le réseau en millisecondes",
+    "source": "arXiv cs.LG, « Fast, Data-driven Congestion Management using Phase-shifting Transformers » (https://arxiv.org/abs/2612.08029) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les transformateurs déphaseurs (phase-shifting transformers) redirigent les flux d'électricité pour soulager les lignes surchargées, mais trouver leurs réglages est un calcul lent. CANOS-PST, un réseau de neurones sur graphe (graph neural network), donne des réglages quasi optimaux en quelques millisecondes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "congestion : flux > capacité de la ligne",
+      "legend": [
+        {
+          "symbol": "flux",
+          "meaning": "la puissance qui transite par une ligne"
+        },
+        {
+          "symbol": "capacité",
+          "meaning": "le maximum que la ligne supporte"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "retropropagation",
+    "title": "Défi : le sens du calcul",
+    "source": "Dive into Deep Learning (d2l.ai), rétropropagation",
+    "kind": "defi",
+    "question": "Dans quel ordre la rétropropagation calcule-t-elle les gradients des couches ?",
+    "choices": [
+      "De la sortie vers l'entrée",
+      "De l'entrée vers la sortie",
+      "Toutes les couches au hasard"
+    ],
+    "answer": 0,
+    "explanation": "Le gradient d'une couche a besoin de celui de la couche suivante (règle de la chaîne) : on part donc du coût, à la sortie, et on remonte vers l'entrée."
+  },
+  {
+    "id": "2026-12-09-0310-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "degres-de-liberte",
+    "title": "Défi : un drone libre",
+    "source": "Lynch & Park, Modern Robotics, chapitre 2",
+    "kind": "defi",
+    "question": "Combien de degrés de liberté a un corps rigide qui se déplace librement dans l'espace, comme un drone ?",
+    "choices": [
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Il faut 3 coordonnées pour sa position et 3 pour son orientation : 6 degrés de liberté en tout."
+  },
+  {
+    "id": "2026-12-09-0310-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "condensateur",
+    "title": "Défi : charger un condensateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "defi",
+    "question": "Un condensateur de 10 µF est chargé sous 5 V. Quelle charge stocke-t-il ?",
+    "choices": [
+      "2 µC",
+      "50 µC",
+      "0,5 µC",
+      "15 µC"
+    ],
+    "answer": 1,
+    "explanation": "Q = C × V = 10 µF × 5 V = 50 µC."
+  },
+  {
+    "id": "2026-12-09-0310-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "periode-frequence",
+    "title": "Défi : le secteur à 50 Hz",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "defi",
+    "question": "Le courant du secteur en France oscille à 50 Hz. Quelle est sa période ?",
+    "choices": [
+      "50 s",
+      "0,5 s",
+      "20 ms",
+      "2 ms"
+    ],
+    "answer": 2,
+    "explanation": "T = 1 / f = 1 / 50 = 0,02 s, soit 20 ms."
+  },
+  {
+    "id": "2026-12-09-0310-informatique-2",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "pile",
+    "title": "Défi : dépiler",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 10",
+    "kind": "defi",
+    "question": "On empile 1, puis 2, puis 3. Quel élément sort au premier pop ?",
+    "choices": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Une pile est LIFO : le dernier entré, 3, sort le premier."
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "centrage",
+    "title": "Défi : chargé à l'arrière",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, masse et centrage",
+    "kind": "defi",
+    "question": "Un avion est chargé avec un centre de gravité trop en arrière. Quel est le risque ?",
+    "choices": [
+      "Il est moins stable et sort plus difficilement d'un décrochage",
+      "Il devient impossible de décoller",
+      "Il consomme moins de carburant sans inconvénient"
+    ],
+    "answer": 0,
+    "explanation": "Un centrage arrière réduit la stabilité longitudinale : l'avion réagit plus vivement et la sortie de décrochage devient plus difficile."
+  },
+  {
+    "id": "2026-12-09-0310-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "robustesse-llm",
+    "title": "Défi : dire autrement",
+    "source": "arXiv cs.RO, « A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI » (https://arxiv.org/abs/2612.08045) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Des chercheurs ont testé des planificateurs de robots fondés sur des LLM. Qu'ont-ils montré ?",
+    "choices": [
+      "Reformuler une instruction sans changer son sens peut les faire échouer",
+      "Ils comprennent toutes les reformulations",
+      "Ils échouent seulement avec des instructions très longues"
+    ],
+    "answer": 0,
+    "explanation": "Sur six types de reformulations, la plupart des systèmes échouent sur plus de la moitié des instructions d'au moins un type. Et environ un plan fautif sur huit aboutit quand même à une scène finale d'apparence correcte."
+  },
+  {
+    "id": "2026-12-09-0310-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention",
+    "title": "L'attention",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "L'attention compare une requête (query) à des clés (keys) par produit scalaire. Un softmax transforme ces scores en poids, qui servent à moyenner les valeurs (values). Le transformer divise les scores par √dₖ pour que le softmax ne sature pas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Attention(Q, K, V) = softmax(QKᵀ / √dₖ) V",
+      "legend": [
+        {
+          "symbol": "Q",
+          "meaning": "les requêtes"
+        },
+        {
+          "symbol": "K",
+          "meaning": "les clés"
+        },
+        {
+          "symbol": "V",
+          "meaning": "les valeurs"
+        },
+        {
+          "symbol": "dₖ",
+          "meaning": "la dimension des clés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "cinematique-directe",
+    "title": "La cinématique directe",
+    "source": "Lynch & Park, Modern Robotics, chapitre 4",
+    "kind": "lecture",
+    "body": "La cinématique directe (forward kinematics) calcule la position du bout du bras à partir des angles des articulations. Pour un bras plan à deux segments de longueurs L₁ et L₂, il suffit d'additionner les deux segments projetés.",
+    "diagram": {
+      "type": "formule",
+      "expression": "x = L₁ cos θ₁ + L₂ cos(θ₁ + θ₂)",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "l'abscisse du bout du bras"
+        },
+        {
+          "symbol": "L₁, L₂",
+          "meaning": "les longueurs des deux segments"
+        },
+        {
+          "symbol": "θ₁, θ₂",
+          "meaning": "les angles des deux articulations"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "constante-de-temps",
+    "title": "La constante de temps RC",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "lecture",
+    "body": "Un condensateur qui se charge à travers une résistance ne se remplit pas d'un coup. Le rythme est fixé par la constante de temps (time constant) τ = RC : au bout de τ, la tension a fait environ 63 % du chemin.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Tension atteinte pendant la charge, en % de la tension finale :",
+      "items": [
+        {
+          "label": "τ",
+          "value": 63
+        },
+        {
+          "label": "2τ",
+          "value": 86
+        },
+        {
+          "label": "3τ",
+          "value": 95
+        },
+        {
+          "label": "5τ",
+          "value": 99
+        }
+      ],
+      "caption": "Valeurs arrondies de 1 − e^(−t/τ)."
+    }
+  },
+  {
+    "id": "2026-12-09-0310-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "longueur-onde",
+    "title": "La vitesse d'une onde",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "lecture",
+    "body": "Une onde avance d'une longueur d'onde (wavelength) λ à chaque période. Sa vitesse vaut donc la longueur d'onde multipliée par la fréquence. À vitesse fixée, plus la fréquence monte, plus la longueur d'onde raccourcit.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v = λ × f",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "la vitesse de l'onde (m/s)"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "la longueur d'onde (m)"
+        },
+        {
+          "symbol": "f",
+          "meaning": "la fréquence (Hz)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "file",
+    "title": "La file",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 10",
+    "kind": "lecture",
+    "body": "Une file (queue) ajoute au bout (enqueue) et retire au début (dequeue). Le premier élément entré est le premier sorti, c'est le principe FIFO (first in, first out). Elle sert par exemple à traiter des tâches dans leur ordre d'arrivée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "enqueue : O(1)   dequeue : O(1)",
+      "legend": [
+        {
+          "symbol": "enqueue",
+          "meaning": "ajoute un élément en queue"
+        },
+        {
+          "symbol": "dequeue",
+          "meaning": "retire l'élément de tête"
+        },
+        {
+          "symbol": "O(1)",
+          "meaning": "temps constant"
+        }
+      ]
+    },
+    "analogy": "Comme la file d'attente d'une boulangerie : premier arrivé, premier servi."
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "facteur-de-charge",
+    "title": "Le facteur de charge en virage",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, aérodynamique du vol",
+    "kind": "lecture",
+    "body": "En virage incliné, l'aile doit porter le poids et en plus courber la trajectoire. Le facteur de charge (load factor) mesure ce surplus : il vaut 1/cos φ en virage en palier. À 60° d'inclinaison, l'aile porte deux fois le poids de l'avion.",
+    "diagram": {
+      "type": "formule",
+      "expression": "n = 1 / cos φ",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "le facteur de charge (en « g »)"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "l'angle d'inclinaison (bank)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "reflexion-temporelle",
+    "title": "Une réflexion dans le temps",
+    "source": "Hackaday, « Observation of Time Reflection at Optical Frequencies » (https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/)",
+    "kind": "lecture",
+    "body": "Une réflexion temporelle (time reflection) se produit quand le matériau traversé par une onde change brusquement et fortement de propriétés, par exemple son indice de réfraction (refractive index). Elle vient d'être observée aux fréquences optiques, celles de la lumière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "n = c / v",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "l'indice de réfraction du matériau"
+        },
+        {
+          "symbol": "c",
+          "meaning": "la vitesse de la lumière dans le vide"
+        },
+        {
+          "symbol": "v",
+          "meaning": "la vitesse de la lumière dans le matériau"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention",
+    "title": "Défi : diviser par √dₖ",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "defi",
+    "question": "Pourquoi l'attention du transformer divise-t-elle les produits scalaires par √dₖ ?",
+    "choices": [
+      "Des scores trop grands donnent au softmax des gradients minuscules",
+      "Pour économiser de la mémoire",
+      "Pour que les poids soient tous égaux",
+      "Pour rendre les clés binaires"
+    ],
+    "answer": 0,
+    "explanation": "Quand dₖ est grand, les produits scalaires grandissent et poussent le softmax dans des zones où ses gradients sont très petits. Diviser par √dₖ ramène les scores à une échelle raisonnable."
+  },
+  {
+    "id": "2026-12-09-0310-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "cinematique-directe",
+    "title": "Défi : bras tendu",
+    "source": "Lynch & Park, Modern Robotics, chapitre 4",
+    "kind": "defi",
+    "question": "Un bras plan a deux segments de 1 m. Les deux angles valent 0 : le bras est tendu à plat. Quelle est l'abscisse x de son extrémité ?",
+    "choices": [
+      "0 m",
+      "1 m",
+      "2 m"
+    ],
+    "answer": 2,
+    "explanation": "x = 1 × cos 0 + 1 × cos(0 + 0) = 1 + 1 = 2 m : les deux segments sont alignés."
+  },
+  {
+    "id": "2026-12-09-0310-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "constante-de-temps",
+    "title": "Défi : calculer τ",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "defi",
+    "question": "Une résistance de 1 kΩ charge un condensateur de 100 µF. Quelle est la constante de temps τ ?",
+    "choices": [
+      "0,1 s",
+      "1 s",
+      "10 ms",
+      "100 s"
+    ],
+    "answer": 0,
+    "explanation": "τ = R × C = 1 000 Ω × 0,000 1 F = 0,1 s."
+  },
+  {
+    "id": "2026-12-09-0310-physique-4",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "longueur-onde",
+    "title": "Défi : un son à 340 Hz",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "defi",
+    "question": "Le son se propage à environ 340 m/s dans l'air. Quelle est la longueur d'onde d'un son de 340 Hz ?",
+    "choices": [
+      "1 m",
+      "34 cm",
+      "3,4 m",
+      "340 m"
+    ],
+    "answer": 0,
+    "explanation": "λ = v / f = 340 / 340 = 1 m."
+  },
+  {
+    "id": "2026-12-09-0310-informatique-4",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "file",
+    "title": "Défi : pile ou file ?",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 10",
+    "kind": "defi",
+    "question": "Une imprimante doit traiter les documents dans l'ordre où ils ont été envoyés. Quelle structure choisir ?",
+    "choices": [
+      "Une file",
+      "Une pile",
+      "Peu importe"
+    ],
+    "answer": 0,
+    "explanation": "Une file est FIFO : le premier document envoyé est le premier imprimé. Une pile imprimerait d'abord le dernier."
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "facteur-de-charge",
+    "title": "Défi : virage à 60°",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, aérodynamique du vol",
+    "kind": "defi",
+    "question": "Un avion vire en palier avec 60° d'inclinaison. Quel facteur de charge subit-il ?",
+    "choices": [
+      "1 g",
+      "1,5 g",
+      "2 g",
+      "3 g"
+    ],
+    "answer": 2,
+    "explanation": "n = 1 / cos 60° = 1 / 0,5 = 2 : l'aile doit produire une portance égale à deux fois le poids."
+  },
+  {
+    "id": "2026-12-09-0310-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "detection-anomalie",
+    "title": "Défi : le drone trompé",
+    "source": "arXiv cs.RO, « FormationSense: Cooperative Anomaly Detection and Resilient Monitoring for Multi-UAV Systems » (https://arxiv.org/abs/2612.08047) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "FormationSense repère les attaques GPS dans une formation de drones (UAV). Qu'ajoute-t-il à l'analyse de chaque drone seul ?",
+    "choices": [
+      "La cohérence de la formation entre les drones",
+      "Un second récepteur GPS par drone",
+      "Un pilote humain qui surveille"
+    ],
+    "answer": 0,
+    "explanation": "Un drone seul voit les incohérences de son propre GPS, mais pas leur lien avec la formation. Comparer les drones entre eux aide à identifier celui qui est touché. Testé en simulation et sur trois drones réels."
+  },
+  {
+    "id": "2026-12-09-0310-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "transformer",
+    "title": "Le transformer, tout en attention",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "Le transformer se passe des réseaux récurrents (RNN) : il repose uniquement sur l'attention. Les mots d'une phrase sont alors traités en parallèle, ce qui accélère l'entraînement. L'ordre des mots est fourni par un encodage de position (positional encoding).",
+    "diagram": {
+      "type": "formule",
+      "expression": "sortie = Attention(Q, K, V) + encodage de position",
+      "legend": [
+        {
+          "symbol": "Attention",
+          "meaning": "relie chaque mot à tous les autres"
+        },
+        {
+          "symbol": "encodage de position",
+          "meaning": "ajouté aux entrées pour indiquer l'ordre des mots"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "cinematique-inverse",
+    "title": "La cinématique inverse",
+    "source": "Lynch & Park, Modern Robotics, chapitre 6",
+    "kind": "lecture",
+    "body": "La cinématique inverse (inverse kinematics) fait le chemin inverse : trouver les angles qui amènent le bout du bras à un point voulu. Elle peut avoir plusieurs solutions : un bras plan à deux segments atteint souvent le même point coude en haut ou coude en bas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "(x, y) → (θ₁, θ₂)",
+      "legend": [
+        {
+          "symbol": "(x, y)",
+          "meaning": "la position voulue du bout du bras"
+        },
+        {
+          "symbol": "(θ₁, θ₂)",
+          "meaning": "les angles articulaires à trouver"
+        }
+      ]
+    },
+    "analogy": "Comme poser le doigt sur un point de la table : votre coude peut le faire de plusieurs façons."
+  },
+  {
+    "id": "2026-12-09-0310-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "energie-condensateur",
+    "title": "L'énergie d'un condensateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "lecture",
+    "body": "Un condensateur chargé garde de l'énergie dans le champ électrique entre ses armatures. Elle croît avec le carré de la tension : doubler la tension multiplie l'énergie par quatre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = ½ C V²",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "l'énergie stockée (J)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "la capacité (F)"
+        },
+        {
+          "symbol": "V",
+          "meaning": "la tension (V)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-physique-5",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "types-ondes",
+    "title": "Transversale ou longitudinale",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "lecture",
+    "body": "Dans une onde transversale (transverse wave), le milieu vibre perpendiculairement à la direction de l'onde, comme une corde secouée. Dans une onde longitudinale (longitudinal wave), il vibre dans la même direction : c'est le cas du son dans l'air, fait de compressions.",
+    "diagram": {
+      "type": "formule",
+      "expression": "vibration ⊥ propagation  |  vibration ∥ propagation",
+      "legend": [
+        {
+          "symbol": "⊥",
+          "meaning": "onde transversale : corde, vagues à la surface"
+        },
+        {
+          "symbol": "∥",
+          "meaning": "onde longitudinale : son dans l'air"
+        }
+      ]
+    },
+    "analogy": "Une « ola » dans un stade est transversale ; une file de voyageurs qui se bousculent d'avant en arrière est longitudinale."
+  },
+  {
+    "id": "2026-12-09-0310-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "table-hachage",
+    "title": "La table de hachage",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 11",
+    "kind": "lecture",
+    "body": "Une table de hachage (hash table) range chaque clé dans une case calculée par une fonction de hachage (hash function). Retrouver une clé ne demande donc pas de parcourir la table : en moyenne, l'accès prend un temps constant. Deux clés peuvent tomber dans la même case : c'est une collision.",
+    "diagram": {
+      "type": "formule",
+      "expression": "case = h(clé)",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "la fonction de hachage"
+        },
+        {
+          "symbol": "clé",
+          "meaning": "ce qu'on cherche, par exemple un nom"
+        },
+        {
+          "symbol": "case",
+          "meaning": "l'emplacement où la donnée est rangée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "poussee",
+    "title": "La poussée d'un réacteur",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, équation de la poussée",
+    "kind": "lecture",
+    "body": "Un réacteur (turbojet) avale de l'air, l'accélère et le rejette plus vite vers l'arrière. Par action-réaction, l'avion est poussé vers l'avant. La poussée (thrust) dépend du débit d'air et du gain de vitesse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = ṁ × (Vₑ − V₀)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "la poussée (N)"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "le débit massique d'air (kg/s)"
+        },
+        {
+          "symbol": "Vₑ",
+          "meaning": "la vitesse des gaz en sortie"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "la vitesse de l'air en entrée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-0310-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "interpretabilite",
+    "title": "Une alerte sepsis lisible",
+    "source": "arXiv cs.LG, « A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis » (https://arxiv.org/abs/2612.08008) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Ce modèle à goulot de concepts (concept bottleneck model) suit heure par heure des scores cliniques nommés, puis prédit le sepsis à partir d'eux seuls. Chaque alerte s'explique, mais le modèle reste moins performant qu'une boîte noire (black box).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Score d'utilité officiel moyen, multiplié par 100 :",
+      "items": [
+        {
+          "label": "Concepts statiques",
+          "value": 20.1
+        },
+        {
+          "label": "Nouveau modèle",
+          "value": 29.2
+        },
+        {
+          "label": "Boîte noire XGBoost",
+          "value": 39.9
+        }
+      ],
+      "caption": "Mesuré sur 40 336 séjours en réanimation (0,201, 0,292 et 0,399)."
+    }
+  },
+  {
+    "id": "2026-12-09-0310-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "transformer",
+    "title": "Défi : l'ordre des mots",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "defi",
+    "question": "Le transformer n'a pas de récurrence. Comment connaît-il l'ordre des mots ?",
+    "choices": [
+      "On ajoute un encodage de position aux entrées",
+      "Il lit les mots un par un",
+      "Il trie les mots par ordre alphabétique"
+    ],
+    "answer": 0,
+    "explanation": "Sans récurrence ni convolution, l'attention seule ignore l'ordre. Le transformer ajoute donc à chaque entrée un encodage de position (positional encoding)."
+  },
+  {
+    "id": "2026-12-09-0310-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "cinematique-inverse",
+    "title": "Défi : coude en haut, coude en bas",
+    "source": "Lynch & Park, Modern Robotics, chapitre 6",
+    "kind": "defi",
+    "question": "Pourquoi la cinématique inverse d'un bras plan à deux segments peut-elle donner deux réponses pour un même point ?",
+    "choices": [
+      "Le point est atteignable coude en haut ou coude en bas",
+      "Le calcul est trop imprécis",
+      "Le bras a deux bouts"
+    ],
+    "answer": 0,
+    "explanation": "Deux configurations symétriques du coude amènent le bout du bras au même endroit : il faut choisir l'une d'elles."
+  },
+  {
+    "id": "2026-12-09-0310-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "energie-condensateur",
+    "title": "Défi : deux fois plus de tension",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 1",
+    "kind": "defi",
+    "question": "On charge le même condensateur sous une tension deux fois plus grande. Son énergie stockée est :",
+    "choices": [
+      "Identique",
+      "Multipliée par 2",
+      "Multipliée par 4"
+    ],
+    "answer": 2,
+    "explanation": "E = ½ C V² : la tension est au carré, donc 2² = 4 fois plus d'énergie."
+  },
+  {
+    "id": "2026-12-09-0310-physique-6",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "types-ondes",
+    "title": "Défi : le son",
+    "source": "HyperPhysics (Georgia State University), ondes",
+    "kind": "defi",
+    "question": "Le son dans l'air est une onde…",
+    "choices": [
+      "Longitudinale",
+      "Transversale",
+      "Qui ne fait pas vibrer l'air"
+    ],
+    "answer": 0,
+    "explanation": "Les molécules d'air sont comprimées puis détendues dans la direction où le son avance : l'onde est longitudinale."
+  },
+  {
+    "id": "2026-12-09-0310-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "table-hachage",
+    "title": "Défi : la collision",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 11",
+    "kind": "defi",
+    "question": "Dans une table de hachage, qu'est-ce qu'une collision ?",
+    "choices": [
+      "Deux clés différentes envoyées dans la même case",
+      "Une clé absente de la table",
+      "Une table pleine qui plante"
+    ],
+    "answer": 0,
+    "explanation": "La fonction de hachage peut donner la même case pour deux clés différentes. La table doit alors les ranger ensemble, par exemple dans une liste chaînée."
+  },
+  {
+    "id": "2026-12-09-0310-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "poussee",
+    "title": "Défi : sans gain de vitesse",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, équation de la poussée",
+    "kind": "defi",
+    "question": "Si l'air sortait du réacteur à la même vitesse qu'il y est entré, la poussée serait :",
+    "choices": [
+      "Nulle",
+      "Maximale",
+      "Égale au débit d'air"
+    ],
+    "answer": 0,
+    "explanation": "F = ṁ × (Vₑ − V₀) : si Vₑ = V₀, la différence est nulle et le réacteur ne pousse pas (en négligeant l'effet de pression en sortie)."
+  },
+  {
+    "id": "2026-12-09-0310-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "heliosphere",
+    "title": "Défi : la bulle du Soleil",
+    "source": "NASA, « NASA’s IMAP Reveals New Structures at Solar System’s Edge » (https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/)",
+    "kind": "defi",
+    "question": "La mission IMAP de la NASA révèle de nouvelles structures de l'héliosphère (heliosphere). De quoi s'agit-il ?",
+    "choices": [
+      "La bulle créée par le Soleil qui protège le système solaire",
+      "La couche la plus haute de l'atmosphère terrestre",
+      "Le noyau du Soleil"
+    ],
+    "answer": 0,
+    "explanation": "L'héliosphère est une bulle géante en forme de manche à air, créée par le Soleil, qui protège le système solaire des rayonnements et particules venus du cosmos."
+  }
+]
