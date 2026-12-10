@@ -1,0 +1,984 @@
+[
+  {
+    "id": "2026-12-10-0306-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "tokenisation",
+    "title": "Les tokens",
+    "source": "Dive into Deep Learning (d2l.ai), traitement du langage naturel",
+    "kind": "lecture",
+    "body": "Un LLM ne lit pas des lettres mais des jetons (tokens) : des morceaux de mots pris dans un vocabulaire fixe. Chaque token a un numéro, qui sert à aller chercher un vecteur (embedding) que le réseau sait traiter.",
+    "diagram": {
+      "type": "formule",
+      "expression": "x = E[t]",
+      "legend": [
+        {
+          "symbol": "t",
+          "meaning": "numéro du token dans le vocabulaire"
+        },
+        {
+          "symbol": "E",
+          "meaning": "table des embeddings, une ligne par token, apprise à l'entraînement"
+        },
+        {
+          "symbol": "x",
+          "meaning": "vecteur donné au transformer"
+        }
+      ]
+    },
+    "analogy": "Comme un dictionnaire où chaque morceau de mot renvoie à sa fiche de nombres."
+  },
+  {
+    "id": "2026-12-10-0306-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "odometrie",
+    "title": "L'odométrie",
+    "source": "Lynch & Park, Modern Robotics, chapitre 13",
+    "kind": "lecture",
+    "body": "Un robot à deux roues motrices peut estimer sa position en comptant les tours de ses roues avec ses encodeurs : c'est l'odométrie (odometry). Sa vitesse d'avance est la moyenne des vitesses des deux roues.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v = r × (ω_d + ω_g) / 2",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "vitesse d'avance du robot (m/s)"
+        },
+        {
+          "symbol": "r",
+          "meaning": "rayon des roues (m)"
+        },
+        {
+          "symbol": "ω_d, ω_g",
+          "meaning": "vitesses de rotation des roues droite et gauche (rad/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "transistor-bipolaire",
+    "title": "Le transistor bipolaire",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 2",
+    "kind": "lecture",
+    "body": "Dans un transistor bipolaire (BJT), un petit courant entrant par la base commande un courant bien plus grand entre collecteur et émetteur. Le rapport entre les deux est le gain en courant β, souvent de l'ordre de 100.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I_C = β × I_B",
+      "legend": [
+        {
+          "symbol": "I_C",
+          "meaning": "courant de collecteur, le gros courant commandé (A)"
+        },
+        {
+          "symbol": "I_B",
+          "meaning": "courant de base, le petit courant de commande (A)"
+        },
+        {
+          "symbol": "β",
+          "meaning": "gain en courant (h_FE), sans unité"
+        }
+      ]
+    },
+    "analogy": "Comme un robinet : un petit effort sur la poignée contrôle un gros débit d'eau."
+  },
+  {
+    "id": "2026-12-10-0306-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-coulomb",
+    "title": "La loi de Coulomb",
+    "source": "HyperPhysics (Georgia State University), loi de Coulomb",
+    "kind": "lecture",
+    "body": "Deux charges électriques s'attirent si elles sont de signes opposés et se repoussent si elles sont de même signe. La force diminue avec le carré de la distance : deux fois plus loin, quatre fois plus faible.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = k × q₁ × q₂ / r²",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force électrique (N)"
+        },
+        {
+          "symbol": "q₁, q₂",
+          "meaning": "charges (C, coulombs)"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance entre les charges (m)"
+        },
+        {
+          "symbol": "k",
+          "meaning": "constante de Coulomb ≈ 8,99 × 10⁹ N·m²/C²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "arbre-binaire-recherche",
+    "title": "L'arbre binaire de recherche",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 12",
+    "kind": "lecture",
+    "body": "Dans un arbre binaire de recherche (binary search tree), chaque nœud a des valeurs plus petites à gauche et plus grandes à droite. Chercher une valeur, c'est descendre en choisissant un côté à chaque nœud.",
+    "diagram": {
+      "type": "formule",
+      "expression": "recherche en O(h)",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "hauteur de l'arbre (nombre de niveaux)"
+        },
+        {
+          "symbol": "h ≈ log₂ n",
+          "meaning": "si l'arbre est équilibré, avec n valeurs"
+        },
+        {
+          "symbol": "h = n",
+          "meaning": "dans le pire cas, un arbre en ligne droite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "taux-dilution",
+    "title": "Le taux de dilution",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Turbofan Engine",
+    "kind": "lecture",
+    "body": "Dans un turbofan, une partie de l'air passe dans le cœur du moteur, où il est brûlé avec le carburant ; le reste contourne le cœur, poussé par la grande soufflante (fan). Le rapport entre les deux est le taux de dilution (bypass ratio).",
+    "diagram": {
+      "type": "formule",
+      "expression": "BPR = ṁ_secondaire / ṁ_primaire",
+      "legend": [
+        {
+          "symbol": "BPR",
+          "meaning": "taux de dilution (bypass ratio)"
+        },
+        {
+          "symbol": "ṁ_secondaire",
+          "meaning": "débit d'air qui contourne le cœur (kg/s)"
+        },
+        {
+          "symbol": "ṁ_primaire",
+          "meaning": "débit d'air qui traverse le cœur (kg/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "puissance-electrique",
+    "title": "Un data center qui lève le pied",
+    "source": "IEEE Spectrum, « New Data Center Demos an Energy-Saving Mode » (https://spectrum.ieee.org/aurora-energy-flexible-data-center)",
+    "kind": "lecture",
+    "body": "Un centre de données d'IA de 96 mégawatts, prévu pour début 2027, baissera seul sa consommation quand le réseau électrique est sous tension. Pas en passant sur des générateurs de secours : en ralentissant, en mettant en pause ou en décalant ses calculs.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = P × t",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "puissance appelée sur le réseau (W)"
+        },
+        {
+          "symbol": "t",
+          "meaning": "durée (s)"
+        },
+        {
+          "symbol": "E",
+          "meaning": "énergie consommée (J) : on peut baisser P maintenant et faire le calcul plus tard"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "tokenisation",
+    "title": "Défi : ce que lit le modèle",
+    "source": "Dive into Deep Learning (d2l.ai), traitement du langage naturel",
+    "kind": "defi",
+    "question": "Que reçoit réellement le réseau d'un LLM pour chaque token du texte ?",
+    "choices": [
+      "Les lettres une par une",
+      "Un vecteur de nombres (embedding)",
+      "Une image du mot",
+      "La définition du mot"
+    ],
+    "answer": 1,
+    "explanation": "Le texte est découpé en tokens, chaque token devient un numéro, et ce numéro sélectionne un vecteur (embedding) dans une table apprise."
+  },
+  {
+    "id": "2026-12-10-0306-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "odometrie",
+    "title": "Défi : la dérive",
+    "source": "Lynch & Park, Modern Robotics, chapitre 13",
+    "kind": "defi",
+    "question": "Pourquoi la position estimée par odométrie s'éloigne-t-elle peu à peu de la vraie position ?",
+    "choices": [
+      "Les encodeurs s'usent en quelques minutes",
+      "Les petites erreurs (glissement des roues…) s'additionnent sans repère extérieur",
+      "Le robot oublie sa position de départ",
+      "La batterie se décharge"
+    ],
+    "answer": 1,
+    "explanation": "L'odométrie ajoute des déplacements les uns aux autres : chaque petite erreur, comme un glissement de roue, s'ajoute aux précédentes et rien ne vient la corriger."
+  },
+  {
+    "id": "2026-12-10-0306-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "transistor-bipolaire",
+    "title": "Défi : un gain de 100",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 2",
+    "kind": "defi",
+    "question": "Un transistor a un gain β = 100. On injecte 0,1 mA dans la base. Quel courant de collecteur obtient-on ?",
+    "choices": [
+      "0,001 mA",
+      "1 mA",
+      "10 mA",
+      "100 mA"
+    ],
+    "answer": 2,
+    "explanation": "I_C = β × I_B = 100 × 0,1 mA = 10 mA."
+  },
+  {
+    "id": "2026-12-10-0306-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-coulomb",
+    "title": "Défi : trois fois plus loin",
+    "source": "HyperPhysics (Georgia State University), loi de Coulomb",
+    "kind": "defi",
+    "question": "On éloigne deux charges pour que leur distance soit multipliée par 3. Que devient la force entre elles ?",
+    "choices": [
+      "Divisée par 3",
+      "Divisée par 6",
+      "Divisée par 9",
+      "Inchangée"
+    ],
+    "answer": 2,
+    "explanation": "La force varie en 1/r² : si r est multipliée par 3, r² est multipliée par 9, donc la force est divisée par 9."
+  },
+  {
+    "id": "2026-12-10-0306-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "arbre-binaire-recherche",
+    "title": "Défi : chercher 7",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 12",
+    "kind": "defi",
+    "question": "La racine d'un arbre binaire de recherche vaut 10. On cherche la valeur 7. Où continuer ?",
+    "choices": [
+      "Dans le sous-arbre gauche",
+      "Dans le sous-arbre droit",
+      "Dans les deux sous-arbres",
+      "Nulle part : 7 n'est pas dans l'arbre"
+    ],
+    "answer": 0,
+    "explanation": "7 est plus petit que 10 : s'il est dans l'arbre, il est forcément à gauche de la racine. On ignore tout le côté droit."
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "taux-dilution",
+    "title": "Défi : dilution de 5",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Turbofan Engine",
+    "kind": "defi",
+    "question": "Un turbofan a un taux de dilution de 5. Quand 1 kg d'air traverse le cœur, combien d'air contourne-t-il ?",
+    "choices": [
+      "0,2 kg",
+      "1 kg",
+      "5 kg",
+      "6 kg"
+    ],
+    "answer": 2,
+    "explanation": "Le taux de dilution est le rapport débit secondaire / débit primaire : 5 × 1 kg = 5 kg d'air passent autour du cœur."
+  },
+  {
+    "id": "2026-12-10-0306-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "analyse-atteignabilite",
+    "title": "Défi : chute sur un dos-d'âne",
+    "source": "arXiv eess.SY, « Formal Analysis of Child Fall Accidents on Electric Bikes » (https://arxiv.org/abs/2612.11723) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une étude a modélisé un enfant assis à l'arrière d'un vélo électrique qui passe un ralentisseur. Quel mécanisme de chute a-t-elle identifié ?",
+    "choices": [
+      "L'enfant est éjecté vers le haut",
+      "Un glissement sur le côté quand l'enfant devient presque en apesanteur",
+      "Une chute vers l'avant au freinage",
+      "Aucune chute possible"
+    ],
+    "answer": 1,
+    "explanation": "Contre l'intuition, il n'y a pas d'éjection verticale : le siège appuie toujours sur l'enfant. La chute vient d'un glissement latéral pendant un bref quasi-apesanteur, surtout à basse vitesse sur des ralentisseurs moyens à hauts."
+  },
+  {
+    "id": "2026-12-10-0306-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "softmax",
+    "title": "Le softmax",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 6",
+    "kind": "lecture",
+    "body": "La dernière couche d'un LLM donne un score brut (logit) à chaque token du vocabulaire. Le softmax transforme ces scores en probabilités : toutes positives, et dont la somme vaut 1.",
+    "diagram": {
+      "type": "formule",
+      "expression": "pᵢ = e^(zᵢ) / Σⱼ e^(zⱼ)",
+      "legend": [
+        {
+          "symbol": "zᵢ",
+          "meaning": "score brut (logit) du token i"
+        },
+        {
+          "symbol": "e^(zᵢ)",
+          "meaning": "exponentielle : toujours positive"
+        },
+        {
+          "symbol": "Σⱼ",
+          "meaning": "somme sur tous les tokens, pour normaliser"
+        },
+        {
+          "symbol": "pᵢ",
+          "meaning": "probabilité du token i"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "robot-differentiel",
+    "title": "Tourner avec deux roues",
+    "source": "Lynch & Park, Modern Robotics, chapitre 13",
+    "kind": "lecture",
+    "body": "Un robot différentiel n'a pas de volant : il tourne en faisant aller ses roues à des vitesses différentes. Plus l'écart est grand, plus il pivote vite.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ω = r × (ω_d − ω_g) / d",
+      "legend": [
+        {
+          "symbol": "ω",
+          "meaning": "vitesse de rotation du robot sur lui-même (rad/s)"
+        },
+        {
+          "symbol": "r",
+          "meaning": "rayon des roues (m)"
+        },
+        {
+          "symbol": "ω_d, ω_g",
+          "meaning": "vitesses des roues droite et gauche (rad/s)"
+        },
+        {
+          "symbol": "d",
+          "meaning": "écartement entre les deux roues (m)"
+        }
+      ]
+    },
+    "analogy": "Comme un char d'assaut ou une tondeuse autoportée à deux leviers."
+  },
+  {
+    "id": "2026-12-10-0306-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "transistor-interrupteur",
+    "title": "Le transistor en interrupteur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 2",
+    "kind": "lecture",
+    "body": "Sans courant de base, le transistor est bloqué : interrupteur ouvert. Avec assez de courant de base, il est saturé : interrupteur fermé. C'est ainsi qu'une broche de microcontrôleur peut allumer un moteur ou une rangée de LED.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I_B > I_C / β",
+      "legend": [
+        {
+          "symbol": "I_B",
+          "meaning": "courant injecté dans la base"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "courant que la charge doit recevoir"
+        },
+        {
+          "symbol": "β",
+          "meaning": "gain en courant du transistor"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "champ-electrique",
+    "title": "Le champ électrique",
+    "source": "The Feynman Lectures on Physics, volume II, chapitre 1",
+    "kind": "lecture",
+    "body": "Une charge modifie l'espace autour d'elle : elle crée un champ électrique (electric field). Toute autre charge placée là subit une force égale à sa charge multipliée par le champ.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = q × E",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force subie (N)"
+        },
+        {
+          "symbol": "q",
+          "meaning": "charge placée dans le champ (C)"
+        },
+        {
+          "symbol": "E",
+          "meaning": "champ électrique (N/C, ou V/m)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "adresse-ip",
+    "title": "L'adresse IP",
+    "source": "MDN Web Docs, glossaire : IP Address",
+    "kind": "lecture",
+    "body": "Chaque machine sur Internet est repérée par une adresse IP. Une adresse IPv4 tient sur 32 bits, écrits en 4 nombres de 0 à 255 séparés par des points. IPv6 passe à 128 bits pour ne plus manquer d'adresses.",
+    "diagram": {
+      "type": "formule",
+      "expression": "IPv4 : 2³² ≈ 4,3 milliards d'adresses",
+      "legend": [
+        {
+          "symbol": "32",
+          "meaning": "bits d'une adresse IPv4 (4 octets)"
+        },
+        {
+          "symbol": "128",
+          "meaning": "bits d'une adresse IPv6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "altimetre",
+    "title": "L'altimètre, un baromètre",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "lecture",
+    "body": "L'altimètre ne mesure pas une hauteur : il mesure la pression de l'air, qui baisse quand on monte, et l'affiche en altitude. Le pilote doit le caler sur la pression locale, sinon l'indication est fausse.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Pression de l'air en atmosphère standard, en % de celle du niveau de la mer :",
+      "items": [
+        {
+          "label": "0 m",
+          "value": 100
+        },
+        {
+          "label": "1 500 m",
+          "value": 83
+        },
+        {
+          "label": "3 000 m",
+          "value": 69
+        },
+        {
+          "label": "5 500 m",
+          "value": 50
+        }
+      ],
+      "caption": "Atmosphère standard, valeurs arrondies"
+    }
+  },
+  {
+    "id": "2026-12-10-0306-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "verification-formelle",
+    "title": "Un LLM débloque une preuve",
+    "source": "arXiv cs.AI, « Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking » (https://arxiv.org/abs/2612.11771) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Pour prouver qu'un processeur est correct, l'algorithme IC3 reste parfois bloqué. La méthode CLAD lui fait localiser où il coince, puis un LLM lit le code du circuit et découpe ce trou en propriétés plus simples. Résultat : 66 propriétés de deux processeurs RISC-V prouvées, que l'outil seul ne prouvait pas en 5 heures.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Propriétés prouvées sur deux processeurs RISC-V :",
+      "items": [
+        {
+          "label": "rIC3 seul (5 h)",
+          "value": 0
+        },
+        {
+          "label": "avec CLAD",
+          "value": 66
+        }
+      ],
+      "caption": "Les 66 propriétés que rIC3 ne prouvait pas en 5 heures"
+    }
+  },
+  {
+    "id": "2026-12-10-0306-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "softmax",
+    "title": "Défi : la somme du softmax",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 6",
+    "kind": "defi",
+    "question": "Après un softmax sur tout le vocabulaire, combien vaut la somme des probabilités ?",
+    "choices": [
+      "0",
+      "1",
+      "Le nombre de tokens",
+      "Ça dépend des scores"
+    ],
+    "answer": 1,
+    "explanation": "Chaque exponentielle est divisée par la somme de toutes les exponentielles : les résultats s'additionnent donc toujours à 1, quels que soient les scores."
+  },
+  {
+    "id": "2026-12-10-0306-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "robot-differentiel",
+    "title": "Défi : roues à la même vitesse",
+    "source": "Lynch & Park, Modern Robotics, chapitre 13",
+    "kind": "defi",
+    "question": "Les deux roues d'un robot différentiel tournent exactement à la même vitesse, dans le même sens. Que fait le robot ?",
+    "choices": [
+      "Il tourne à droite",
+      "Il tourne sur place",
+      "Il avance en ligne droite",
+      "Il s'arrête"
+    ],
+    "answer": 2,
+    "explanation": "Si ω_d = ω_g, l'écart est nul donc ω = 0 : le robot ne tourne pas et avance tout droit à la vitesse v."
+  },
+  {
+    "id": "2026-12-10-0306-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "transistor-interrupteur",
+    "title": "Défi : bloqué ou saturé",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 2",
+    "kind": "defi",
+    "question": "On coupe tout courant dans la base d'un transistor bipolaire utilisé en interrupteur. Que devient la charge branchée sur le collecteur ?",
+    "choices": [
+      "Elle reçoit le courant maximal",
+      "Elle ne reçoit pratiquement plus de courant",
+      "Elle reçoit la moitié du courant",
+      "Le courant s'inverse"
+    ],
+    "answer": 1,
+    "explanation": "Sans courant de base, le transistor est bloqué : il se comporte comme un interrupteur ouvert, donc la charge est coupée."
+  },
+  {
+    "id": "2026-12-10-0306-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "champ-electrique",
+    "title": "Défi : une charge dans un champ",
+    "source": "The Feynman Lectures on Physics, volume II, chapitre 1",
+    "kind": "defi",
+    "question": "Une charge de 0,01 C est placée dans un champ électrique de 100 N/C. Quelle force subit-elle ?",
+    "choices": [
+      "0,0001 N",
+      "1 N",
+      "100 N",
+      "10 000 N"
+    ],
+    "answer": 1,
+    "explanation": "F = q × E = 0,01 C × 100 N/C = 1 N."
+  },
+  {
+    "id": "2026-12-10-0306-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "adresse-ip",
+    "title": "Défi : pourquoi 255 ?",
+    "source": "MDN Web Docs, glossaire : IP Address",
+    "kind": "defi",
+    "question": "Dans une adresse IPv4 comme 192.168.1.20, pourquoi chaque nombre va-t-il de 0 à 255 ?",
+    "choices": [
+      "C'est une convention sans raison technique",
+      "Chaque nombre est codé sur un octet, soit 8 bits et 256 valeurs",
+      "Il n'existe que 255 pays",
+      "Chaque nombre est codé sur 255 bits"
+    ],
+    "answer": 1,
+    "explanation": "Les 32 bits sont découpés en 4 octets. Un octet de 8 bits peut prendre 2⁸ = 256 valeurs, de 0 à 255."
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "altimetre",
+    "title": "Défi : vers une basse pression",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "defi",
+    "question": "Un avion vole d'une zone de haute pression vers une zone de basse pression sans recaler l'altimètre. Que se passe-t-il ?",
+    "choices": [
+      "L'avion est plus haut que ce qu'indique l'altimètre",
+      "L'avion est plus bas que ce qu'indique l'altimètre",
+      "L'indication reste juste",
+      "L'altimètre affiche zéro"
+    ],
+    "answer": 1,
+    "explanation": "La pression extérieure baisse, ce que l'altimètre lit comme une montée. Pour garder la même indication, le pilote descend sans le savoir : l'avion est plus bas qu'affiché."
+  },
+  {
+    "id": "2026-12-10-0306-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "regression",
+    "title": "Défi : prédire une orbite",
+    "source": "arXiv eess.SY, « SOPEG: Short-Term Orbit Prediction and Ephemeris Generation for LEO Satellites » (https://arxiv.org/abs/2612.11720) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Des chercheurs ont comparé plusieurs modèles d'apprentissage pour prédire la position d'un satellite en orbite basse. Lequel a été le plus précis et le plus robuste ?",
+    "choices": [
+      "Un grand réseau de neurones profond",
+      "Une régression polynomiale de degré 3",
+      "Un modèle de langage",
+      "Une simple moyenne des positions passées"
+    ],
+    "answer": 1,
+    "explanation": "Dans l'étude SOPEG, une régression polynomiale du troisième degré a battu les autres modèles testés : un modèle simple peut suffire quand la physique du problème est régulière."
+  },
+  {
+    "id": "2026-12-10-0306-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "temperature",
+    "title": "La température",
+    "source": "Hugging Face, documentation Transformers, génération de texte",
+    "kind": "lecture",
+    "body": "Avant le softmax, on peut diviser les scores par une température (temperature) T. Sous 1, les écarts grossissent et le modèle choisit presque toujours le token favori ; au-dessus de 1, les probabilités s'aplatissent et le texte devient plus varié.",
+    "diagram": {
+      "type": "formule",
+      "expression": "pᵢ = e^(zᵢ/T) / Σⱼ e^(zⱼ/T)",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "température, réglée au moment de générer"
+        },
+        {
+          "symbol": "zᵢ",
+          "meaning": "score brut (logit) du token i"
+        },
+        {
+          "symbol": "pᵢ",
+          "meaning": "probabilité de tirer le token i"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "grille-occupation",
+    "title": "La carte d'occupation",
+    "source": "Documentation ROS, message nav_msgs/OccupancyGrid",
+    "kind": "lecture",
+    "body": "Pour naviguer, ROS représente souvent le monde par une grille d'occupation (occupancy grid). Chaque case contient la probabilité qu'elle soit occupée, de 0 à 100, ou -1 si elle est encore inconnue.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Exemples de cases d'une grille :",
+      "items": [
+        {
+          "label": "couloir dégagé",
+          "value": 0
+        },
+        {
+          "label": "case douteuse",
+          "value": 50
+        },
+        {
+          "label": "mur",
+          "value": 100
+        }
+      ],
+      "caption": "Exemples d'illustration ; une case jamais observée vaut -1"
+    }
+  },
+  {
+    "id": "2026-12-10-0306-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "mosfet",
+    "title": "Le MOSFET, commandé en tension",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 3",
+    "kind": "lecture",
+    "body": "Le MOSFET se commande par une tension entre grille (gate) et source, pas par un courant. La grille est isolée par une fine couche d'oxyde : en régime établi, elle ne consomme quasiment aucun courant.",
+    "diagram": {
+      "type": "formule",
+      "expression": "conduit si V_GS > V_GS(th)",
+      "legend": [
+        {
+          "symbol": "V_GS",
+          "meaning": "tension entre grille et source (V)"
+        },
+        {
+          "symbol": "V_GS(th)",
+          "meaning": "tension de seuil (threshold) donnée par la fiche technique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-magnetique",
+    "title": "La force magnétique",
+    "source": "HyperPhysics (Georgia State University), force magnétique",
+    "kind": "lecture",
+    "body": "Un champ magnétique n'agit que sur une charge en mouvement. La force est perpendiculaire à la vitesse et au champ : elle dévie la charge sans changer la valeur de sa vitesse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = q × v × B × sin θ",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "charge (C)"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de la charge (m/s)"
+        },
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique (T, teslas)"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angle entre la vitesse et le champ"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dns",
+    "title": "Le DNS, annuaire d'Internet",
+    "source": "MDN Web Docs, glossaire : DNS",
+    "kind": "lecture",
+    "body": "Les humains retiennent des noms de domaine, les machines utilisent des adresses IP. Le DNS (Domain Name System) fait la traduction : avant de contacter un site, le navigateur demande à un serveur DNS l'adresse IP qui correspond au nom.",
+    "diagram": {
+      "type": "formule",
+      "expression": "nom de domaine → DNS → adresse IP",
+      "legend": [
+        {
+          "symbol": "nom de domaine",
+          "meaning": "adresse lisible, par exemple developer.mozilla.org"
+        },
+        {
+          "symbol": "DNS",
+          "meaning": "système de serveurs qui répond aux requêtes de traduction"
+        },
+        {
+          "symbol": "adresse IP",
+          "meaning": "numéro de la machine à contacter"
+        }
+      ]
+    },
+    "analogy": "Comme le répertoire d'un téléphone : on cherche un nom, il donne le numéro."
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "triangle-vent",
+    "title": "Cap et route avec du vent",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 16",
+    "kind": "lecture",
+    "body": "Un avion se déplace dans une masse d'air qui elle-même bouge avec le vent. Sa trajectoire au sol (route) est la somme de sa vitesse dans l'air et de la vitesse du vent : pour suivre une route, il faut orienter le nez un peu face au vent.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_sol = V_air + V_vent (vecteurs)",
+      "legend": [
+        {
+          "symbol": "V_sol",
+          "meaning": "vitesse et route par rapport au sol"
+        },
+        {
+          "symbol": "V_air",
+          "meaning": "vitesse et cap de l'avion dans l'air"
+        },
+        {
+          "symbol": "V_vent",
+          "meaning": "vitesse et direction du vent"
+        }
+      ]
+    },
+    "analogy": "Comme traverser une rivière à la nage : on vise un peu en amont pour arriver en face."
+  },
+  {
+    "id": "2026-12-10-0306-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "loi-echelle",
+    "title": "Plus gros, plus précis",
+    "source": "arXiv cs.RO, « Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2 » (https://arxiv.org/abs/2612.11790) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Une équipe a entraîné cinq modèles du monde (world models) du robot quadrupède Unitree Go2, de 8 à 120 millions de paramètres, pour prédire ses mouvements à partir des commandes. L'erreur baisse quand le modèle grossit et quand il voit plus de données, en suivant une loi régulière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "erreur ≈ 0,202 + 0,00775 n^(−0,863) + 0,229 d^(−0,246)",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "taille du modèle, en unités de 30 millions de paramètres"
+        },
+        {
+          "symbol": "d",
+          "meaning": "données vues, en milliards de transitions"
+        },
+        {
+          "symbol": "0,202",
+          "meaning": "plancher d'erreur sur la grille testée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-0306-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "temperature",
+    "title": "Défi : température basse",
+    "source": "Hugging Face, documentation Transformers, génération de texte",
+    "kind": "defi",
+    "question": "Que se passe-t-il si on baisse fortement la température pendant la génération ?",
+    "choices": [
+      "Le modèle choisit presque toujours le token le plus probable",
+      "Le modèle choisit les tokens au hasard",
+      "Le modèle apprend plus vite",
+      "Les réponses deviennent plus longues"
+    ],
+    "answer": 0,
+    "explanation": "Diviser les scores par un petit T creuse les écarts : après le softmax, le token favori récupère presque toute la probabilité."
+  },
+  {
+    "id": "2026-12-10-0306-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "grille-occupation",
+    "title": "Défi : une case à -1",
+    "source": "Documentation ROS, message nav_msgs/OccupancyGrid",
+    "kind": "defi",
+    "question": "Dans une grille d'occupation ROS, que signifie une case qui vaut -1 ?",
+    "choices": [
+      "La case est libre",
+      "La case est un obstacle",
+      "On ne sait pas encore ce qu'elle contient",
+      "Le robot est dessus"
+    ],
+    "answer": 2,
+    "explanation": "Les valeurs 0 à 100 sont des probabilités d'occupation ; -1 est réservé aux cases inconnues, que les capteurs n'ont pas encore observées."
+  },
+  {
+    "id": "2026-12-10-0306-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "mosfet",
+    "title": "Défi : la grille",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 3",
+    "kind": "defi",
+    "question": "Pourquoi la grille d'un MOSFET ne consomme-t-elle presque pas de courant une fois la tension établie ?",
+    "choices": [
+      "Elle est isolée du canal par une couche d'oxyde",
+      "Elle est reliée directement à la masse",
+      "Elle a une résistance nulle",
+      "Le courant passe par la base"
+    ],
+    "answer": 0,
+    "explanation": "La grille est séparée du canal par un isolant (l'oxyde) : elle agit par la tension qu'elle impose, sans qu'un courant continu ne la traverse."
+  },
+  {
+    "id": "2026-12-10-0306-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-magnetique",
+    "title": "Défi : le long du champ",
+    "source": "HyperPhysics (Georgia State University), force magnétique",
+    "kind": "defi",
+    "question": "Un électron se déplace exactement dans la direction du champ magnétique. Quelle force magnétique subit-il ?",
+    "choices": [
+      "Une force maximale",
+      "Aucune force",
+      "Une force qui le freine",
+      "Une force qui l'accélère"
+    ],
+    "answer": 1,
+    "explanation": "Vitesse et champ sont parallèles, donc θ = 0 et sin θ = 0 : la force magnétique est nulle."
+  },
+  {
+    "id": "2026-12-10-0306-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dns",
+    "title": "Défi : le rôle du DNS",
+    "source": "MDN Web Docs, glossaire : DNS",
+    "kind": "defi",
+    "question": "Vous tapez un nom de site dans le navigateur. À quoi sert d'abord le DNS ?",
+    "choices": [
+      "À chiffrer la page",
+      "À trouver l'adresse IP qui correspond au nom",
+      "À afficher la page plus vite",
+      "À vérifier le mot de passe"
+    ],
+    "answer": 1,
+    "explanation": "Les machines communiquent avec des adresses IP : le DNS traduit le nom de domaine en adresse IP avant que le navigateur puisse contacter le serveur."
+  },
+  {
+    "id": "2026-12-10-0306-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "triangle-vent",
+    "title": "Défi : vent venant de gauche",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 16",
+    "kind": "defi",
+    "question": "Pour suivre une route plein nord avec un vent venant de l'ouest (de la gauche), où le pilote oriente-t-il le nez de l'avion ?",
+    "choices": [
+      "Exactement plein nord",
+      "Un peu à gauche du nord, face au vent",
+      "Un peu à droite du nord",
+      "Plein ouest"
+    ],
+    "answer": 1,
+    "explanation": "Le vent d'ouest pousse l'avion vers l'est. Pour compenser cette dérive, le pilote tourne le nez un peu vers l'ouest, c'est-à-dire face au vent."
+  },
+  {
+    "id": "2026-12-10-0306-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "annee-lumiere",
+    "title": "Défi : le duo de trous noirs",
+    "source": "NASA, « NASA’s Chandra Confirms Record-Breaking Black Hole Pair » (https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/)",
+    "kind": "defi",
+    "question": "Le télescope Chandra a confirmé la paire de trous noirs supermassifs la plus serrée connue à sa distance : 570 années-lumière d'écart. Qu'est-ce qu'une année-lumière ?",
+    "choices": [
+      "Une durée",
+      "Une distance : celle parcourue par la lumière en un an",
+      "Une vitesse",
+      "Une masse"
+    ],
+    "answer": 1,
+    "explanation": "Malgré son nom, l'année-lumière est une distance. Les deux trous noirs sont si éloignés de nous qu'on les voit dans l'Univers jeune, et pourtant séparés de seulement 570 années-lumière."
+  }
+]

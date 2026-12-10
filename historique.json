@@ -18,7 +18,13 @@
       "L'attention",
       "Défi : diviser par √dₖ",
       "Le transformer, tout en attention",
-      "Défi : l'ordre des mots"
+      "Défi : l'ordre des mots",
+      "Les tokens",
+      "Défi : ce que lit le modèle",
+      "Le softmax",
+      "Défi : la somme du softmax",
+      "La température",
+      "Défi : température basse"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -38,7 +44,13 @@
       "La cinématique directe",
       "Défi : bras tendu",
       "La cinématique inverse",
-      "Défi : coude en haut, coude en bas"
+      "Défi : coude en haut, coude en bas",
+      "L'odométrie",
+      "Défi : la dérive",
+      "Tourner avec deux roues",
+      "Défi : roues à la même vitesse",
+      "La carte d'occupation",
+      "Défi : une case à -1"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -58,7 +70,13 @@
       "La constante de temps RC",
       "Défi : calculer τ",
       "L'énergie d'un condensateur",
-      "Défi : deux fois plus de tension"
+      "Défi : deux fois plus de tension",
+      "Le transistor bipolaire",
+      "Défi : un gain de 100",
+      "Le transistor en interrupteur",
+      "Défi : bloqué ou saturé",
+      "Le MOSFET, commandé en tension",
+      "Défi : la grille"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -78,7 +96,13 @@
       "La vitesse d'une onde",
       "Défi : un son à 340 Hz",
       "Transversale ou longitudinale",
-      "Défi : le son"
+      "Défi : le son",
+      "La loi de Coulomb",
+      "Défi : trois fois plus loin",
+      "Le champ électrique",
+      "Défi : une charge dans un champ",
+      "La force magnétique",
+      "Défi : le long du champ"
     ],
     "informatique": [
       "Bits et octets",
@@ -98,7 +122,13 @@
       "La file",
       "Défi : pile ou file ?",
       "La table de hachage",
-      "Défi : la collision"
+      "Défi : la collision",
+      "L'arbre binaire de recherche",
+      "Défi : chercher 7",
+      "L'adresse IP",
+      "Défi : pourquoi 255 ?",
+      "Le DNS, annuaire d'Internet",
+      "Défi : le rôle du DNS"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -118,7 +148,13 @@
       "Le facteur de charge en virage",
       "Défi : virage à 60°",
       "La poussée d'un réacteur",
-      "Défi : sans gain de vitesse"
+      "Défi : sans gain de vitesse",
+      "Le taux de dilution",
+      "Défi : dilution de 5",
+      "L'altimètre, un baromètre",
+      "Défi : vers une basse pression",
+      "Cap et route avec du vent",
+      "Défi : vent venant de gauche"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -138,7 +174,13 @@
       "Une réflexion dans le temps",
       "Défi : le drone trompé",
       "Une alerte sepsis lisible",
-      "Défi : la bulle du Soleil"
+      "Défi : la bulle du Soleil",
+      "Un data center qui lève le pied",
+      "Défi : chute sur un dos-d'âne",
+      "Un LLM débloque une preuve",
+      "Défi : prédire une orbite",
+      "Plus gros, plus précis",
+      "Défi : le duo de trous noirs"
     ]
   },
   "liens": [
@@ -159,6 +201,12 @@
     "https://arxiv.org/abs/2612.08045",
     "https://arxiv.org/abs/2612.08047",
     "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
-    "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+    "https://arxiv.org/abs/2612.11771",
+    "https://arxiv.org/abs/2612.11790",
+    "https://arxiv.org/abs/2612.11720",
+    "https://arxiv.org/abs/2612.11723",
+    "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
   ]
 }
