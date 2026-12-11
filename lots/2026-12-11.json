@@ -1,0 +1,969 @@
+[
+  {
+    "id": "2026-12-11-0307-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "entropie-croisee",
+    "title": "Prédire le token suivant",
+    "source": "Dive into Deep Learning (d2l.ai), modèles de langage",
+    "kind": "lecture",
+    "body": "Un LLM s'entraîne sur une tâche simple : prédire le token suivant d'un texte. Sa fonction de coût est l'entropie croisée (cross-entropy) : moins le modèle donne de probabilité au bon token, plus le coût est élevé.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = −log p(t)",
+      "legend": [
+        {
+          "symbol": "t",
+          "meaning": "le vrai token suivant dans le texte"
+        },
+        {
+          "symbol": "p(t)",
+          "meaning": "probabilité que le modèle donne à ce token"
+        },
+        {
+          "symbol": "L",
+          "meaning": "coût pour cette prédiction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "temps-de-vol",
+    "title": "Le lidar, au temps de vol",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chapitre 5",
+    "kind": "lecture",
+    "body": "Un lidar envoie une impulsion laser et chronomètre son retour après réflexion sur un obstacle : c'est la mesure par temps de vol (time of flight). La lumière fait l'aller-retour, d'où la division par deux.",
+    "diagram": {
+      "type": "formule",
+      "expression": "d = c × t / 2",
+      "legend": [
+        {
+          "symbol": "d",
+          "meaning": "distance de l'obstacle (m)"
+        },
+        {
+          "symbol": "c",
+          "meaning": "vitesse de la lumière ≈ 3 × 10⁸ m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "durée de l'aller-retour (s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "resistance-led",
+    "title": "Une LED sur une broche",
+    "source": "Documentation Arduino",
+    "kind": "lecture",
+    "body": "Une broche de sortie d'un microcontrôleur passe à l'état haut (HIGH), par exemple 5 V sur une Arduino Uno. Pour y brancher une LED, on ajoute une résistance en série : elle limite le courant, qui sinon pourrait abîmer la LED et la broche.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R = (V_broche − V_LED) / I",
+      "legend": [
+        {
+          "symbol": "V_broche",
+          "meaning": "tension de la broche à l'état haut (V)"
+        },
+        {
+          "symbol": "V_LED",
+          "meaning": "tension aux bornes de la LED allumée, environ 2 V pour une rouge"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant voulu dans la LED (A)"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance à mettre en série (Ω)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "induction-faraday",
+    "title": "L'induction",
+    "source": "HyperPhysics (Georgia State University), loi de Faraday",
+    "kind": "lecture",
+    "body": "Quand le flux magnétique qui traverse une bobine varie, une tension apparaît à ses bornes : c'est l'induction électromagnétique (loi de Faraday). Plus la variation est rapide, plus la tension est grande ; un flux constant ne produit rien.",
+    "diagram": {
+      "type": "formule",
+      "expression": "e = −N × ΔΦ / Δt",
+      "legend": [
+        {
+          "symbol": "e",
+          "meaning": "tension induite (V)"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre de spires de la bobine"
+        },
+        {
+          "symbol": "ΔΦ",
+          "meaning": "variation du flux magnétique (Wb)"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "durée de cette variation (s)"
+        }
+      ]
+    },
+    "analogy": "C'est le principe de l'alternateur : un aimant qui tourne près d'une bobine produit du courant."
+  },
+  {
+    "id": "2026-12-11-0307-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "port-reseau",
+    "title": "Le port, une porte par programme",
+    "source": "MDN Web Docs, glossaire : Port",
+    "kind": "lecture",
+    "body": "L'adresse IP désigne une machine ; le port (port) désigne le programme qui doit recevoir les données sur cette machine. C'est un nombre de 0 à 65 535 : par convention, un serveur web écoute le port 80 en HTTP et 443 en HTTPS.",
+    "diagram": {
+      "type": "formule",
+      "expression": "192.168.1.10:443",
+      "legend": [
+        {
+          "symbol": "192.168.1.10",
+          "meaning": "l'adresse IP : la machine"
+        },
+        {
+          "symbol": "443",
+          "meaning": "le port : le programme visé, ici un serveur HTTPS"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "nombre-mach",
+    "title": "Le nombre de Mach",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Mach Number",
+    "kind": "lecture",
+    "body": "Le nombre de Mach compare la vitesse d'un avion à celle du son dans l'air qui l'entoure. Or la vitesse du son dépend de la température : environ 340 m/s au niveau de la mer par 15 °C, moins dans l'air froid de l'altitude.",
+    "diagram": {
+      "type": "formule",
+      "expression": "M = V / a",
+      "legend": [
+        {
+          "symbol": "M",
+          "meaning": "nombre de Mach, sans unité"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse de l'avion (m/s)"
+        },
+        {
+          "symbol": "a",
+          "meaning": "vitesse du son dans l'air ambiant (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "tcp-udp",
+    "title": "Des fichiers en morceaux depuis la stratosphère",
+    "source": "arXiv eess.SY, « From Sky to Screen - Improving File Downlinking over Error-Prone, Omni-directional Links from the Stratosphere » (https://arxiv.org/abs/2612.13703) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les ballons d'astronomie comme SuperBIT envoient beaucoup de données par des liaisons qui perdent des paquets. Un nouveau système découpe chaque fichier en morceaux de taille fixe (chunks) : seuls les morceaux abîmés ou manquants sont renvoyés, ce qui économise la bande passante.",
+    "diagram": {
+      "type": "formule",
+      "expression": "fichier = morceau₁ + … + morceauₙ",
+      "legend": [
+        {
+          "symbol": "morceauᵢ",
+          "meaning": "bloc de taille fixe, avec ses métadonnées"
+        },
+        {
+          "symbol": "renvoi",
+          "meaning": "seulement les morceaux perdus ou corrompus, pas tout le fichier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "entropie-croisee",
+    "title": "Défi : une prédiction parfaite",
+    "source": "Dive into Deep Learning (d2l.ai), modèles de langage",
+    "kind": "defi",
+    "question": "Le modèle donne une probabilité de 1 au bon token suivant. Que vaut le coût −log p ?",
+    "choices": [
+      "0",
+      "1",
+      "L'infini",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "log 1 = 0, donc le coût est nul. Plus la probabilité du bon token baisse vers 0, plus le coût grimpe."
+  },
+  {
+    "id": "2026-12-11-0307-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "temps-de-vol",
+    "title": "Défi : un écho en 20 ns",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chapitre 5",
+    "kind": "defi",
+    "question": "Un lidar reçoit l'écho de son impulsion 20 nanosecondes après l'émission. À quelle distance est l'obstacle ?",
+    "choices": [
+      "3 m",
+      "6 m",
+      "30 cm",
+      "60 m"
+    ],
+    "answer": 0,
+    "explanation": "c × t = 3 × 10⁸ × 20 × 10⁻⁹ = 6 m : c'est l'aller-retour. L'obstacle est donc à 3 m."
+  },
+  {
+    "id": "2026-12-11-0307-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "resistance-led",
+    "title": "Défi : choisir la résistance",
+    "source": "Documentation Arduino",
+    "kind": "defi",
+    "question": "Broche à 5 V, LED qui prend 2 V, courant voulu de 15 mA. Quelle résistance mettre en série ?",
+    "choices": [
+      "133 Ω",
+      "200 Ω",
+      "333 Ω",
+      "1 000 Ω"
+    ],
+    "answer": 1,
+    "explanation": "La résistance reçoit 5 − 2 = 3 V. R = 3 / 0,015 = 200 Ω."
+  },
+  {
+    "id": "2026-12-11-0307-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "induction-faraday",
+    "title": "Défi : un aimant immobile",
+    "source": "HyperPhysics (Georgia State University), loi de Faraday",
+    "kind": "defi",
+    "question": "Un aimant est posé, immobile, au centre d'une bobine. Quelle tension mesure-t-on aux bornes de la bobine ?",
+    "choices": [
+      "Une tension constante",
+      "Zéro",
+      "Une tension qui augmente",
+      "Une tension alternative"
+    ],
+    "answer": 1,
+    "explanation": "La tension induite vient de la variation du flux. Aimant immobile, flux constant : ΔΦ = 0, donc aucune tension."
+  },
+  {
+    "id": "2026-12-11-0307-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "port-reseau",
+    "title": "Défi : le port de HTTPS",
+    "source": "MDN Web Docs, glossaire : Port",
+    "kind": "defi",
+    "question": "Votre navigateur ouvre https://exemple.fr sans préciser de port. Quel port vise-t-il ?",
+    "choices": [
+      "80",
+      "443",
+      "53",
+      "8080"
+    ],
+    "answer": 1,
+    "explanation": "Sans port indiqué, le navigateur prend le port par défaut du protocole : 443 pour HTTPS (80 pour HTTP)."
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "nombre-mach",
+    "title": "Défi : même vitesse, air plus froid",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Mach Number",
+    "kind": "defi",
+    "question": "Un avion garde la même vitesse en montant dans un air plus froid. Que fait son nombre de Mach ?",
+    "choices": [
+      "Il augmente",
+      "Il diminue",
+      "Il ne change pas"
+    ],
+    "answer": 0,
+    "explanation": "Dans l'air plus froid, le son va moins vite : a baisse. Avec V inchangée, M = V / a augmente."
+  },
+  {
+    "id": "2026-12-11-0307-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "calcul-cpu-gpu",
+    "title": "Défi : de vieux GPU utiles",
+    "source": "arXiv cs.AI, « Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference » (https://arxiv.org/abs/2612.13878) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Myla fait tourner localement des modèles à mélange d'experts (Mixture-of-Experts) sur des machines CPU-GPU modestes. Quelle est son idée clé ?",
+    "choices": [
+      "Envoyer les calculs dans le cloud",
+      "Faire du processeur (CPU) un vrai moteur de calcul aux côtés du GPU",
+      "Garder un seul expert du modèle",
+      "Se passer complètement du GPU"
+    ],
+    "answer": 1,
+    "explanation": "Myla ne traite plus le CPU comme un simple lieu de délestage : il décide où calculer chaque expert. Sur sept machines, il va en moyenne 1,35 fois plus vite que llama.cpp optimisé."
+  },
+  {
+    "id": "2026-12-11-0307-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "surapprentissage",
+    "title": "Le surapprentissage",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 5",
+    "kind": "lecture",
+    "body": "Un modèle qui apprend par cœur ses exemples d'entraînement peut échouer sur des données nouvelles : c'est le surapprentissage (overfitting). On le repère avec un jeu de validation (validation set) mis à part : son erreur remonte alors que celle d'entraînement baisse encore.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Erreur après un entraînement trop long",
+      "items": [
+        {
+          "label": "Entraînement",
+          "value": 10
+        },
+        {
+          "label": "Validation",
+          "value": 45
+        }
+      ],
+      "caption": "Valeurs illustratives : c'est l'écart entre les deux erreurs qui signale le surapprentissage."
+    },
+    "analogy": "Comme un élève qui apprend les corrigés par cœur et sèche devant un nouvel exercice."
+  },
+  {
+    "id": "2026-12-11-0307-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "recherche-a-etoile",
+    "title": "A*, le plus court chemin",
+    "source": "Lynch & Park, Modern Robotics, chapitre 10",
+    "kind": "lecture",
+    "body": "Pour planifier un trajet sur une grille, l'algorithme A* (A star) explore d'abord les cases les plus prometteuses. Il additionne le coût déjà parcouru depuis le départ et une estimation optimiste du coût restant jusqu'au but.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f = g + h",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "note d'une case : la plus petite est explorée en premier"
+        },
+        {
+          "symbol": "g",
+          "meaning": "coût du chemin depuis le départ"
+        },
+        {
+          "symbol": "h",
+          "meaning": "estimation du coût restant, par exemple la distance à vol d'oiseau"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "convertisseur-analogique-numerique",
+    "title": "Lire une tension",
+    "source": "Documentation Arduino, analogRead()",
+    "kind": "lecture",
+    "body": "Un microcontrôleur ne manipule que des nombres. Son convertisseur analogique-numérique (ADC) transforme une tension en entier : sur une Arduino Uno, analogRead() renvoie 0 pour 0 V et 1023 pour 5 V, soit 10 bits.",
+    "diagram": {
+      "type": "formule",
+      "expression": "N = V / V_ref × 1023",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "valeur lue, de 0 à 1023"
+        },
+        {
+          "symbol": "V",
+          "meaning": "tension mesurée sur la broche (V)"
+        },
+        {
+          "symbol": "V_ref",
+          "meaning": "tension de référence, 5 V par défaut sur une Uno"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "longueur-onde",
+    "title": "Longueur d'onde et fréquence",
+    "source": "HyperPhysics (Georgia State University), ondes électromagnétiques",
+    "kind": "lecture",
+    "body": "La lumière, la radio et le wifi sont des ondes électromagnétiques : dans le vide, elles avancent toutes à la vitesse c. Leur longueur d'onde (wavelength) et leur fréquence sont liées : plus la fréquence monte, plus la longueur d'onde raccourcit.",
+    "diagram": {
+      "type": "formule",
+      "expression": "c = λ × f",
+      "legend": [
+        {
+          "symbol": "c",
+          "meaning": "vitesse de la lumière ≈ 3 × 10⁸ m/s"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "longueur d'onde (m)"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence (Hz)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tcp-udp",
+    "title": "TCP, la livraison garantie",
+    "source": "MDN Web Docs, glossaire : TCP",
+    "kind": "lecture",
+    "body": "TCP ouvre une connexion par une poignée de main (handshake) en trois messages, puis numérote les données et renvoie celles qui se perdent : tout arrive, dans l'ordre. UDP envoie sans connexion ni renvoi : plus simple et plus rapide, mais sans garantie.",
+    "diagram": {
+      "type": "formule",
+      "expression": "SYN → SYN-ACK → ACK",
+      "legend": [
+        {
+          "symbol": "SYN",
+          "meaning": "le client demande l'ouverture de la connexion"
+        },
+        {
+          "symbol": "SYN-ACK",
+          "meaning": "le serveur accepte"
+        },
+        {
+          "symbol": "ACK",
+          "meaning": "le client confirme : la connexion est ouverte"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-indiquee",
+    "title": "Vitesse indiquée, vitesse vraie",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "lecture",
+    "body": "L'anémomètre mesure la pression de l'air qui entre dans le tube de Pitot, pas directement la vitesse. En altitude, l'air est moins dense : pour une même vitesse indiquée (IAS), l'avion avance plus vite dans l'air, c'est la vitesse vraie (TAS).",
+    "diagram": {
+      "type": "formule",
+      "expression": "q = ½ × ρ × V²",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "pression dynamique, ce que mesure l'anémomètre (Pa)"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air (kg/m³), plus faible en altitude"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse vraie de l'avion par rapport à l'air (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "etiquettes-bruitees",
+    "title": "Apprendre malgré des étiquettes fausses",
+    "source": "arXiv cs.LG, « Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels » (https://arxiv.org/abs/2612.13761) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un réseau de neurones peut apprendre par cœur des étiquettes fausses (noisy labels). Darwinian Training suit l'historique d'entraînement de chaque exemple pour estimer sa fiabilité, et ajuste en continu son poids dans la fonction de coût, sans réseau supplémentaire ni données de validation propres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = Σ wᵢ × ℓᵢ",
+      "legend": [
+        {
+          "symbol": "ℓᵢ",
+          "meaning": "coût sur l'exemple i"
+        },
+        {
+          "symbol": "wᵢ",
+          "meaning": "poids de l'exemple i, toujours strictement positif, ajusté selon son historique"
+        },
+        {
+          "symbol": "L",
+          "meaning": "coût total que l'entraînement fait baisser"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "surapprentissage",
+    "title": "Défi : la validation remonte",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 5",
+    "kind": "defi",
+    "question": "Pendant l'entraînement, l'erreur d'entraînement baisse toujours mais l'erreur de validation remonte. Que se passe-t-il ?",
+    "choices": [
+      "Le taux d'apprentissage est trop petit",
+      "Le modèle surapprend ses exemples d'entraînement",
+      "Le jeu de validation est trop grand",
+      "Le modèle n'a encore rien appris"
+    ],
+    "answer": 1,
+    "explanation": "Le modèle colle de mieux en mieux à ses exemples mais généralise de moins en moins bien : c'est le signe du surapprentissage (overfitting)."
+  },
+  {
+    "id": "2026-12-11-0307-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "recherche-a-etoile",
+    "title": "Défi : le rôle de h",
+    "source": "Lynch & Park, Modern Robotics, chapitre 10",
+    "kind": "defi",
+    "question": "Dans l'algorithme A*, que représente le terme h d'une case ?",
+    "choices": [
+      "Le coût déjà parcouru depuis le départ",
+      "Une estimation du coût restant jusqu'au but",
+      "Le nombre d'obstacles voisins",
+      "La hauteur du robot"
+    ],
+    "answer": 1,
+    "explanation": "g compte le chemin déjà fait, h estime ce qu'il reste à faire. A* explore d'abord les cases où g + h est le plus petit."
+  },
+  {
+    "id": "2026-12-11-0307-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "convertisseur-analogique-numerique",
+    "title": "Défi : lire 2,5 V",
+    "source": "Documentation Arduino, analogRead()",
+    "kind": "defi",
+    "question": "Sur une Arduino Uno réglée par défaut, une broche analogique reçoit 2,5 V. Que renvoie analogRead() ?",
+    "choices": [
+      "255",
+      "Environ 512",
+      "1023",
+      "2500"
+    ],
+    "answer": 1,
+    "explanation": "2,5 V, c'est la moitié de 5 V : la valeur lue est environ la moitié de 1023, soit 511 ou 512."
+  },
+  {
+    "id": "2026-12-11-0307-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "longueur-onde",
+    "title": "Défi : le wifi à 2,4 GHz",
+    "source": "HyperPhysics (Georgia State University), ondes électromagnétiques",
+    "kind": "defi",
+    "question": "Quelle est la longueur d'onde d'une onde wifi de fréquence 2,4 GHz ?",
+    "choices": [
+      "1,25 mm",
+      "12,5 cm",
+      "7,2 m",
+      "125 m"
+    ],
+    "answer": 1,
+    "explanation": "λ = c / f = 3 × 10⁸ / 2,4 × 10⁹ = 0,125 m, soit 12,5 cm."
+  },
+  {
+    "id": "2026-12-11-0307-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tcp-udp",
+    "title": "Défi : un appel vidéo",
+    "source": "MDN Web Docs, glossaire : TCP",
+    "kind": "defi",
+    "question": "Pour un appel vidéo en direct, pourquoi préfère-t-on souvent UDP à TCP ?",
+    "choices": [
+      "UDP garantit que tout arrive",
+      "Une image renvoyée en retard ne sert plus : mieux vaut la sauter que tout ralentir",
+      "UDP chiffre les données",
+      "TCP ne sait pas transporter de vidéo"
+    ],
+    "answer": 1,
+    "explanation": "TCP attend et renvoie chaque donnée perdue, ce qui crée des retards. En direct, une image arrivée trop tard est inutile : UDP la laisse tomber et la conversation continue."
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-indiquee",
+    "title": "Défi : à 3 000 m",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "defi",
+    "question": "À 3 000 m d'altitude, l'anémomètre indique 200 km/h. La vitesse vraie de l'avion est :",
+    "choices": [
+      "inférieure à 200 km/h",
+      "égale à 200 km/h",
+      "supérieure à 200 km/h"
+    ],
+    "answer": 2,
+    "explanation": "L'air y est moins dense : pour produire la même pression dynamique, et donc la même indication, l'avion doit aller plus vite. La vitesse vraie dépasse la vitesse indiquée."
+  },
+  {
+    "id": "2026-12-11-0307-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "asservissement-visuel",
+    "title": "Défi : rejoindre une photo",
+    "source": "arXiv cs.RO, « C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots » (https://arxiv.org/abs/2612.13812) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Avec C-WARP, un robot doit rejoindre la position d'où a été prise une photo. Que fait-il quand aucune estimation de ce but n'est assez fiable ?",
+    "choices": [
+      "Il s'arrête définitivement",
+      "Il choisit l'action qui devrait lui apporter le plus d'information",
+      "Il roule au hasard",
+      "Il bascule sur le GPS"
+    ],
+    "answer": 1,
+    "explanation": "C-WARP prédit, pour chaque action possible, le gain d'information attendu, et prend la plus informative. Il ne fonce vers le but estimé que lorsqu'il en est assez sûr."
+  },
+  {
+    "id": "2026-12-11-0307-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "dropout",
+    "title": "Le dropout",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 7",
+    "kind": "lecture",
+    "body": "Le dropout éteint au hasard une partie des neurones à chaque pas d'entraînement. Le réseau ne peut plus compter sur un neurone précis et doit répartir ce qu'il apprend, ce qui limite le surapprentissage. Une fois entraîné, il utilise tous ses neurones.",
+    "diagram": {
+      "type": "formule",
+      "expression": "h' = m × h",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "sortie d'un neurone"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masque tiré au hasard à chaque pas : 0 (neurone éteint) ou 1"
+        },
+        {
+          "symbol": "h'",
+          "meaning": "sortie transmise à la couche suivante"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "jacobienne",
+    "title": "La jacobienne",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "lecture",
+    "body": "La jacobienne (Jacobian) relie les vitesses des articulations d'un bras à la vitesse de son outil. Elle change avec la pose : dans certaines poses, dites singulières (singularities), l'outil ne peut plus bouger dans une direction, quelles que soient les vitesses des moteurs.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v = J(θ) × θ̇",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "vitesse de l'outil"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angles des articulations"
+        },
+        {
+          "symbol": "θ̇",
+          "meaning": "vitesses des articulations"
+        },
+        {
+          "symbol": "J(θ)",
+          "meaning": "jacobienne, qui dépend de la pose du bras"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "mli-pwm",
+    "title": "La MLI, une tension moyenne",
+    "source": "Documentation Arduino, analogWrite()",
+    "kind": "lecture",
+    "body": "Une broche numérique ne sort que 0 V ou 5 V. En la basculant très vite, on règle la part du temps passée à l'état haut, le rapport cyclique (duty cycle) : c'est la modulation de largeur d'impulsion, ou MLI (PWM). Une LED ou un moteur réagit alors à la tension moyenne.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_moy = α × V_haut",
+      "legend": [
+        {
+          "symbol": "α",
+          "meaning": "rapport cyclique, de 0 à 1 ; avec analogWrite(), α = valeur / 255"
+        },
+        {
+          "symbol": "V_haut",
+          "meaning": "tension de l'état haut, 5 V sur une Uno"
+        },
+        {
+          "symbol": "V_moy",
+          "meaning": "tension moyenne vue par la charge"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "energie-photon",
+    "title": "L'énergie d'un photon",
+    "source": "HyperPhysics (Georgia State University), photons",
+    "kind": "lecture",
+    "body": "La lumière échange son énergie par petits paquets, les photons (photons). L'énergie d'un photon est proportionnelle à la fréquence de l'onde : un photon ultraviolet porte plus d'énergie qu'un photon de lumière visible, lui-même plus énergique qu'un photon infrarouge.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = h × f",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie d'un photon (J)"
+        },
+        {
+          "symbol": "h",
+          "meaning": "constante de Planck ≈ 6,63 × 10⁻³⁴ J·s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence de la lumière (Hz)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "http",
+    "title": "Une requête HTTP",
+    "source": "MDN Web Docs, HTTP",
+    "kind": "lecture",
+    "body": "Sur le web, le navigateur envoie une requête HTTP : une méthode, comme GET pour lire une page, et un chemin. Le serveur répond avec un code d'état (status code) : 200 si tout va bien, 404 si la ressource n'existe pas, 500 si le serveur a lui-même une erreur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "GET /page → 200 OK",
+      "legend": [
+        {
+          "symbol": "GET",
+          "meaning": "méthode : lire une ressource"
+        },
+        {
+          "symbol": "/page",
+          "meaning": "chemin de la ressource sur le serveur"
+        },
+        {
+          "symbol": "200 OK",
+          "meaning": "code d'état de la réponse : succès"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "volets",
+    "title": "Les volets",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 6",
+    "kind": "lecture",
+    "body": "Les volets (flaps) sortent du bord de fuite et augmentent la courbure de l'aile. Le coefficient de portance maximal grimpe : l'avion peut voler plus lentement sans décrocher, utile au décollage et à l'atterrissage. En échange, la traînée augmente.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = ½ × ρ × V² × S × C_L",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "portance (N)"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "coefficient de portance, augmenté par les volets"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse, qui peut baisser à portance égale"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "filtre-kalman",
+    "title": "Des satellites qui se repèrent entre eux",
+    "source": "arXiv eess.SY, « Distributed Unscented Kalman Filter (UKF) based navigation for absolute state estimation in multi-spacecraft formation » (https://arxiv.org/abs/2612.13722) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Dans une formation de satellites, des « maîtres » mesurent leur position absolue, et les autres mesurent seulement leur position par rapport à un maître. Un filtre de Kalman « unscented » (UKF) combine ces mesures ; 1 000 simulations Monte-Carlo montrent qu'il converge.",
+    "diagram": {
+      "type": "formule",
+      "expression": "x_esclave = x_maître + Δx",
+      "legend": [
+        {
+          "symbol": "x_maître",
+          "meaning": "position absolue mesurée par le satellite maître"
+        },
+        {
+          "symbol": "Δx",
+          "meaning": "position relative mesurée par l'esclave"
+        },
+        {
+          "symbol": "x_esclave",
+          "meaning": "position absolue déduite pour l'esclave"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-0307-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "dropout",
+    "title": "Défi : le dropout en service",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 7",
+    "kind": "defi",
+    "question": "Le réseau est entraîné et sert maintenant à faire des prédictions. Que devient le dropout ?",
+    "choices": [
+      "Il éteint encore plus de neurones",
+      "Il est désactivé : tous les neurones servent",
+      "Il éteint toujours les mêmes neurones",
+      "Il remplace la fonction d'activation"
+    ],
+    "answer": 1,
+    "explanation": "Le dropout ne sert qu'à l'entraînement, pour éviter le surapprentissage. Pour prédire, on garde tous les neurones allumés."
+  },
+  {
+    "id": "2026-12-11-0307-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "jacobienne",
+    "title": "Défi : bras tout tendu",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "defi",
+    "question": "Un bras à deux segments est complètement tendu. Pourquoi est-ce une pose singulière ?",
+    "choices": [
+      "Les moteurs ne peuvent plus tourner",
+      "L'outil ne peut plus s'éloigner de la base : une direction de mouvement est perdue",
+      "Le bras devient plus léger",
+      "La jacobienne devient nulle"
+    ],
+    "answer": 1,
+    "explanation": "Bras tendu, aucune combinaison de vitesses articulaires ne pousse l'outil plus loin dans l'axe du bras : la jacobienne a perdu une direction."
+  },
+  {
+    "id": "2026-12-11-0307-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "mli-pwm",
+    "title": "Défi : analogWrite(64)",
+    "source": "Documentation Arduino, analogWrite()",
+    "kind": "defi",
+    "question": "Sur une Arduino Uno (5 V), on écrit analogWrite(broche, 64). Quelle tension moyenne obtient-on ?",
+    "choices": [
+      "Environ 1,25 V",
+      "Environ 2,5 V",
+      "Environ 3,75 V",
+      "5 V"
+    ],
+    "answer": 0,
+    "explanation": "Le rapport cyclique vaut 64 / 255 ≈ 0,25 : la broche est à l'état haut un quart du temps, d'où 0,25 × 5 ≈ 1,25 V en moyenne."
+  },
+  {
+    "id": "2026-12-11-0307-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "energie-photon",
+    "title": "Défi : le photon le plus énergique",
+    "source": "HyperPhysics (Georgia State University), photons",
+    "kind": "defi",
+    "question": "Lequel de ces rayonnements a les photons les plus énergiques ?",
+    "choices": [
+      "Les ondes radio",
+      "L'infrarouge",
+      "La lumière verte",
+      "L'ultraviolet"
+    ],
+    "answer": 3,
+    "explanation": "E = h × f : plus la fréquence est haute, plus le photon est énergique. Ici, l'ultraviolet a la fréquence la plus élevée."
+  },
+  {
+    "id": "2026-12-11-0307-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "http",
+    "title": "Défi : la réponse 404",
+    "source": "MDN Web Docs, HTTP",
+    "kind": "defi",
+    "question": "Le serveur répond à votre requête avec le code 404. Que s'est-il passé ?",
+    "choices": [
+      "Tout s'est bien passé",
+      "La ressource demandée est introuvable",
+      "Le serveur a eu une erreur interne",
+      "La connexion a été chiffrée"
+    ],
+    "answer": 1,
+    "explanation": "404 signifie « non trouvé » (Not Found) : le serveur fonctionne, mais rien n'existe à ce chemin. Une erreur du serveur donnerait un code en 5xx, comme 500."
+  },
+  {
+    "id": "2026-12-11-0307-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "volets",
+    "title": "Défi : sortir les volets",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 6",
+    "kind": "defi",
+    "question": "Pourquoi un pilote sort-il les volets pour atterrir ?",
+    "choices": [
+      "Pour réduire la traînée",
+      "Pour voler plus lentement en gardant assez de portance",
+      "Pour augmenter la poussée des moteurs",
+      "Pour mieux virer"
+    ],
+    "answer": 1,
+    "explanation": "Les volets augmentent le coefficient de portance : l'aile porte l'avion à plus basse vitesse, ce qui raccourcit l'approche et le roulage. La traînée en plus aide aussi à ralentir."
+  },
+  {
+    "id": "2026-12-11-0307-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "localisation",
+    "title": "Défi : sans GPS",
+    "source": "MIT News, « No GPS? No problem. » (https://news.mit.edu/2026/no-gps-no-problem-1210)",
+    "kind": "defi",
+    "question": "Comment le système de navigation Meridian, présenté par le MIT, aide-t-il un robot à se situer sans GPS ?",
+    "choices": [
+      "En comptant les tours de ses roues",
+      "En comparant des images aériennes avec ce qu'il voit depuis le sol",
+      "En écoutant des balises radio",
+      "En mesurant le champ magnétique terrestre"
+    ],
+    "answer": 1,
+    "explanation": "Meridian fait correspondre des images vues du ciel avec la vue du robot au sol pour retrouver sa position."
+  }
+]

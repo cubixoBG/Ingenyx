@@ -24,7 +24,13 @@
       "Le softmax",
       "Défi : la somme du softmax",
       "La température",
-      "Défi : température basse"
+      "Défi : température basse",
+      "Prédire le token suivant",
+      "Défi : une prédiction parfaite",
+      "Le surapprentissage",
+      "Défi : la validation remonte",
+      "Le dropout",
+      "Défi : le dropout en service"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -50,7 +56,13 @@
       "Tourner avec deux roues",
       "Défi : roues à la même vitesse",
       "La carte d'occupation",
-      "Défi : une case à -1"
+      "Défi : une case à -1",
+      "Le lidar, au temps de vol",
+      "Défi : un écho en 20 ns",
+      "A*, le plus court chemin",
+      "Défi : le rôle de h",
+      "La jacobienne",
+      "Défi : bras tout tendu"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -76,7 +88,13 @@
       "Le transistor en interrupteur",
       "Défi : bloqué ou saturé",
       "Le MOSFET, commandé en tension",
-      "Défi : la grille"
+      "Défi : la grille",
+      "Une LED sur une broche",
+      "Défi : choisir la résistance",
+      "Lire une tension",
+      "Défi : lire 2,5 V",
+      "La MLI, une tension moyenne",
+      "Défi : analogWrite(64)"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -102,7 +120,13 @@
       "Le champ électrique",
       "Défi : une charge dans un champ",
       "La force magnétique",
-      "Défi : le long du champ"
+      "Défi : le long du champ",
+      "L'induction",
+      "Défi : un aimant immobile",
+      "Longueur d'onde et fréquence",
+      "Défi : le wifi à 2,4 GHz",
+      "L'énergie d'un photon",
+      "Défi : le photon le plus énergique"
     ],
     "informatique": [
       "Bits et octets",
@@ -128,7 +152,13 @@
       "L'adresse IP",
       "Défi : pourquoi 255 ?",
       "Le DNS, annuaire d'Internet",
-      "Défi : le rôle du DNS"
+      "Défi : le rôle du DNS",
+      "Le port, une porte par programme",
+      "Défi : le port de HTTPS",
+      "TCP, la livraison garantie",
+      "Défi : un appel vidéo",
+      "Une requête HTTP",
+      "Défi : la réponse 404"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -154,7 +184,13 @@
       "L'altimètre, un baromètre",
       "Défi : vers une basse pression",
       "Cap et route avec du vent",
-      "Défi : vent venant de gauche"
+      "Défi : vent venant de gauche",
+      "Le nombre de Mach",
+      "Défi : même vitesse, air plus froid",
+      "Vitesse indiquée, vitesse vraie",
+      "Défi : à 3 000 m",
+      "Les volets",
+      "Défi : sortir les volets"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -180,7 +216,13 @@
       "Un LLM débloque une preuve",
       "Défi : prédire une orbite",
       "Plus gros, plus précis",
-      "Défi : le duo de trous noirs"
+      "Défi : le duo de trous noirs",
+      "Des fichiers en morceaux depuis la stratosphère",
+      "Défi : de vieux GPU utiles",
+      "Apprendre malgré des étiquettes fausses",
+      "Défi : rejoindre une photo",
+      "Des satellites qui se repèrent entre eux",
+      "Défi : sans GPS"
     ]
   },
   "liens": [
@@ -207,6 +249,12 @@
     "https://arxiv.org/abs/2612.11720",
     "https://arxiv.org/abs/2612.11723",
     "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-    "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+    "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+    "https://arxiv.org/abs/2612.13878",
+    "https://arxiv.org/abs/2612.13761",
+    "https://arxiv.org/abs/2612.13812",
+    "https://arxiv.org/abs/2612.13703",
+    "https://arxiv.org/abs/2612.13722",
+    "https://news.mit.edu/2026/no-gps-no-problem-1210"
   ]
 }
