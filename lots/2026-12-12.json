@@ -1,0 +1,963 @@
+[
+  {
+    "id": "2026-12-12-0306-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "embeddings",
+    "title": "Les plongements de mots",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "Un réseau ne lit pas des mots mais des nombres. Chaque token est remplacé par un vecteur appris, son plongement (embedding). Pendant l'entraînement, des mots employés dans des contextes proches finissent avec des vecteurs proches.",
+    "diagram": {
+      "type": "formule",
+      "expression": "token → vecteur de d nombres",
+      "legend": [
+        {
+          "symbol": "token",
+          "meaning": "morceau de texte lu par le modèle"
+        },
+        {
+          "symbol": "d",
+          "meaning": "dimension du plongement, 512 dans le transformer de base"
+        },
+        {
+          "symbol": "vecteur",
+          "meaning": "ligne d'une table apprise pendant l'entraînement"
+        }
+      ]
+    },
+    "analogy": "Comme des coordonnées sur une carte : les villes voisines ont des coordonnées voisines."
+  },
+  {
+    "id": "2026-12-12-0306-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "centrale-inertielle",
+    "title": "La centrale inertielle",
+    "source": "Documentation ROS",
+    "kind": "lecture",
+    "body": "Une centrale inertielle (IMU) réunit un accéléromètre, qui mesure l'accélération linéaire, et un gyroscope, qui mesure la vitesse de rotation. Dans ROS, ses mesures circulent dans un message sensor_msgs/Imu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "angle = ∫ ω dt",
+      "legend": [
+        {
+          "symbol": "ω",
+          "meaning": "vitesse angulaire donnée par le gyroscope (rad/s)"
+        },
+        {
+          "symbol": "∫ dt",
+          "meaning": "on additionne ω au fil du temps pour obtenir l'angle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistance-tirage",
+    "title": "La résistance de tirage",
+    "source": "Documentation Arduino",
+    "kind": "lecture",
+    "body": "Une entrée reliée à rien « flotte » et lit des valeurs au hasard. Une résistance de tirage (pull-up) la relie au +5 V : bouton relâché, elle lit HIGH. L'appui relie la broche à la masse : elle lit LOW.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I = U / R = 5 V / 10 kΩ = 0,5 mA",
+      "legend": [
+        {
+          "symbol": "U",
+          "meaning": "tension d'alimentation"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance de tirage, ici 10 kΩ"
+        },
+        {
+          "symbol": "I",
+          "meaning": "petit courant qui passe quand le bouton est appuyé"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "quantite-de-mouvement",
+    "title": "La quantité de mouvement",
+    "source": "The Feynman Lectures on Physics",
+    "kind": "lecture",
+    "body": "La quantité de mouvement d'un objet est sa masse multipliée par sa vitesse. Dans un système isolé, elle se conserve : ce que l'un gagne, l'autre le perd, par exemple lors d'un choc ou d'une poussée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "p = m × v",
+      "legend": [
+        {
+          "symbol": "p",
+          "meaning": "quantité de mouvement (momentum), en kg·m/s"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse, en kg"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse, en m/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-largeur",
+    "title": "Le parcours en largeur",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "lecture",
+    "body": "Le parcours en largeur (BFS) explore un graphe couche par couche : d'abord les voisins du départ, puis leurs voisins, et ainsi de suite. Il range les sommets à visiter dans une file et donne le plus court chemin en nombre d'arêtes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "O(V + E)",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "nombre de sommets (vertices)"
+        },
+        {
+          "symbol": "E",
+          "meaning": "nombre d'arêtes (edges)"
+        },
+        {
+          "symbol": "O(…)",
+          "meaning": "temps de calcul : chaque sommet et chaque arête traités une fois"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "tube-pitot",
+    "title": "Le tube de Pitot",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "L'anémomètre compare deux pressions : la pression totale, captée par le tube de Pitot face au vent, et la pression statique de l'air autour. Leur différence, la pression dynamique, grandit avec la vitesse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "p_totale − p_statique = ½ ρ V²",
+      "legend": [
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse de l'avion par rapport à l'air"
+        },
+        {
+          "symbol": "½ ρ V²",
+          "meaning": "pression dynamique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "reseau-couches",
+    "title": "Un transformer qui tourne en boucle",
+    "source": "arXiv cs.LG, « When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers » (https://arxiv.org/abs/2612.15632) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un transformer « en boucle » réapplique le même bloc à chaque étape au lieu d'empiler des couches différentes. Entraîné sur des raisonnements de 2 étapes au plus, le nouveau modèle en enchaîne 1 024 fois plus, avec 99,92 % de réussite à 2 048 étapes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "profondeur = nombre de passages dans un même bloc",
+      "legend": [
+        {
+          "symbol": "bloc",
+          "meaning": "couche de transformer aux poids partagés"
+        },
+        {
+          "symbol": "2",
+          "meaning": "étapes vues à l'entraînement, au plus"
+        },
+        {
+          "symbol": "2 048",
+          "meaning": "étapes réussies au test"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "embeddings",
+    "title": "Défi : deux mots voisins",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "Après l'entraînement, que peut-on attendre des plongements de « chat » et « chien » ?",
+    "choices": [
+      "Ils sont identiques",
+      "Ils sont plutôt proches, car employés dans des contextes semblables",
+      "Ils sont forcément opposés",
+      "Ils ne changent jamais pendant l'entraînement"
+    ],
+    "answer": 1,
+    "explanation": "Les plongements sont appris : des mots qui apparaissent dans des phrases semblables reçoivent des vecteurs proches, sans être identiques."
+  },
+  {
+    "id": "2026-12-12-0306-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "centrale-inertielle",
+    "title": "Défi : intégrer le gyroscope",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control",
+    "kind": "defi",
+    "question": "On obtient l'angle en additionnant les mesures du gyroscope au fil du temps. Que fait une petite erreur constante sur ω ?",
+    "choices": [
+      "Elle disparaît toute seule",
+      "Elle s'accumule : l'angle dérive de plus en plus",
+      "Elle double la vitesse du robot",
+      "Elle n'a d'effet qu'au démarrage"
+    ],
+    "answer": 1,
+    "explanation": "Intégrer, c'est additionner : une erreur constante est ajoutée à chaque instant, donc l'angle estimé s'écarte de plus en plus de la réalité."
+  },
+  {
+    "id": "2026-12-12-0306-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistance-tirage",
+    "title": "Défi : INPUT_PULLUP",
+    "source": "Documentation Arduino",
+    "kind": "defi",
+    "question": "Avec pinMode(2, INPUT_PULLUP) et un bouton entre la broche 2 et la masse, que lit digitalRead(2) bouton appuyé ?",
+    "choices": [
+      "HIGH",
+      "LOW",
+      "Une valeur au hasard",
+      "1023"
+    ],
+    "answer": 1,
+    "explanation": "Le tirage interne maintient la broche à HIGH ; l'appui la relie à la masse, donc elle lit LOW. La logique est inversée."
+  },
+  {
+    "id": "2026-12-12-0306-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "quantite-de-mouvement",
+    "title": "Défi : deux patineurs",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Immobiles sur la glace, un patineur de 50 kg et un de 100 kg se repoussent. Que se passe-t-il ?",
+    "choices": [
+      "Ils partent à la même vitesse",
+      "Le plus léger part deux fois plus vite",
+      "Le plus lourd part deux fois plus vite",
+      "Seul le plus léger bouge"
+    ],
+    "answer": 1,
+    "explanation": "Au départ p = 0, donc après : 50 × v₁ = 100 × v₂. Le patineur de 50 kg file deux fois plus vite, en sens opposé."
+  },
+  {
+    "id": "2026-12-12-0306-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-largeur",
+    "title": "Défi : la structure du BFS",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Quelle structure de données le parcours en largeur utilise-t-il pour garder les sommets à visiter ?",
+    "choices": [
+      "Une pile",
+      "Une file",
+      "Un tableau trié",
+      "Une table de hachage seule"
+    ],
+    "answer": 1,
+    "explanation": "La file sert les sommets dans l'ordre où on les a découverts (premier entré, premier sorti) : on explore donc couche par couche."
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "tube-pitot",
+    "title": "Défi : ce que lit l'anémomètre",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "D'où l'anémomètre tire-t-il la vitesse de l'avion ?",
+    "choices": [
+      "Du GPS",
+      "De la différence entre pression totale et pression statique",
+      "De la température extérieure",
+      "Du régime moteur"
+    ],
+    "answer": 1,
+    "explanation": "La pression dynamique, ½ ρ V², est l'écart entre pression totale et statique : la mesurer donne la vitesse par rapport à l'air."
+  },
+  {
+    "id": "2026-12-12-0306-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-fermee",
+    "title": "Défi : un robot origami dans le sable",
+    "source": "arXiv cs.RO, « A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility » (https://arxiv.org/abs/2612.15687) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un robot rampant fait de modules d'origami Kresling avance sur du sable. Pourquoi ses chercheurs ajoutent-ils une commande adaptative qui tient compte du glissement ?",
+    "choices": [
+      "Pour économiser des modules",
+      "Parce qu'une démarche périodique fixe devient inefficace quand le terrain change",
+      "Pour se passer de moteurs",
+      "Pour aller plus vite sur le béton"
+    ],
+    "answer": 1,
+    "explanation": "Sur un sol granulaire, les contacts et le glissement varient. La loi de commande ajuste la démarche selon le terrain, en exploitant l'élasticité des modules."
+  },
+  {
+    "id": "2026-12-12-0306-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "mini-lot",
+    "title": "Le mini-lot",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "lecture",
+    "body": "Calculer le gradient sur toutes les données à chaque pas coûte trop cher. On l'estime sur un petit paquet tiré au hasard, le mini-lot (minibatch) : c'est la descente de gradient stochastique (SGD). Le pas est plus bruité, mais beaucoup plus rapide.",
+    "diagram": {
+      "type": "formule",
+      "expression": "w ← w − η · (1/B) · Σ ∇ℓᵢ",
+      "legend": [
+        {
+          "symbol": "w",
+          "meaning": "poids du modèle"
+        },
+        {
+          "symbol": "η",
+          "meaning": "taux d'apprentissage (learning rate)"
+        },
+        {
+          "symbol": "B",
+          "meaning": "taille du mini-lot"
+        },
+        {
+          "symbol": "∇ℓᵢ",
+          "meaning": "gradient du coût sur l'exemple i"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "transformation-homogene",
+    "title": "La transformation homogène",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "lecture",
+    "body": "Pour passer d'un repère à un autre, on combine une rotation R et une translation p dans une seule matrice 4×4. Enchaîner deux changements de repère revient alors à multiplier leurs matrices.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T = [ R  p ; 0  1 ]",
+      "legend": [
+        {
+          "symbol": "R",
+          "meaning": "matrice de rotation 3×3 : l'orientation du repère"
+        },
+        {
+          "symbol": "p",
+          "meaning": "vecteur 3×1 : la position de son origine"
+        },
+        {
+          "symbol": "0  1",
+          "meaning": "dernière ligne fixe, qui rend T carrée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "liaison-serie",
+    "title": "La liaison série",
+    "source": "Documentation Arduino",
+    "kind": "lecture",
+    "body": "Une liaison série (UART) envoie les bits l'un après l'autre sur un fil, TX, et les reçoit sur un autre, RX. Les deux côtés doivent utiliser le même débit, en bauds : Serial.begin(9600) choisit 9 600 bits par seconde.",
+    "diagram": {
+      "type": "formule",
+      "expression": "durée d'un bit = 1 / 9600 ≈ 104 µs",
+      "legend": [
+        {
+          "symbol": "9600",
+          "meaning": "débit en bauds, ici en bits par seconde"
+        },
+        {
+          "symbol": "µs",
+          "meaning": "microseconde, un millionième de seconde"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "travail-force",
+    "title": "Le travail d'une force",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Une force travaille quand elle déplace son point d'application. Seule la part de la force dans le sens du déplacement compte : tirer une valise en biais en gaspille une partie.",
+    "diagram": {
+      "type": "formule",
+      "expression": "W = F × d × cos θ",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "travail, en joules (J)"
+        },
+        {
+          "symbol": "F",
+          "meaning": "force, en newtons"
+        },
+        {
+          "symbol": "d",
+          "meaning": "déplacement, en mètres"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angle entre la force et le déplacement"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "recursivite",
+    "title": "La récursivité",
+    "source": "MDN Web Docs",
+    "kind": "lecture",
+    "body": "Une fonction récursive s'appelle elle-même sur un problème plus petit. Elle a besoin d'un cas de base qui s'arrête sans s'appeler. Chaque appel en attente occupe une place dans la pile d'appels (call stack).",
+    "diagram": {
+      "type": "formule",
+      "expression": "n! = n × (n − 1)!   et   0! = 1",
+      "legend": [
+        {
+          "symbol": "n!",
+          "meaning": "factorielle de n"
+        },
+        {
+          "symbol": "(n − 1)!",
+          "meaning": "le même problème, plus petit"
+        },
+        {
+          "symbol": "0! = 1",
+          "meaning": "cas de base : on s'arrête"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-decrochage",
+    "title": "La vitesse de décrochage",
+    "source": "Anderson, Introduction to Flight",
+    "kind": "lecture",
+    "body": "En palier, la portance doit égaler le poids. Elle croît avec la vitesse, mais le coefficient de portance a un maximum. En dessous d'une certaine vitesse, même ce maximum ne suffit plus : c'est la vitesse de décrochage.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vₛ = √( 2W / (ρ S C_Lmax) )",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "poids de l'avion"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface de l'aile"
+        },
+        {
+          "symbol": "C_Lmax",
+          "meaning": "coefficient de portance maximal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-fermee",
+    "title": "Un babyfoot pour tester les robots",
+    "source": "arXiv cs.RO, « FoosBench: A Real-Robot Adversarial Benchmark » (https://arxiv.org/abs/2612.15836) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "FoosBench teste des modèles vision-langage-action (VLA) sur un vrai babyfoot, avec un robot de chaque côté. Arbitre automatique et retour de balle lui permettent de tourner longtemps sans humain : il faut réagir vite à un adversaire imprévisible.",
+    "diagram": {
+      "type": "formule",
+      "expression": "FoosBench = Open Play + Simon Says",
+      "legend": [
+        {
+          "symbol": "Open Play",
+          "meaning": "matchs complets, classement Elo"
+        },
+        {
+          "symbol": "Simon Says",
+          "meaning": "suivre des consignes données en langage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "mini-lot",
+    "title": "Défi : un lot plus grand",
+    "source": "Dive into Deep Learning (d2l.ai)",
+    "kind": "defi",
+    "question": "On augmente la taille du mini-lot. Qu'arrive-t-il à l'estimation du gradient ?",
+    "choices": [
+      "Elle devient moins bruitée, mais chaque pas coûte plus de calcul",
+      "Elle devient plus bruitée",
+      "Elle ne dépend plus des données",
+      "Le taux d'apprentissage disparaît"
+    ],
+    "answer": 0,
+    "explanation": "Moyenner plus d'exemples réduit le bruit de l'estimation, mais chaque pas demande de traiter plus d'exemples."
+  },
+  {
+    "id": "2026-12-12-0306-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "transformation-homogene",
+    "title": "Défi : la colonne p",
+    "source": "Lynch & Park, Modern Robotics",
+    "kind": "defi",
+    "question": "Dans la matrice T d'un repère outil vu depuis la base, que donne le vecteur p ?",
+    "choices": [
+      "L'orientation de l'outil",
+      "La position de l'origine de l'outil dans le repère de la base",
+      "La vitesse de l'outil",
+      "La masse de l'outil"
+    ],
+    "answer": 1,
+    "explanation": "R donne l'orientation, p la position de l'origine du repère outil exprimée dans le repère de la base."
+  },
+  {
+    "id": "2026-12-12-0306-electronique-4",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "liaison-serie",
+    "title": "Défi : brancher deux cartes",
+    "source": "Documentation Arduino",
+    "kind": "defi",
+    "question": "On relie deux cartes en liaison série. Où brancher le TX de la première ?",
+    "choices": [
+      "Sur le TX de la seconde",
+      "Sur le RX de la seconde",
+      "Sur le 5 V",
+      "Sur aucune broche"
+    ],
+    "answer": 1,
+    "explanation": "Ce que l'une émet (TX), l'autre doit le recevoir (RX) : les fils se croisent, et les deux masses sont reliées."
+  },
+  {
+    "id": "2026-12-12-0306-physique-4",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "travail-force",
+    "title": "Défi : à angle droit",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Une force reste perpendiculaire au déplacement (θ = 90°). Quel est son travail ?",
+    "choices": [
+      "Maximal",
+      "Nul",
+      "Négatif",
+      "Égal à F × d"
+    ],
+    "answer": 1,
+    "explanation": "cos 90° = 0, donc W = 0 : une force perpendiculaire au mouvement ne fournit ni ne prend d'énergie."
+  },
+  {
+    "id": "2026-12-12-0306-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "recursivite",
+    "title": "Défi : sans cas de base",
+    "source": "MDN Web Docs",
+    "kind": "defi",
+    "question": "Que se passe-t-il si une fonction récursive n'a pas de cas de base ?",
+    "choices": [
+      "Elle renvoie 0",
+      "Elle s'appelle sans fin jusqu'à saturer la pile d'appels",
+      "Elle devient plus rapide",
+      "Le compilateur ajoute un cas de base"
+    ],
+    "answer": 1,
+    "explanation": "Sans condition d'arrêt, les appels s'empilent jusqu'à dépasser la taille de la pile : c'est le débordement de pile (stack overflow)."
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-decrochage",
+    "title": "Défi : quatre fois plus lourd",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics",
+    "kind": "defi",
+    "question": "D'après Vₛ = √(2W / (ρ S C_Lmax)), que devient la vitesse de décrochage si le poids est multiplié par 4 ?",
+    "choices": [
+      "Elle est multipliée par 4",
+      "Elle est multipliée par 2",
+      "Elle ne change pas",
+      "Elle est divisée par 2"
+    ],
+    "answer": 1,
+    "explanation": "Le poids est sous la racine : √4 = 2. Un avion plus chargé décroche à une vitesse plus élevée."
+  },
+  {
+    "id": "2026-12-12-0306-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "descente-gradient",
+    "title": "Défi : des robots mous footballeurs",
+    "source": "arXiv cs.RO, « Analytic policy gradients for contact-rich loco-manipulation in soft robots » (https://arxiv.org/abs/2612.15864) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Des robots mous de 2 420 ressorts apprennent à dribbler et tirer par descente de gradient. Quel ajustement rapproche la SGD simple de l'optimiseur Adam ?",
+    "choices": [
+      "Supprimer la couche de sortie",
+      "Remettre à l'échelle le gradient couche par couche",
+      "Augmenter le taux d'apprentissage sans limite",
+      "Arrêter le calcul des gradients"
+    ],
+    "answer": 1,
+    "explanation": "La couche de sortie, qui pilote les ressorts, recevait trop peu d'énergie de gradient. Une remise à l'échelle par couche suffit pour que la SGD égale presque Adam."
+  },
+  {
+    "id": "2026-12-12-0306-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-multi-tetes",
+    "title": "L'attention à plusieurs têtes",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "Au lieu d'une seule attention, le transformer en calcule plusieurs en parallèle : des têtes (heads). Chacune regarde la phrase sous un angle différent, puis leurs résultats sont concaténés. Le modèle de base en utilise 8.",
+    "diagram": {
+      "type": "formule",
+      "expression": "dₖ = d_model / h = 512 / 8 = 64",
+      "legend": [
+        {
+          "symbol": "d_model",
+          "meaning": "taille des vecteurs du modèle : 512"
+        },
+        {
+          "symbol": "h",
+          "meaning": "nombre de têtes : 8"
+        },
+        {
+          "symbol": "dₖ",
+          "meaning": "taille des vecteurs traités par chaque tête"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "espace-de-travail",
+    "title": "L'espace de travail",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control",
+    "kind": "lecture",
+    "body": "L'espace de travail (workspace) est l'ensemble des points que l'outil du robot peut atteindre. Pour un bras plan à deux segments, c'est un anneau : il ne va pas plus loin que les deux segments tendus, ni plus près que leur écart replié.",
+    "diagram": {
+      "type": "formule",
+      "expression": "|L₁ − L₂| ≤ r ≤ L₁ + L₂",
+      "legend": [
+        {
+          "symbol": "L₁, L₂",
+          "meaning": "longueurs des deux segments"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance entre l'épaule et l'outil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bus-i2c",
+    "title": "Le bus I2C",
+    "source": "Documentation Arduino",
+    "kind": "lecture",
+    "body": "Le bus I2C relie plusieurs composants avec seulement deux fils : SDA pour les données et SCL pour l'horloge. Chaque périphérique a une adresse sur 7 bits ; le contrôleur l'appelle par cette adresse avant de lui parler.",
+    "diagram": {
+      "type": "formule",
+      "expression": "2⁷ = 128 adresses",
+      "legend": [
+        {
+          "symbol": "SDA",
+          "meaning": "ligne de données (serial data)"
+        },
+        {
+          "symbol": "SCL",
+          "meaning": "ligne d'horloge (serial clock)"
+        },
+        {
+          "symbol": "7 bits",
+          "meaning": "taille de l'adresse ; quelques valeurs sont réservées"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "effet-doppler",
+    "title": "L'effet Doppler",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Quand une source sonore s'approche, ses fronts d'onde se resserrent : on entend un son plus aigu. Quand elle s'éloigne, ils s'étirent : le son devient plus grave. C'est l'effet Doppler.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f' = f × v / (v − vₛ)",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "fréquence émise par la source"
+        },
+        {
+          "symbol": "f'",
+          "meaning": "fréquence perçue, source qui s'approche"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse du son, environ 340 m/s"
+        },
+        {
+          "symbol": "vₛ",
+          "meaning": "vitesse de la source"
+        }
+      ]
+    },
+    "analogy": "Comme un bateau qui avance : les vagues devant lui sont serrées, celles derrière espacées."
+  },
+  {
+    "id": "2026-12-12-0306-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "https-tls",
+    "title": "HTTPS, HTTP chiffré",
+    "source": "MDN Web Docs",
+    "kind": "lecture",
+    "body": "HTTPS est la version chiffrée de HTTP. Il passe par TLS, qui chiffre les échanges et vérifie, grâce à un certificat, que le serveur est bien celui qu'il prétend être.",
+    "diagram": {
+      "type": "formule",
+      "expression": "HTTPS = HTTP + TLS",
+      "legend": [
+        {
+          "symbol": "HTTP",
+          "meaning": "le protocole des requêtes web"
+        },
+        {
+          "symbol": "TLS",
+          "meaning": "couche de sécurité : chiffrement et authentification (Transport Layer Security)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "effet-de-sol",
+    "title": "L'effet de sol",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "Très près du sol, à moins d'une envergure environ, le sol gêne les tourbillons de bout d'aile. La traînée induite diminue : l'avion semble porté et a tendance à prolonger son vol au-dessus de la piste.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Traînée induite selon la hauteur au-dessus du sol :",
+      "items": [
+        {
+          "label": "Haut, loin du sol",
+          "value": 100
+        },
+        {
+          "label": "Une envergure",
+          "value": 90
+        },
+        {
+          "label": "Très près du sol",
+          "value": 50
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-12-0306-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "forces",
+    "title": "Des dunes qui racontent le vent",
+    "source": "Physics World, « Sand dunes could shed light on ancient climate, both on Earth and on Mars » (https://physicsworld.com/a/sand-dunes-could-shed-light-on-ancient-climate-both-on-earth-and-on-mars/)",
+    "kind": "lecture",
+    "body": "La taille des grains de sable d'une dune révèle la force des vents qui l'ont formée. Des chercheurs pensent ainsi lire les climats anciens, sur Terre comme sur Mars.",
+    "diagram": {
+      "type": "formule",
+      "expression": "taille des grains ↔ force du vent",
+      "legend": [
+        {
+          "symbol": "grains",
+          "meaning": "sable déplacé et déposé par le vent"
+        },
+        {
+          "symbol": "vent",
+          "meaning": "force qui a façonné la dune"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-0306-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-multi-tetes",
+    "title": "Défi : pourquoi plusieurs têtes ?",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "defi",
+    "question": "Quel est l'intérêt de l'attention multi-têtes (multi-head attention) ?",
+    "choices": [
+      "Diviser par 8 le nombre de mots lus",
+      "Permettre au modèle de porter attention à plusieurs types de relations à la fois",
+      "Supprimer le softmax",
+      "Remplacer l'entraînement"
+    ],
+    "answer": 1,
+    "explanation": "Chaque tête a ses propres projections : elles peuvent capter des relations différentes entre les mots, que le modèle combine ensuite."
+  },
+  {
+    "id": "2026-12-12-0306-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "espace-de-travail",
+    "title": "Défi : un bras de 50 et 30 cm",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control",
+    "kind": "defi",
+    "question": "Un bras plan a deux segments de 50 cm et 30 cm, sans butée. Quelle distance à l'épaule peut-il atteindre ?",
+    "choices": [
+      "Entre 0 et 50 cm",
+      "Entre 20 et 80 cm",
+      "Entre 30 et 50 cm",
+      "Exactement 80 cm"
+    ],
+    "answer": 1,
+    "explanation": "Tendu, il atteint 50 + 30 = 80 cm ; replié, il reste à 50 − 30 = 20 cm. Il couvre l'anneau entre les deux."
+  },
+  {
+    "id": "2026-12-12-0306-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bus-i2c",
+    "title": "Défi : trois capteurs",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "On branche trois capteurs I2C sur le même bus. Comment le contrôleur sait-il à qui il parle ?",
+    "choices": [
+      "Il ajoute deux fils par capteur",
+      "Chaque capteur a sa propre adresse",
+      "Il parle à tous en même temps sans les distinguer",
+      "Il change de tension"
+    ],
+    "answer": 1,
+    "explanation": "Tous partagent SDA et SCL ; le contrôleur envoie d'abord l'adresse du capteur visé, et seul celui-ci répond."
+  },
+  {
+    "id": "2026-12-12-0306-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "effet-doppler",
+    "title": "Défi : l'ambulance passe",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "defi",
+    "question": "Une ambulance vient de vous dépasser et s'éloigne. Comment entendez-vous sa sirène ?",
+    "choices": [
+      "Plus aiguë qu'à l'arrêt",
+      "Plus grave qu'à l'arrêt",
+      "Exactement pareille",
+      "Muette"
+    ],
+    "answer": 1,
+    "explanation": "La source s'éloigne : les fronts d'onde s'étirent, la fréquence perçue baisse, le son paraît plus grave."
+  },
+  {
+    "id": "2026-12-12-0306-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "https-tls",
+    "title": "Défi : sur un wifi public",
+    "source": "MDN Web Docs",
+    "kind": "defi",
+    "question": "Vous envoyez un mot de passe en HTTPS sur un wifi public. Qu'apporte TLS ?",
+    "choices": [
+      "Il rend la connexion plus rapide",
+      "Il chiffre les données, illisibles pour un espion du réseau",
+      "Il supprime le besoin de DNS",
+      "Il change votre adresse IP"
+    ],
+    "answer": 1,
+    "explanation": "TLS chiffre le contenu des échanges : quelqu'un qui écoute le réseau voit passer des données mais ne peut pas les lire."
+  },
+  {
+    "id": "2026-12-12-0306-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "effet-de-sol",
+    "title": "Défi : l'avion flotte",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "À l'arrondi, juste au-dessus de la piste, un avion trop rapide « flotte » longtemps. Pourquoi ?",
+    "choices": [
+      "Le moteur accélère tout seul",
+      "L'effet de sol réduit la traînée induite",
+      "L'air est plus chaud près du sol",
+      "Les volets se rentrent"
+    ],
+    "answer": 1,
+    "explanation": "Près du sol, les tourbillons de bout d'aile sont gênés : moins de traînée induite, donc l'avion perd sa vitesse plus lentement et prolonge son vol."
+  },
+  {
+    "id": "2026-12-12-0306-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "fusion-nucleaire",
+    "title": "Défi : les étoiles au labo",
+    "source": "MIT News, « From Earth, a new view of the universe » (https://news.mit.edu/2026/from-earth-new-view-of-universe-1211)",
+    "kind": "defi",
+    "question": "Des chercheurs du MIT adaptent des expériences de fusion. Dans quel but ?",
+    "choices": [
+      "Fabriquer des panneaux solaires",
+      "Étudier les réactions des étoiles et comprendre comment elles forment les éléments",
+      "Refroidir des ordinateurs",
+      "Lancer des satellites"
+    ],
+    "answer": 1,
+    "explanation": "Les étoiles fabriquent des éléments par fusion. Reproduire certaines de ces réactions sur Terre aide à comprendre comment les étoiles forment les éléments."
+  }
+]

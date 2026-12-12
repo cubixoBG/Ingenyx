@@ -30,7 +30,13 @@
       "Le surapprentissage",
       "Défi : la validation remonte",
       "Le dropout",
-      "Défi : le dropout en service"
+      "Défi : le dropout en service",
+      "Les plongements de mots",
+      "Défi : deux mots voisins",
+      "Le mini-lot",
+      "Défi : un lot plus grand",
+      "L'attention à plusieurs têtes",
+      "Défi : pourquoi plusieurs têtes ?"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -62,7 +68,13 @@
       "A*, le plus court chemin",
       "Défi : le rôle de h",
       "La jacobienne",
-      "Défi : bras tout tendu"
+      "Défi : bras tout tendu",
+      "La centrale inertielle",
+      "Défi : intégrer le gyroscope",
+      "La transformation homogène",
+      "Défi : la colonne p",
+      "L'espace de travail",
+      "Défi : un bras de 50 et 30 cm"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -94,7 +106,13 @@
       "Lire une tension",
       "Défi : lire 2,5 V",
       "La MLI, une tension moyenne",
-      "Défi : analogWrite(64)"
+      "Défi : analogWrite(64)",
+      "La résistance de tirage",
+      "Défi : INPUT_PULLUP",
+      "La liaison série",
+      "Défi : brancher deux cartes",
+      "Le bus I2C",
+      "Défi : trois capteurs"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -126,7 +144,13 @@
       "Longueur d'onde et fréquence",
       "Défi : le wifi à 2,4 GHz",
       "L'énergie d'un photon",
-      "Défi : le photon le plus énergique"
+      "Défi : le photon le plus énergique",
+      "La quantité de mouvement",
+      "Défi : deux patineurs",
+      "Le travail d'une force",
+      "Défi : à angle droit",
+      "L'effet Doppler",
+      "Défi : l'ambulance passe"
     ],
     "informatique": [
       "Bits et octets",
@@ -158,7 +182,13 @@
       "TCP, la livraison garantie",
       "Défi : un appel vidéo",
       "Une requête HTTP",
-      "Défi : la réponse 404"
+      "Défi : la réponse 404",
+      "Le parcours en largeur",
+      "Défi : la structure du BFS",
+      "La récursivité",
+      "Défi : sans cas de base",
+      "HTTPS, HTTP chiffré",
+      "Défi : sur un wifi public"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -190,7 +220,13 @@
       "Vitesse indiquée, vitesse vraie",
       "Défi : à 3 000 m",
       "Les volets",
-      "Défi : sortir les volets"
+      "Défi : sortir les volets",
+      "Le tube de Pitot",
+      "Défi : ce que lit l'anémomètre",
+      "La vitesse de décrochage",
+      "Défi : quatre fois plus lourd",
+      "L'effet de sol",
+      "Défi : l'avion flotte"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -222,7 +258,13 @@
       "Apprendre malgré des étiquettes fausses",
       "Défi : rejoindre une photo",
       "Des satellites qui se repèrent entre eux",
-      "Défi : sans GPS"
+      "Défi : sans GPS",
+      "Un transformer qui tourne en boucle",
+      "Défi : un robot origami dans le sable",
+      "Un babyfoot pour tester les robots",
+      "Défi : des robots mous footballeurs",
+      "Des dunes qui racontent le vent",
+      "Défi : les étoiles au labo"
     ]
   },
   "liens": [
@@ -255,6 +297,12 @@
     "https://arxiv.org/abs/2612.13812",
     "https://arxiv.org/abs/2612.13703",
     "https://arxiv.org/abs/2612.13722",
-    "https://news.mit.edu/2026/no-gps-no-problem-1210"
+    "https://news.mit.edu/2026/no-gps-no-problem-1210",
+    "https://arxiv.org/abs/2612.15632",
+    "https://arxiv.org/abs/2612.15687",
+    "https://arxiv.org/abs/2612.15836",
+    "https://arxiv.org/abs/2612.15864",
+    "https://physicsworld.com/a/sand-dunes-could-shed-light-on-ancient-climate-both-on-earth-and-on-mars/",
+    "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211"
   ]
 }
