@@ -1,0 +1,972 @@
+[
+  {
+    "id": "2026-12-13-0306-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "entropie-croisee",
+    "title": "L'entropie croisée",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 6",
+    "kind": "lecture",
+    "body": "Pour classer, on mesure l'erreur avec l'entropie croisée (cross-entropy) : on prend la probabilité que le modèle donne à la bonne réponse, et on calcule son logarithme négatif. Sûr et juste : coût proche de 0. Sûr et faux : coût très élevé.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = −log(p)",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "coût pour un exemple"
+        },
+        {
+          "symbol": "p",
+          "meaning": "probabilité donnée à la bonne classe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "matrice-rotation",
+    "title": "La matrice de rotation",
+    "source": "Lynch & Park, Modern Robotics, chap. 3",
+    "kind": "lecture",
+    "body": "L'orientation d'un repère se décrit par une matrice de rotation (rotation matrix) 3×3. Ses colonnes sont les axes du repère tourné, de longueur 1 et perpendiculaires entre eux. Conséquence pratique : pour annuler une rotation, il suffit de transposer la matrice.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R⁻¹ = Rᵀ",
+      "legend": [
+        {
+          "symbol": "R",
+          "meaning": "matrice de rotation 3×3"
+        },
+        {
+          "symbol": "R⁻¹",
+          "meaning": "rotation inverse"
+        },
+        {
+          "symbol": "Rᵀ",
+          "meaning": "transposée : lignes et colonnes échangées"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "filtre-rc",
+    "title": "Le filtre passe-bas RC",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une résistance suivie d'un condensateur forme un filtre passe-bas (low-pass filter) : les signaux lents passent, les rapides sont atténués. La limite entre les deux est la fréquence de coupure.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f = 1 / (2π × R × C)",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "fréquence de coupure, en hertz (Hz)"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance, en ohms (Ω)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité, en farads (F)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "pression",
+    "title": "La pression",
+    "source": "HyperPhysics (Georgia State University), Pressure",
+    "kind": "lecture",
+    "body": "La pression mesure une force répartie sur une surface. La même force fait plus d'effet sur une petite surface : c'est pourquoi un clou pointu s'enfonce et des raquettes évitent de s'enfoncer dans la neige.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = F / S",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "pression, en pascals (Pa)"
+        },
+        {
+          "symbol": "F",
+          "meaning": "force, en newtons (N)"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface, en m²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tas-binaire",
+    "title": "Le tas binaire",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 6",
+    "kind": "lecture",
+    "body": "Un tas min (min-heap) est un arbre où chaque parent est plus petit que ses enfants : le plus petit élément est toujours à la racine. Insérer ou retirer ce minimum ne parcourt qu'une branche, soit environ log₂ n étapes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "hauteur ≈ log₂ n",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments dans le tas"
+        },
+        {
+          "symbol": "hauteur",
+          "meaning": "nombre de niveaux de l'arbre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "nombre-reynolds",
+    "title": "Le nombre de Reynolds",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Reynolds Number",
+    "kind": "lecture",
+    "body": "Le nombre de Reynolds (Reynolds number) compare l'inertie de l'air à sa viscosité. Il sert à comparer un écoulement réel et celui d'une maquette en soufflerie : à Reynolds égal, les écoulements se ressemblent.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Re = ρ × V × L / μ",
+      "legend": [
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse"
+        },
+        {
+          "symbol": "L",
+          "meaning": "longueur caractéristique (corde de l'aile)"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "viscosité de l'air"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "fenetre-contexte",
+    "title": "Des infos glissées sous les tokens",
+    "source": "arXiv cs.AI, « Harness/Model Co-Design at the Architectural Level via Programmable Latent Context » (https://arxiv.org/abs/2612.15697) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un agent IA parle à son modèle par des tokens, ce qui oblige à résumer ou tronquer. Des chercheurs écrivent plutôt l'information directement en valeurs internes (Activation Contexts), sans réentraîner le modèle. En questions-réponses, ils égalent ou dépassent le texte avec 9 à 19 fois moins de tokens.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Tokens nécessaires pour une même précision :",
+      "items": [
+        {
+          "label": "texte",
+          "value": 100
+        },
+        {
+          "label": "activation (÷9)",
+          "value": 11
+        },
+        {
+          "label": "activation (÷19)",
+          "value": 5
+        }
+      ],
+      "caption": "Base 100 pour le texte ; rapports 9 à 19 tirés du résumé"
+    }
+  },
+  {
+    "id": "2026-12-13-0306-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "entropie-croisee",
+    "title": "Défi : quel coût ?",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 6",
+    "kind": "defi",
+    "question": "Le modèle donne une probabilité de 0,9 à la bonne classe sur l'exemple A, et de 0,1 sur l'exemple B. Quel exemple coûte le plus cher ?",
+    "choices": [
+      "L'exemple A",
+      "L'exemple B",
+      "Les deux coûtent pareil",
+      "Aucun : le coût est nul dès que p > 0"
+    ],
+    "answer": 1,
+    "explanation": "−log(0,1) ≈ 2,3 alors que −log(0,9) ≈ 0,1. Plus la probabilité donnée à la bonne réponse est faible, plus le coût grimpe."
+  },
+  {
+    "id": "2026-12-13-0306-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "matrice-rotation",
+    "title": "Défi : défaire une rotation",
+    "source": "Lynch & Park, Modern Robotics, chap. 3",
+    "kind": "defi",
+    "question": "Un robot connaît la rotation R qui l'a orienté. Comment obtient-il la rotation inverse ?",
+    "choices": [
+      "En prenant −R",
+      "En transposant R",
+      "En divisant R par 2",
+      "Ce n'est pas possible"
+    ],
+    "answer": 1,
+    "explanation": "Pour une matrice de rotation, l'inverse est la transposée : R⁻¹ = Rᵀ. C'est rapide à calculer, sans inversion de matrice."
+  },
+  {
+    "id": "2026-12-13-0306-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "filtre-rc",
+    "title": "Défi : calculer la coupure",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Un filtre RC utilise R = 1 kΩ et C = 1 µF. Quelle est à peu près sa fréquence de coupure ?",
+    "choices": [
+      "16 Hz",
+      "159 Hz",
+      "1 kHz",
+      "6,3 kHz"
+    ],
+    "answer": 1,
+    "explanation": "f = 1 / (2π × 1 000 × 0,000 001) = 1 / 0,00628 ≈ 159 Hz."
+  },
+  {
+    "id": "2026-12-13-0306-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "pression",
+    "title": "Défi : moitié moins de surface",
+    "source": "HyperPhysics (Georgia State University), Pressure",
+    "kind": "defi",
+    "question": "On garde la même force mais on divise la surface d'appui par 2. Que devient la pression ?",
+    "choices": [
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle double",
+      "Elle est multipliée par 4"
+    ],
+    "answer": 2,
+    "explanation": "P = F / S : diviser S par 2 multiplie P par 2."
+  },
+  {
+    "id": "2026-12-13-0306-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tas-binaire",
+    "title": "Défi : où est le minimum ?",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 6",
+    "kind": "defi",
+    "question": "Dans un tas min, où trouve-t-on le plus petit élément ?",
+    "choices": [
+      "Sur une feuille au hasard",
+      "À la racine",
+      "Au milieu de l'arbre",
+      "Il faut tout parcourir"
+    ],
+    "answer": 1,
+    "explanation": "La règle du tas (parent ≤ enfants) place forcément le minimum tout en haut : on le lit en une seule étape."
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "nombre-reynolds",
+    "title": "Défi : une maquette plus petite",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Reynolds Number",
+    "kind": "defi",
+    "question": "Une maquette est 10 fois plus petite que l'avion, testée dans le même air à la même vitesse. Son nombre de Reynolds est :",
+    "choices": [
+      "10 fois plus grand",
+      "identique",
+      "10 fois plus petit",
+      "100 fois plus petit"
+    ],
+    "answer": 2,
+    "explanation": "Re est proportionnel à la longueur L : diviser L par 10 divise Re par 10. Il faut alors changer vitesse ou air pour retrouver le même Reynolds."
+  },
+  {
+    "id": "2026-12-13-0306-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "logique-formelle",
+    "title": "Défi : la chimie en logique",
+    "source": "arXiv cs.AI, « ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification » (https://arxiv.org/abs/2612.15625) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "ChEBI2Logic utilise des LLM pour transformer les définitions de classes chimiques, écrites en langage naturel, en… ?",
+    "choices": [
+      "Logique formelle (logique du premier ordre ou ASP)",
+      "Images de molécules",
+      "Séquences ADN",
+      "Enregistrements audio"
+    ],
+    "answer": 0,
+    "explanation": "Le système traduit les définitions en logique formelle, vérifiée automatiquement, pour classer les molécules de façon explicable. Il obtient un meilleur score F1 que C3PO, des classifieurs Python générés par LLM."
+  },
+  {
+    "id": "2026-12-13-0306-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "connexion-residuelle",
+    "title": "La connexion résiduelle",
+    "source": "Dive into Deep Learning (d2l.ai), Residual Networks (ResNet)",
+    "kind": "lecture",
+    "body": "Une connexion résiduelle (residual connection) ajoute l'entrée d'un bloc à sa sortie. Le bloc n'apprend donc que la correction à apporter, et le gradient traverse plus facilement les réseaux très profonds. Le transformer en place une autour de chaque sous-couche.",
+    "diagram": {
+      "type": "formule",
+      "expression": "y = x + F(x)",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "entrée du bloc"
+        },
+        {
+          "symbol": "F(x)",
+          "meaning": "ce que calcule le bloc"
+        },
+        {
+          "symbol": "y",
+          "meaning": "sortie du bloc"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "statique-jacobienne",
+    "title": "Force au bout, couples aux articulations",
+    "source": "Lynch & Park, Modern Robotics, chap. 5",
+    "kind": "lecture",
+    "body": "Pour qu'un bras pousse avec une force donnée, quels couples (torques) faut-il aux moteurs ? La jacobienne répond aussi à cette question : sa transposée transforme la force voulue au bout du bras en couples articulaires.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = Jᵀ F",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "couples des articulations"
+        },
+        {
+          "symbol": "J",
+          "meaning": "jacobienne du bras"
+        },
+        {
+          "symbol": "F",
+          "meaning": "force exercée par l'outil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "aop-non-inverseur",
+    "title": "L'amplificateur opérationnel",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "lecture",
+    "body": "Un amplificateur opérationnel (op-amp), bouclé par deux résistances, amplifie une tension d'un gain fixé par ces seules résistances. En montage non inverseur, la sortie a le même signe que l'entrée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "G = 1 + R2 / R1",
+      "legend": [
+        {
+          "symbol": "G",
+          "meaning": "gain : sortie divisée par entrée"
+        },
+        {
+          "symbol": "R2",
+          "meaning": "résistance entre sortie et entrée −"
+        },
+        {
+          "symbol": "R1",
+          "meaning": "résistance entre entrée − et masse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "acceleration-centripete",
+    "title": "Tourner, c'est accélérer",
+    "source": "HyperPhysics (Georgia State University), Centripetal Acceleration",
+    "kind": "lecture",
+    "body": "Un objet qui tourne à vitesse constante accélère quand même : sa direction change sans cesse. Cette accélération centripète (centripetal acceleration) pointe vers le centre du cercle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "a = v² / r",
+      "legend": [
+        {
+          "symbol": "a",
+          "meaning": "accélération, en m/s²"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse, en m/s"
+        },
+        {
+          "symbol": "r",
+          "meaning": "rayon du cercle, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dijkstra",
+    "title": "L'algorithme de Dijkstra",
+    "source": "Cormen et al., Introduction to Algorithms, plus courts chemins",
+    "kind": "lecture",
+    "body": "Dijkstra calcule les plus courts chemins depuis un sommet, quand les arêtes ont des poids positifs. Il traite à chaque fois le sommet non visité le plus proche, puis améliore les distances de ses voisins : c'est le relâchement (relaxation).",
+    "diagram": {
+      "type": "formule",
+      "expression": "d(v) ← min(d(v), d(u) + w(u,v))",
+      "legend": [
+        {
+          "symbol": "d(v)",
+          "meaning": "meilleure distance connue jusqu'à v"
+        },
+        {
+          "symbol": "u",
+          "meaning": "sommet qu'on vient de traiter"
+        },
+        {
+          "symbol": "w(u,v)",
+          "meaning": "poids de l'arête de u vers v"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "rayon-virage",
+    "title": "Le rayon de virage",
+    "source": "Anderson, Introduction to Flight, chap. 6",
+    "kind": "lecture",
+    "body": "En virage incliné, le rayon dépend de la vitesse et de l'inclinaison. Il croît avec le carré de la vitesse : un avion rapide a besoin de beaucoup plus de place pour tourner.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R = V² / (g × tan φ)",
+      "legend": [
+        {
+          "symbol": "R",
+          "meaning": "rayon du virage, en m"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse, en m/s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "pesanteur, 9,81 m/s²"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "angle d'inclinaison"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "representation-code",
+    "title": "Tout en code : texte, image et son",
+    "source": "arXiv cs.AI, « Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation » (https://arxiv.org/abs/2612.15631) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Qwen-SVG génère texte, images, vidéo et son sous une même forme : du code exécutable. Une image y est décrite par des tracés et des dégradés ; le son par des coefficients d'une transformée en cosinus (MDCT), qu'un moteur de rendu JavaScript transforme en onde sonore.",
+    "diagram": {
+      "type": "formule",
+      "expression": "code → rendu → média",
+      "legend": [
+        {
+          "symbol": "code",
+          "meaning": "description exécutable : tracés, dégradés, coefficients"
+        },
+        {
+          "symbol": "rendu",
+          "meaning": "programme qui exécute le code (JavaScript pour le son)"
+        },
+        {
+          "symbol": "média",
+          "meaning": "image, vidéo, texte mis en forme ou son"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "connexion-residuelle",
+    "title": "Défi : un bloc qui ne fait rien",
+    "source": "Dive into Deep Learning (d2l.ai), Residual Networks (ResNet)",
+    "kind": "defi",
+    "question": "Dans un bloc résiduel y = x + F(x), le bloc a appris F(x) = 0. Que vaut la sortie y ?",
+    "choices": [
+      "0",
+      "x, l'entrée inchangée",
+      "2x",
+      "F(x) au carré"
+    ],
+    "answer": 1,
+    "explanation": "y = x + 0 = x : le bloc laisse passer son entrée telle quelle. Ajouter un bloc ne peut donc pas facilement dégrader le réseau."
+  },
+  {
+    "id": "2026-12-13-0306-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "statique-jacobienne",
+    "title": "Défi : de la force aux moteurs",
+    "source": "Lynch & Park, Modern Robotics, chap. 5",
+    "kind": "defi",
+    "question": "Avec τ = Jᵀ F, que donne-t-on en entrée pour calculer les couples des moteurs ?",
+    "choices": [
+      "La vitesse des articulations",
+      "La force voulue au bout du bras",
+      "La position de la caméra",
+      "La tension de la batterie"
+    ],
+    "answer": 1,
+    "explanation": "On part de la force F que l'outil doit exercer ; multipliée par la transposée de la jacobienne, elle donne les couples τ à fournir."
+  },
+  {
+    "id": "2026-12-13-0306-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "aop-non-inverseur",
+    "title": "Défi : un gain de 10",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "defi",
+    "question": "Montage non inverseur avec R1 = 1 kΩ et R2 = 9 kΩ. Une entrée de 0,2 V donne quelle sortie ?",
+    "choices": [
+      "0,2 V",
+      "1,8 V",
+      "2 V",
+      "9 V"
+    ],
+    "answer": 2,
+    "explanation": "G = 1 + 9/1 = 10, donc 0,2 V × 10 = 2 V."
+  },
+  {
+    "id": "2026-12-13-0306-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "acceleration-centripete",
+    "title": "Défi : virage deux fois plus vite",
+    "source": "HyperPhysics (Georgia State University), Centripetal Acceleration",
+    "kind": "defi",
+    "question": "Une voiture prend le même virage à une vitesse deux fois plus grande. Son accélération centripète est multipliée par :",
+    "choices": [
+      "2",
+      "4",
+      "1/2",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "a = v² / r : doubler v multiplie v² par 4, donc l'accélération aussi."
+  },
+  {
+    "id": "2026-12-13-0306-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dijkstra",
+    "title": "Défi : un poids négatif",
+    "source": "Cormen et al., Introduction to Algorithms, plus courts chemins",
+    "kind": "defi",
+    "question": "Un graphe contient une arête de poids négatif. Que peut-on dire de Dijkstra ?",
+    "choices": [
+      "Il reste toujours exact",
+      "Son résultat n'est plus garanti",
+      "Il devient plus rapide",
+      "Il refuse de démarrer"
+    ],
+    "answer": 1,
+    "explanation": "Dijkstra suppose qu'un sommet traité a sa distance définitive. Une arête négative peut encore raccourcir ce chemin, donc le résultat n'est plus garanti."
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "rayon-virage",
+    "title": "Défi : même inclinaison, deux fois plus vite",
+    "source": "Anderson, Introduction to Flight, chap. 6",
+    "kind": "defi",
+    "question": "À inclinaison égale, un avion vole deux fois plus vite. Son rayon de virage est :",
+    "choices": [
+      "doublé",
+      "multiplié par 4",
+      "inchangé",
+      "divisé par 2"
+    ],
+    "answer": 1,
+    "explanation": "R = V² / (g tan φ) : doubler V multiplie V² par 4, donc le rayon aussi."
+  },
+  {
+    "id": "2026-12-13-0306-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "front-pareto",
+    "title": "Défi : trop de compromis",
+    "source": "arXiv cs.AI, « Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems » (https://arxiv.org/abs/2612.15677) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Dans un problème à plusieurs objectifs, le front de Pareto (Pareto front) réunit les compromis optimaux. Quand ils sont très nombreux, que cherchent les nouveaux algorithmes SAT proposés ?",
+    "choices": [
+      "Énumérer tout le front de Pareto",
+      "Un petit ensemble de solutions proche des préférences de l'utilisateur",
+      "Une seule solution tirée au hasard",
+      "Optimiser un seul objectif en ignorant les autres"
+    ],
+    "answer": 1,
+    "explanation": "Calculer tout le front coûte cher et l'utilisateur n'en veut pas tant. Les algorithmes renvoient un ensemble de taille limitée qui approche au mieux ses points de préférence."
+  },
+  {
+    "id": "2026-12-13-0306-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "regularisation-l2",
+    "title": "La régularisation L2",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 7",
+    "kind": "lecture",
+    "body": "Contre le surapprentissage, la régularisation L2 (weight decay) ajoute au coût une pénalité proportionnelle au carré des poids. L'entraînement doit alors réduire l'erreur tout en gardant des poids petits, ce qui donne un modèle plus simple.",
+    "diagram": {
+      "type": "formule",
+      "expression": "J = coût + λ × Σ w²",
+      "legend": [
+        {
+          "symbol": "J",
+          "meaning": "coût total minimisé"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "force de la pénalité"
+        },
+        {
+          "symbol": "w",
+          "meaning": "poids du réseau"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "champ-potentiel",
+    "title": "Le champ de potentiel",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "lecture",
+    "body": "Pour se déplacer, un robot peut suivre un champ de potentiel (potential field) : le but l'attire, les obstacles le repoussent, et il descend la pente de ce relief. C'est rapide, mais il peut rester bloqué dans un minimum local, un creux qui n'est pas le but.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Potentiel le long d'un trajet :",
+      "items": [
+        {
+          "label": "départ",
+          "value": 80
+        },
+        {
+          "label": "creux piège",
+          "value": 30
+        },
+        {
+          "label": "obstacle",
+          "value": 95
+        },
+        {
+          "label": "but",
+          "value": 0
+        }
+      ],
+      "caption": "Valeurs d'illustration"
+    },
+    "analogy": "Comme une bille sur un relief : elle roule vers le bas, mais peut s'arrêter dans une cuvette avant la vallée."
+  },
+  {
+    "id": "2026-12-13-0306-electronique-5",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "diode",
+    "title": "La diode, un sens unique",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une diode laisse passer le courant dans un seul sens. Dans le sens passant, une diode au silicium « consomme » environ 0,6 V ; dans l'autre sens, elle bloque presque tout courant.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U_diode ≈ 0,6 V",
+      "legend": [
+        {
+          "symbol": "U_diode",
+          "meaning": "tension aux bornes d'une diode silicium qui conduit"
+        }
+      ]
+    },
+    "analogy": "Comme un clapet anti-retour sur un tuyau : l'eau passe dans un sens, jamais dans l'autre."
+  },
+  {
+    "id": "2026-12-13-0306-physique-5",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "loi-hooke",
+    "title": "La loi de Hooke",
+    "source": "HyperPhysics (Georgia State University), Hooke's Law",
+    "kind": "lecture",
+    "body": "Un ressort tire d'autant plus fort qu'on l'étire : la force de rappel est proportionnelle à l'allongement. La constante de raideur (spring constant) dit si le ressort est mou ou dur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = k × x",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force de rappel, en N"
+        },
+        {
+          "symbol": "k",
+          "meaning": "raideur, en N/m"
+        },
+        {
+          "symbol": "x",
+          "meaning": "allongement, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-rapide",
+    "title": "Le tri rapide",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 7",
+    "kind": "lecture",
+    "body": "Le tri rapide (quicksort) choisit un pivot, range les plus petits à gauche et les plus grands à droite, puis trie chaque côté de la même façon. En moyenne il est très efficace, mais un mauvais pivot répété le rend quadratique.",
+    "diagram": {
+      "type": "formule",
+      "expression": "moyenne : n log n · pire cas : n²",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments à trier"
+        },
+        {
+          "symbol": "n log n",
+          "meaning": "coût moyen"
+        },
+        {
+          "symbol": "n²",
+          "meaning": "coût du pire cas"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "taux-montee",
+    "title": "Le taux de montée",
+    "source": "Anderson, Introduction to Flight, chap. 6",
+    "kind": "lecture",
+    "body": "Un avion monte grâce à son excès de puissance : la puissance disponible moins celle qu'il faut pour voler en palier. Divisé par le poids, cet excès donne la vitesse verticale (rate of climb).",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_z = (P_dispo − P_requise) / W",
+      "legend": [
+        {
+          "symbol": "V_z",
+          "meaning": "taux de montée, en m/s"
+        },
+        {
+          "symbol": "P_dispo",
+          "meaning": "puissance fournie par le moteur"
+        },
+        {
+          "symbol": "P_requise",
+          "meaning": "puissance pour vaincre la traînée"
+        },
+        {
+          "symbol": "W",
+          "meaning": "poids de l'avion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "strategie-resolution",
+    "title": "Choisir la bonne stratégie",
+    "source": "MIT News, « Reasoning system guides LLMs to choose the best problem-solving strategy » (https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210)",
+    "kind": "lecture",
+    "body": "Un même problème se résout par plusieurs méthodes, plus ou moins adaptées. Une nouvelle technique, AlgoPilot, guide un LLM pour qu'il choisisse la meilleure stratégie de résolution, par exemple pour planifier les tâches d'un robot ou optimiser une chaîne d'approvisionnement (supply chain).",
+    "diagram": {
+      "type": "formule",
+      "expression": "problème → stratégie → solution",
+      "legend": [
+        {
+          "symbol": "problème",
+          "meaning": "tâche à plusieurs facettes"
+        },
+        {
+          "symbol": "stratégie",
+          "meaning": "méthode de résolution choisie avec l'aide d'AlgoPilot"
+        },
+        {
+          "symbol": "solution",
+          "meaning": "résultat produit par le LLM"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-0306-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "regularisation-l2",
+    "title": "Défi : λ trop grand",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 7",
+    "kind": "defi",
+    "question": "On choisit une pénalité L2 (λ) énorme. Que risquent de devenir les poids ?",
+    "choices": [
+      "Très grands",
+      "Presque tous proches de zéro",
+      "Inchangés",
+      "Négatifs uniquement"
+    ],
+    "answer": 1,
+    "explanation": "La pénalité domine le coût : le plus simple pour la réduire est d'écraser les poids vers zéro. Le modèle devient trop simple et sous-apprend."
+  },
+  {
+    "id": "2026-12-13-0306-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "champ-potentiel",
+    "title": "Défi : bloqué en route",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "defi",
+    "question": "Un robot guidé par un champ de potentiel s'arrête loin du but, entre deux obstacles. Pourquoi ?",
+    "choices": [
+      "Sa batterie est vide",
+      "Il est tombé dans un minimum local",
+      "Le but ne l'attire plus",
+      "Les obstacles l'attirent"
+    ],
+    "answer": 1,
+    "explanation": "Les forces d'attraction et de répulsion s'y annulent : c'est un minimum local du potentiel. La méthode seule ne sait pas en sortir."
+  },
+  {
+    "id": "2026-12-13-0306-electronique-6",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "diode",
+    "title": "Défi : diode à l'envers",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "On branche une diode dans le sens bloquant, en série avec une LED et une pile. Que se passe-t-il ?",
+    "choices": [
+      "La LED brille plus fort",
+      "La LED reste éteinte",
+      "La diode chauffe beaucoup",
+      "La pile se recharge"
+    ],
+    "answer": 1,
+    "explanation": "Dans le sens bloquant, la diode ne laisse quasiment pas passer de courant : aucun courant dans la LED, elle reste éteinte."
+  },
+  {
+    "id": "2026-12-13-0306-physique-6",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "loi-hooke",
+    "title": "Défi : étirer un ressort",
+    "source": "HyperPhysics (Georgia State University), Hooke's Law",
+    "kind": "defi",
+    "question": "Un ressort de raideur 200 N/m est étiré de 5 cm. Quelle force exerce-t-il ?",
+    "choices": [
+      "1 N",
+      "10 N",
+      "40 N",
+      "1 000 N"
+    ],
+    "answer": 1,
+    "explanation": "F = k × x = 200 × 0,05 = 10 N. Attention à convertir les centimètres en mètres."
+  },
+  {
+    "id": "2026-12-13-0306-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-rapide",
+    "title": "Défi : le pire cas",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 7",
+    "kind": "defi",
+    "question": "Quand le tri rapide atteint-il son pire cas en n² ?",
+    "choices": [
+      "Quand le pivot coupe toujours le tableau en deux moitiés égales",
+      "Quand le pivot est à chaque fois le plus petit ou le plus grand élément",
+      "Quand le tableau contient des nombres négatifs",
+      "Quand n est pair"
+    ],
+    "answer": 1,
+    "explanation": "Un pivot extrême laisse un côté vide et l'autre avec n − 1 éléments : on ne divise presque rien, d'où environ n² comparaisons."
+  },
+  {
+    "id": "2026-12-13-0306-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "taux-montee",
+    "title": "Défi : le plafond",
+    "source": "Anderson, Introduction to Flight, chap. 6",
+    "kind": "defi",
+    "question": "En altitude, la puissance disponible baisse jusqu'à égaler la puissance requise. Que vaut alors le taux de montée maximal ?",
+    "choices": [
+      "Il double",
+      "Il devient nul",
+      "Il devient négatif",
+      "Il ne dépend plus du poids"
+    ],
+    "answer": 1,
+    "explanation": "Plus d'excès de puissance, donc V_z = 0 : l'avion ne peut plus monter. C'est le plafond absolu."
+  },
+  {
+    "id": "2026-12-13-0306-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "spectre-lumineux",
+    "title": "Défi : des fenêtres électriques",
+    "source": "CNRS Le journal, « Bientôt de l’électricité dans nos fenêtres ? » (https://lejournal.cnrs.fr/articles/bientot-de-lelectricite-dans-nos-fenetres)",
+    "kind": "defi",
+    "question": "D'après CNRS Le journal, quelle partie de la lumière des chercheurs veulent-ils utiliser pour produire de l'énergie ?",
+    "choices": [
+      "La partie invisible du spectre lumineux",
+      "Uniquement la lumière visible",
+      "La chaleur de la vitre",
+      "Le reflet sur le verre"
+    ],
+    "answer": 0,
+    "explanation": "Les chercheurs visent la partie invisible du spectre lumineux, avec du verre et en s'inspirant du principe de la photosynthèse. Les premiers résultats sont jugés prometteurs."
+  }
+]

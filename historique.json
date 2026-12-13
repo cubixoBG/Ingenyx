@@ -36,7 +36,13 @@
       "Le mini-lot",
       "Défi : un lot plus grand",
       "L'attention à plusieurs têtes",
-      "Défi : pourquoi plusieurs têtes ?"
+      "Défi : pourquoi plusieurs têtes ?",
+      "L'entropie croisée",
+      "Défi : quel coût ?",
+      "La connexion résiduelle",
+      "Défi : un bloc qui ne fait rien",
+      "La régularisation L2",
+      "Défi : λ trop grand"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -74,7 +80,13 @@
       "La transformation homogène",
       "Défi : la colonne p",
       "L'espace de travail",
-      "Défi : un bras de 50 et 30 cm"
+      "Défi : un bras de 50 et 30 cm",
+      "La matrice de rotation",
+      "Défi : défaire une rotation",
+      "Force au bout, couples aux articulations",
+      "Défi : de la force aux moteurs",
+      "Le champ de potentiel",
+      "Défi : bloqué en route"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -112,7 +124,13 @@
       "La liaison série",
       "Défi : brancher deux cartes",
       "Le bus I2C",
-      "Défi : trois capteurs"
+      "Défi : trois capteurs",
+      "Le filtre passe-bas RC",
+      "Défi : calculer la coupure",
+      "L'amplificateur opérationnel",
+      "Défi : un gain de 10",
+      "La diode, un sens unique",
+      "Défi : diode à l'envers"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -150,7 +168,13 @@
       "Le travail d'une force",
       "Défi : à angle droit",
       "L'effet Doppler",
-      "Défi : l'ambulance passe"
+      "Défi : l'ambulance passe",
+      "La pression",
+      "Défi : moitié moins de surface",
+      "Tourner, c'est accélérer",
+      "Défi : virage deux fois plus vite",
+      "La loi de Hooke",
+      "Défi : étirer un ressort"
     ],
     "informatique": [
       "Bits et octets",
@@ -188,7 +212,13 @@
       "La récursivité",
       "Défi : sans cas de base",
       "HTTPS, HTTP chiffré",
-      "Défi : sur un wifi public"
+      "Défi : sur un wifi public",
+      "Le tas binaire",
+      "Défi : où est le minimum ?",
+      "L'algorithme de Dijkstra",
+      "Défi : un poids négatif",
+      "Le tri rapide",
+      "Défi : le pire cas"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -226,7 +256,13 @@
       "La vitesse de décrochage",
       "Défi : quatre fois plus lourd",
       "L'effet de sol",
-      "Défi : l'avion flotte"
+      "Défi : l'avion flotte",
+      "Le nombre de Reynolds",
+      "Défi : une maquette plus petite",
+      "Le rayon de virage",
+      "Défi : même inclinaison, deux fois plus vite",
+      "Le taux de montée",
+      "Défi : le plafond"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -264,7 +300,13 @@
       "Un babyfoot pour tester les robots",
       "Défi : des robots mous footballeurs",
       "Des dunes qui racontent le vent",
-      "Défi : les étoiles au labo"
+      "Défi : les étoiles au labo",
+      "Des infos glissées sous les tokens",
+      "Défi : la chimie en logique",
+      "Tout en code : texte, image et son",
+      "Défi : trop de compromis",
+      "Choisir la bonne stratégie",
+      "Défi : des fenêtres électriques"
     ]
   },
   "liens": [
@@ -303,6 +345,12 @@
     "https://arxiv.org/abs/2612.15836",
     "https://arxiv.org/abs/2612.15864",
     "https://physicsworld.com/a/sand-dunes-could-shed-light-on-ancient-climate-both-on-earth-and-on-mars/",
-    "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211"
+    "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+    "https://arxiv.org/abs/2612.15625",
+    "https://arxiv.org/abs/2612.15631",
+    "https://arxiv.org/abs/2612.15677",
+    "https://arxiv.org/abs/2612.15697",
+    "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "https://lejournal.cnrs.fr/articles/bientot-de-lelectricite-dans-nos-fenetres"
   ]
 }
