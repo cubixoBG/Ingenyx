@@ -42,7 +42,13 @@
       "La connexion résiduelle",
       "Défi : un bloc qui ne fait rien",
       "La régularisation L2",
-      "Défi : λ trop grand"
+      "Défi : λ trop grand",
+      "Le momentum",
+      "Défi : β = 0",
+      "La convolution",
+      "Défi : la taille de sortie",
+      "L'arrêt précoce",
+      "Défi : quel modèle garder ?"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -86,7 +92,13 @@
       "Force au bout, couples aux articulations",
       "Défi : de la force aux moteurs",
       "Le champ de potentiel",
-      "Défi : bloqué en route"
+      "Défi : bloqué en route",
+      "L'espace des configurations",
+      "Défi : un robot rond",
+      "L'amortissement de l'erreur",
+      "Défi : vite et sans dépasser",
+      "Les topics ROS",
+      "Défi : deux abonnés"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -130,7 +142,13 @@
       "L'amplificateur opérationnel",
       "Défi : un gain de 10",
       "La diode, un sens unique",
-      "Défi : diode à l'envers"
+      "Défi : diode à l'envers",
+      "La bobine",
+      "Défi : courant constant",
+      "La diode de roue libre",
+      "Défi : le transistor qui claque",
+      "L'équivalent de Thévenin",
+      "Défi : trouver R_Th"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -174,7 +192,13 @@
       "Tourner, c'est accélérer",
       "Défi : virage deux fois plus vite",
       "La loi de Hooke",
-      "Défi : étirer un ressort"
+      "Défi : étirer un ressort",
+      "Le moment d'une force",
+      "Défi : une clé deux fois plus longue",
+      "Les ondes stationnaires",
+      "Défi : la corde raccourcie",
+      "Le champ d'un fil",
+      "Défi : deux fois tout"
     ],
     "informatique": [
       "Bits et octets",
@@ -218,7 +242,13 @@
       "L'algorithme de Dijkstra",
       "Défi : un poids négatif",
       "Le tri rapide",
-      "Défi : le pire cas"
+      "Défi : le pire cas",
+      "Le complément à deux",
+      "Défi : la plage sur 8 bits",
+      "Le parcours en profondeur",
+      "Défi : la structure du DFS",
+      "La programmation dynamique",
+      "Défi : quand l'utiliser ?"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -262,7 +292,13 @@
       "Le rayon de virage",
       "Défi : même inclinaison, deux fois plus vite",
       "Le taux de montée",
-      "Défi : le plafond"
+      "Défi : le plafond",
+      "Le principe de Bernoulli",
+      "Défi : l'air accélère",
+      "Le moteur à pistons en altitude",
+      "Défi : à quoi sert le turbo ?",
+      "La balise VOR",
+      "Défi : sur le radial 090"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -306,7 +342,11 @@
       "Tout en code : texte, image et son",
       "Défi : trop de compromis",
       "Choisir la bonne stratégie",
-      "Défi : des fenêtres électriques"
+      "Défi : des fenêtres électriques",
+      "Trouver un émetteur au retard près",
+      "Défi : voir l'invisible en direct",
+      "Quand l'épi d'orge casse",
+      "Défi : le Commodore 128 écoute le ciel"
     ]
   },
   "liens": [
@@ -351,6 +391,10 @@
     "https://arxiv.org/abs/2612.15677",
     "https://arxiv.org/abs/2612.15697",
     "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-    "https://lejournal.cnrs.fr/articles/bientot-de-lelectricite-dans-nos-fenetres"
+    "https://lejournal.cnrs.fr/articles/bientot-de-lelectricite-dans-nos-fenetres",
+    "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+    "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+    "https://physicsworld.com/a/researchers-uncover-the-mechanics-of-barley-head-loss/",
+    "https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/"
   ]
 }

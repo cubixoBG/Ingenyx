@@ -1,0 +1,948 @@
+[
+  {
+    "id": "2026-12-14-0307-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "momentum",
+    "title": "Le momentum",
+    "source": "Dive into Deep Learning (d2l.ai), Momentum",
+    "kind": "lecture",
+    "body": "La méthode du moment (momentum) garde une mémoire des gradients passés : chaque pas suit une moyenne qui les accumule. Le pas s'allonge quand les gradients vont dans le même sens et oscille moins quand ils changent de signe.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v ← β·v + g ; w ← w − η·v",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "vitesse : moyenne des gradients passés"
+        },
+        {
+          "symbol": "β",
+          "meaning": "mémoire, entre 0 et 1"
+        },
+        {
+          "symbol": "g",
+          "meaning": "gradient courant"
+        },
+        {
+          "symbol": "η",
+          "meaning": "taux d'apprentissage"
+        },
+        {
+          "symbol": "w",
+          "meaning": "poids"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "espace-configurations",
+    "title": "L'espace des configurations",
+    "source": "Lynch & Park, Modern Robotics, chap. 2",
+    "kind": "lecture",
+    "body": "La configuration d'un robot regroupe les valeurs qui fixent la position de tous ses points : pour un robot roulant au sol, x, y et son orientation θ. On planifie dans l'espace des configurations (configuration space), où un obstacle devient l'ensemble des configurations qui le toucheraient.",
+    "diagram": {
+      "type": "formule",
+      "expression": "q = (x, y, θ)",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "configuration du robot"
+        },
+        {
+          "symbol": "x, y",
+          "meaning": "position au sol"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "orientation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bobine",
+    "title": "La bobine",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une bobine (inductor) s'oppose aux variations du courant qui la traverse : la tension à ses bornes est proportionnelle à la vitesse à laquelle ce courant change. Un courant constant n'y crée aucune tension ; un courant coupé net en crée une très grande.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V = L × dI/dt",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "tension aux bornes, en volts (V)"
+        },
+        {
+          "symbol": "L",
+          "meaning": "inductance, en henrys (H)"
+        },
+        {
+          "symbol": "dI/dt",
+          "meaning": "vitesse de variation du courant, en A/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "moment-force",
+    "title": "Le moment d'une force",
+    "source": "HyperPhysics (Georgia State University), Torque",
+    "kind": "lecture",
+    "body": "Pour faire tourner un objet, la force compte, mais aussi la distance à l'axe où on l'applique. Le moment de force, ou couple (torque), vaut force × bras de levier quand on pousse perpendiculairement : une longue clé desserre plus facilement un écrou.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = r × F",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "couple, en N·m"
+        },
+        {
+          "symbol": "r",
+          "meaning": "bras de levier, en m"
+        },
+        {
+          "symbol": "F",
+          "meaning": "force perpendiculaire, en N"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "complement-a-deux",
+    "title": "Le complément à deux",
+    "source": "MIT OpenCourseWare, 6.004 Computation Structures",
+    "kind": "lecture",
+    "body": "Pour coder les entiers négatifs, les processeurs utilisent le complément à deux (two's complement) : on inverse tous les bits, puis on ajoute 1. Le bit de gauche donne le signe et l'addition marche sans règle spéciale. Sur 8 bits, −1 s'écrit 11111111.",
+    "diagram": {
+      "type": "formule",
+      "expression": "−x = inverse(x) + 1",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "nombre positif en binaire"
+        },
+        {
+          "symbol": "inverse(x)",
+          "meaning": "x avec chaque 0 changé en 1 et chaque 1 en 0"
+        },
+        {
+          "symbol": "−x",
+          "meaning": "son opposé en complément à deux"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "bernoulli",
+    "title": "Le principe de Bernoulli",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Bernoulli's Equation",
+    "kind": "lecture",
+    "body": "Le long d'une ligne de courant, dans un écoulement lent et sans frottement, la somme de la pression statique et de la pression dynamique reste constante. Là où l'air accélère, sa pression baisse : c'est le principe de Bernoulli (Bernoulli's principle).",
+    "diagram": {
+      "type": "formule",
+      "expression": "p + ½ρv² = constante",
+      "legend": [
+        {
+          "symbol": "p",
+          "meaning": "pression statique, en Pa"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air, en kg/m³"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de l'air, en m/s"
+        },
+        {
+          "symbol": "½ρv²",
+          "meaning": "pression dynamique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "difference-temps-arrivee",
+    "title": "Trouver un émetteur au retard près",
+    "source": "Hackaday, « Radio Direction Finding with RTL-SDR and GPS Timing » (https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/)",
+    "kind": "lecture",
+    "body": "Pour savoir d'où vient un signal radio, on mesure le retard entre son arrivée sur deux antennes ou plus : c'est la radiogoniométrie par différence de temps d'arrivée (time-delay-of-arrival). Un projet présenté par Hackaday le fait avec des récepteurs RTL-SDR, synchronisés grâce au GPS.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Δd = c × Δt",
+      "legend": [
+        {
+          "symbol": "Δd",
+          "meaning": "écart de distance entre l'émetteur et les deux antennes"
+        },
+        {
+          "symbol": "c",
+          "meaning": "vitesse de propagation du signal"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "retard d'arrivée entre les antennes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "momentum",
+    "title": "Défi : β = 0",
+    "source": "Dive into Deep Learning (d2l.ai), Momentum",
+    "kind": "defi",
+    "question": "Dans la méthode du moment, on règle β = 0. À quoi se réduit la mise à jour des poids ?",
+    "choices": [
+      "À la descente de gradient simple",
+      "À des poids qui ne bougent plus",
+      "À un pas deux fois plus long",
+      "À un gradient toujours nul"
+    ],
+    "answer": 0,
+    "explanation": "Avec β = 0, v = g, donc w ← w − η·g : c'est la descente de gradient classique, sans mémoire du passé."
+  },
+  {
+    "id": "2026-12-14-0307-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "espace-configurations",
+    "title": "Défi : un robot rond",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "defi",
+    "question": "Pour planifier, on remplace un robot en forme de disque de 20 cm de rayon par un simple point (son centre). De combien faut-il grossir les obstacles ?",
+    "choices": [
+      "De 0 cm",
+      "De 10 cm",
+      "De 20 cm",
+      "De 40 cm"
+    ],
+    "answer": 2,
+    "explanation": "Le centre doit rester à plus de 20 cm de tout obstacle. Grossir chaque obstacle du rayon du robot revient à planifier pour un point."
+  },
+  {
+    "id": "2026-12-14-0307-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bobine",
+    "title": "Défi : courant constant",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Un courant constant de 2 A traverse une bobine idéale de 10 mH. Quelle tension mesure-t-on à ses bornes ?",
+    "choices": [
+      "0 V",
+      "20 mV",
+      "5 V",
+      "20 V"
+    ],
+    "answer": 0,
+    "explanation": "V = L × dI/dt : le courant ne varie pas, donc dI/dt = 0 et la tension est nulle."
+  },
+  {
+    "id": "2026-12-14-0307-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "moment-force",
+    "title": "Défi : une clé deux fois plus longue",
+    "source": "HyperPhysics (Georgia State University), Torque",
+    "kind": "defi",
+    "question": "Avec une clé deux fois plus longue, quelle force faut-il pour obtenir le même couple ?",
+    "choices": [
+      "Deux fois plus",
+      "La même",
+      "Deux fois moins",
+      "Quatre fois moins"
+    ],
+    "answer": 2,
+    "explanation": "τ = r × F : si r double, il suffit de F deux fois plus petite pour garder le même τ."
+  },
+  {
+    "id": "2026-12-14-0307-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "complement-a-deux",
+    "title": "Défi : la plage sur 8 bits",
+    "source": "MIT OpenCourseWare, 6.004 Computation Structures",
+    "kind": "defi",
+    "question": "Quels entiers un octet en complément à deux peut-il représenter ?",
+    "choices": [
+      "De 0 à 255",
+      "De −127 à 127",
+      "De −128 à 127",
+      "De −255 à 255"
+    ],
+    "answer": 2,
+    "explanation": "8 bits donnent 256 valeurs : 0 à 127 quand le bit de gauche vaut 0, et −128 à −1 quand il vaut 1. Il n'y a qu'un seul zéro."
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "bernoulli",
+    "title": "Défi : l'air accélère",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Bernoulli's Equation",
+    "kind": "defi",
+    "question": "Le long d'une ligne de courant, l'air passe de 50 à 100 m/s. Que fait sa pression statique ?",
+    "choices": [
+      "Elle augmente",
+      "Elle baisse",
+      "Elle ne change pas",
+      "Elle double"
+    ],
+    "answer": 1,
+    "explanation": "p + ½ρv² reste constant : si v augmente, la pression dynamique grandit, donc la pression statique baisse."
+  },
+  {
+    "id": "2026-12-14-0307-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "imagerie-hyperspectrale",
+    "title": "Défi : voir l'invisible en direct",
+    "source": "Physics World, « Seeing the invisible with a new approach to real-time hyperspectral imaging » (https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/)",
+    "kind": "defi",
+    "question": "Physics World décrit une nouvelle approche d'imagerie hyperspectrale (hyperspectral imaging) en temps réel, pour « voir l'invisible ». Sur quoi repose le système ?",
+    "choices": [
+      "Un capteur d'imagerie intégré à un processeur de données",
+      "Un télescope spatial",
+      "Une caméra argentique",
+      "Un microscope électronique"
+    ],
+    "answer": 0,
+    "explanation": "Le système intègre le capteur d'imagerie et le processeur de données, ce qui permet de traiter les images en temps réel."
+  },
+  {
+    "id": "2026-12-14-0307-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "convolution",
+    "title": "La convolution",
+    "source": "Stanford CS231n, Convolutional Neural Networks",
+    "kind": "lecture",
+    "body": "Une couche de convolution (convolution) fait glisser un petit filtre sur l'image et calcule, à chaque position, une somme pondérée des pixels voisins. Le même filtre sert partout : il repère un motif, comme un bord, où qu'il soit, avec très peu de poids.",
+    "diagram": {
+      "type": "formule",
+      "expression": "sortie = (W − F + 2P) / S + 1",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "taille de l'entrée, en pixels"
+        },
+        {
+          "symbol": "F",
+          "meaning": "taille du filtre"
+        },
+        {
+          "symbol": "P",
+          "meaning": "marge de zéros ajoutée (padding)"
+        },
+        {
+          "symbol": "S",
+          "meaning": "pas du glissement (stride)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "amortissement",
+    "title": "L'amortissement de l'erreur",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "lecture",
+    "body": "Dans un asservissement, l'erreur évolue souvent comme un ressort amorti. Le taux d'amortissement (damping ratio) ζ fixe son allure : sous 1, elle oscille et dépasse la consigne ; au-dessus de 1, elle revient lentement sans dépasser ; à 1, l'amortissement est critique.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ë + 2ζωₙ·ė + ωₙ²·e = 0",
+      "legend": [
+        {
+          "symbol": "e",
+          "meaning": "erreur"
+        },
+        {
+          "symbol": "ė, ë",
+          "meaning": "ses dérivées première et seconde"
+        },
+        {
+          "symbol": "ζ",
+          "meaning": "taux d'amortissement"
+        },
+        {
+          "symbol": "ωₙ",
+          "meaning": "pulsation propre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "diode-roue-libre",
+    "title": "La diode de roue libre",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Quand un transistor coupe le courant d'une bobine de relais ou d'un moteur, la bobine produit un pic de tension qui peut détruire le transistor. Une diode de roue libre (flyback diode), branchée en inverse aux bornes de la bobine, laisse le courant s'écouler et écrête ce pic.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Pic de tension à la coupure :",
+      "items": [
+        {
+          "label": "sans diode",
+          "value": 100
+        },
+        {
+          "label": "avec diode",
+          "value": 5
+        }
+      ],
+      "caption": "Valeurs illustratives"
+    }
+  },
+  {
+    "id": "2026-12-14-0307-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "onde-stationnaire",
+    "title": "Les ondes stationnaires",
+    "source": "HyperPhysics (Georgia State University), Standing Waves on a String",
+    "kind": "lecture",
+    "body": "Une corde fixée aux deux bouts ne vibre qu'à certaines fréquences : celles où un nombre entier de demi-longueurs d'onde tient dans la corde. Ces ondes stationnaires (standing waves) donnent la note d'une guitare ; la plus basse est le fondamental (n = 1).",
+    "diagram": {
+      "type": "formule",
+      "expression": "fₙ = n × v / (2L)",
+      "legend": [
+        {
+          "symbol": "fₙ",
+          "meaning": "fréquence du mode n, en Hz"
+        },
+        {
+          "symbol": "n",
+          "meaning": "entier : 1, 2, 3…"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de l'onde sur la corde, en m/s"
+        },
+        {
+          "symbol": "L",
+          "meaning": "longueur de la corde, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-profondeur",
+    "title": "Le parcours en profondeur",
+    "source": "Cormen et al., Introduction to Algorithms, parcours en profondeur",
+    "kind": "lecture",
+    "body": "Le parcours en profondeur (depth-first search, DFS) explore un graphe en allant le plus loin possible sur un chemin, puis revient en arrière pour essayer la branche suivante. Il s'écrit avec une pile ou par récursivité, et visite chaque sommet et chaque arête une fois.",
+    "diagram": {
+      "type": "formule",
+      "expression": "coût = O(V + E)",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "nombre de sommets"
+        },
+        {
+          "symbol": "E",
+          "meaning": "nombre d'arêtes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "moteur-altitude",
+    "title": "Le moteur à pistons en altitude",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "lecture",
+    "body": "Un moteur à pistons brûle un mélange d'air et de carburant. En montant, l'air est moins dense : chaque cylindre aspire moins d'air et un moteur sans suralimentation perd de la puissance. Un turbocompresseur (turbocharger), entraîné par les gaz d'échappement, comprime l'air d'admission pour compenser.",
+    "diagram": {
+      "type": "formule",
+      "expression": "altitude ↑ → densité ↓ → puissance ↓",
+      "legend": [
+        {
+          "symbol": "altitude",
+          "meaning": "hauteur de vol"
+        },
+        {
+          "symbol": "densité",
+          "meaning": "masse d'air par m³ aspirée par les cylindres"
+        },
+        {
+          "symbol": "puissance",
+          "meaning": "puissance d'un moteur sans suralimentation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "contrainte-mecanique",
+    "title": "Quand l'épi d'orge casse",
+    "source": "Physics World, « Researchers uncover the mechanics of barley head loss » (https://physicsworld.com/a/researchers-uncover-the-mechanics-of-barley-head-loss/)",
+    "kind": "lecture",
+    "body": "L'orge peut perdre son épi : sa tête se casse en haut de la tige, un phénomène appelé « necking ». Des chercheurs ont mis au jour la mécanique de cette rupture. Notion de base : une pièce casse là où la contrainte (stress), force par unité de surface, dépasse sa résistance.",
+    "diagram": {
+      "type": "formule",
+      "expression": "σ = F / S",
+      "legend": [
+        {
+          "symbol": "σ",
+          "meaning": "contrainte, en pascals (Pa)"
+        },
+        {
+          "symbol": "F",
+          "meaning": "force appliquée, en N"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface de la section, en m²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "convolution",
+    "title": "Défi : la taille de sortie",
+    "source": "Stanford CS231n, Convolutional Neural Networks",
+    "kind": "defi",
+    "question": "Une image de 32×32 passe dans un filtre 5×5, avec un pas de 1 et sans marge. Quelle est la taille de la sortie ?",
+    "choices": [
+      "32×32",
+      "30×30",
+      "28×28",
+      "27×27"
+    ],
+    "answer": 2,
+    "explanation": "(32 − 5 + 0) / 1 + 1 = 28 : sans marge, le filtre ne peut pas se centrer sur les 2 pixels du bord de chaque côté."
+  },
+  {
+    "id": "2026-12-14-0307-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "amortissement",
+    "title": "Défi : vite et sans dépasser",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "defi",
+    "question": "On veut que l'erreur revienne à zéro le plus vite possible sans jamais dépasser la consigne. Quel taux d'amortissement choisir ?",
+    "choices": [
+      "ζ = 0",
+      "ζ = 0,5",
+      "ζ = 1",
+      "ζ = 3"
+    ],
+    "answer": 2,
+    "explanation": "Sous 1, la réponse oscille et dépasse ; au-dessus de 1, elle ne dépasse pas mais revient plus lentement. L'amortissement critique, ζ = 1, est le plus rapide sans dépassement."
+  },
+  {
+    "id": "2026-12-14-0307-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "diode-roue-libre",
+    "title": "Défi : le transistor qui claque",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Sans diode de roue libre, le transistor qui commande un relais claque au moment où il le coupe. Pourquoi ?",
+    "choices": [
+      "Le courant devient trop faible",
+      "La bobine produit un pic de tension quand son courant chute brutalement",
+      "La tension d'alimentation s'effondre",
+      "Le relais se met en court-circuit"
+    ],
+    "answer": 1,
+    "explanation": "V = L × dI/dt : couper net le courant donne un dI/dt énorme, donc une forte tension. La diode laisse le courant décroître doucement."
+  },
+  {
+    "id": "2026-12-14-0307-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "onde-stationnaire",
+    "title": "Défi : la corde raccourcie",
+    "source": "HyperPhysics (Georgia State University), Standing Waves on a String",
+    "kind": "defi",
+    "question": "Sur une guitare, on appuie sur une corde pour diviser par deux sa longueur vibrante. Que devient la fréquence du fondamental ?",
+    "choices": [
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle double",
+      "Elle est multipliée par 4"
+    ],
+    "answer": 2,
+    "explanation": "f₁ = v / (2L) : diviser L par 2 double la fréquence. La note monte d'une octave."
+  },
+  {
+    "id": "2026-12-14-0307-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-profondeur",
+    "title": "Défi : la structure du DFS",
+    "source": "Cormen et al., Introduction to Algorithms, parcours en profondeur",
+    "kind": "defi",
+    "question": "Pour écrire un parcours en profondeur sans récursivité, quelle structure garde les sommets à explorer ?",
+    "choices": [
+      "Une file",
+      "Une pile",
+      "Une table de hachage",
+      "Un tableau trié"
+    ],
+    "answer": 1,
+    "explanation": "Le dernier sommet ajouté est exploré en premier : on plonge dans la branche la plus récente. Avec une file, on obtiendrait le parcours en largeur."
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "moteur-altitude",
+    "title": "Défi : à quoi sert le turbo ?",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "defi",
+    "question": "Sur un avion à moteur à pistons, à quoi sert le turbocompresseur ?",
+    "choices": [
+      "À refroidir l'huile",
+      "À garder de la puissance en altitude en comprimant l'air d'admission",
+      "À réduire la consommation au sol",
+      "À augmenter la portance des ailes"
+    ],
+    "answer": 1,
+    "explanation": "L'air rare en altitude fait chuter la puissance. Le turbocompresseur comprime l'air avant les cylindres pour leur en donner davantage."
+  },
+  {
+    "id": "2026-12-14-0307-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "ads-b",
+    "title": "Défi : le Commodore 128 écoute le ciel",
+    "source": "Hackaday, « Commodore 128 Ship Tracker Learns ADS-B » (https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/)",
+    "kind": "defi",
+    "question": "Le projet AIS4CBM affichait déjà sur un Commodore 128 les données AIS (Automatic Identification System) des navires en temps réel. Quel nouveau type de données a-t-il appris à traiter ?",
+    "choices": [
+      "L'ADS-B",
+      "La télévision analogique",
+      "La météo satellite",
+      "Le GPS"
+    ],
+    "answer": 0,
+    "explanation": "Le traqueur de navires a appris l'ADS-B, le système par lequel les avions diffusent par radio des informations comme leur position."
+  },
+  {
+    "id": "2026-12-14-0307-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "arret-precoce",
+    "title": "L'arrêt précoce",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 7",
+    "kind": "lecture",
+    "body": "Pendant l'entraînement, l'erreur d'entraînement baisse sans cesse, mais l'erreur de validation finit souvent par remonter. L'arrêt précoce (early stopping) garde les paramètres du moment où la validation était la meilleure, et s'arrête quand elle ne progresse plus.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Erreur de validation au fil des époques :",
+      "items": [
+        {
+          "label": "époque 5",
+          "value": 60
+        },
+        {
+          "label": "époque 10",
+          "value": 35
+        },
+        {
+          "label": "époque 15",
+          "value": 25
+        },
+        {
+          "label": "époque 20",
+          "value": 30
+        },
+        {
+          "label": "époque 25",
+          "value": 40
+        }
+      ],
+      "caption": "Valeurs illustratives : on garderait ici le modèle de l'époque 15"
+    }
+  },
+  {
+    "id": "2026-12-14-0307-robotique-5",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "topics-ros",
+    "title": "Les topics ROS",
+    "source": "Documentation ROS, Topics",
+    "kind": "lecture",
+    "body": "Avec ROS, un robot est découpé en nœuds (nodes), de petits programmes indépendants. Ils échangent par des topics : un nœud publie des messages sur un topic nommé, et tous les nœuds abonnés les reçoivent, sans savoir qui les envoie.",
+    "diagram": {
+      "type": "formule",
+      "expression": "éditeur → /topic → abonnés",
+      "legend": [
+        {
+          "symbol": "éditeur",
+          "meaning": "nœud qui publie (publisher)"
+        },
+        {
+          "symbol": "/topic",
+          "meaning": "canal nommé, par exemple /camera"
+        },
+        {
+          "symbol": "abonnés",
+          "meaning": "nœuds qui reçoivent (subscribers)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-electronique-5",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "thevenin",
+    "title": "L'équivalent de Thévenin",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Vu depuis deux bornes, tout circuit linéaire se comporte comme une seule source de tension en série avec une résistance : c'est l'équivalent de Thévenin (Thévenin equivalent). On mesure la tension à vide, puis le courant de court-circuit ; leur rapport donne la résistance.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R_Th = V_vide / I_cc",
+      "legend": [
+        {
+          "symbol": "R_Th",
+          "meaning": "résistance de Thévenin, en Ω"
+        },
+        {
+          "symbol": "V_vide",
+          "meaning": "tension aux bornes sans charge"
+        },
+        {
+          "symbol": "I_cc",
+          "meaning": "courant quand on relie les bornes (court-circuit)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "champ-fil",
+    "title": "Le champ d'un fil",
+    "source": "HyperPhysics (Georgia State University), Magnetic Field of Current",
+    "kind": "lecture",
+    "body": "Un fil parcouru par un courant crée un champ magnétique (magnetic field) en cercles autour de lui. Son intensité est proportionnelle au courant et diminue avec la distance : deux fois plus loin, il est deux fois plus faible.",
+    "diagram": {
+      "type": "formule",
+      "expression": "B = μ₀ × I / (2π × r)",
+      "legend": [
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique, en teslas (T)"
+        },
+        {
+          "symbol": "μ₀",
+          "meaning": "perméabilité du vide (constante)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant, en A"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance au fil, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "programmation-dynamique",
+    "title": "La programmation dynamique",
+    "source": "Cormen et al., Introduction to Algorithms, programmation dynamique",
+    "kind": "lecture",
+    "body": "Calculer Fibonacci naïvement par récursivité recalcule sans cesse les mêmes sous-problèmes : le temps croît de façon exponentielle. La programmation dynamique (dynamic programming) mémorise chaque résultat pour ne le calculer qu'une fois, et le coût devient linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F(n) = F(n−1) + F(n−2)",
+      "legend": [
+        {
+          "symbol": "F(n)",
+          "meaning": "n-ième nombre de Fibonacci"
+        },
+        {
+          "symbol": "F(n−1), F(n−2)",
+          "meaning": "résultats déjà calculés, lus dans un tableau"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vor",
+    "title": "La balise VOR",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 16",
+    "kind": "lecture",
+    "body": "Une balise VOR (VHF omnidirectional range) émet depuis le sol un signal qui indique à l'avion sur quel radial il se trouve. Un radial est la direction magnétique, mesurée depuis la station, de la ligne qui va vers l'avion : 360 radiaux en partent comme les rayons d'une roue.",
+    "diagram": {
+      "type": "formule",
+      "expression": "radial = direction station → avion",
+      "legend": [
+        {
+          "symbol": "radial",
+          "meaning": "angle en degrés magnétiques, de 001 à 360"
+        },
+        {
+          "symbol": "090",
+          "meaning": "avion à l'est de la station"
+        },
+        {
+          "symbol": "180",
+          "meaning": "avion au sud de la station"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-0307-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "arret-precoce",
+    "title": "Défi : quel modèle garder ?",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 7",
+    "kind": "defi",
+    "question": "Avec l'arrêt précoce, quels paramètres le modèle final reprend-il ?",
+    "choices": [
+      "Ceux de la dernière époque",
+      "Ceux de la meilleure erreur de validation",
+      "Ceux de la meilleure erreur d'entraînement",
+      "Ceux de la première époque"
+    ],
+    "answer": 1,
+    "explanation": "On garde le point où l'erreur de validation était la plus basse : c'est la meilleure estimation de la performance sur des données nouvelles, avant le surapprentissage."
+  },
+  {
+    "id": "2026-12-14-0307-robotique-6",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "topics-ros",
+    "title": "Défi : deux abonnés",
+    "source": "Documentation ROS, Topics",
+    "kind": "defi",
+    "question": "Un nœud publie les images d'une caméra sur /camera. Un nœud de détection et un nœud d'enregistrement y sont abonnés. Qui reçoit les images ?",
+    "choices": [
+      "Seulement le premier abonné",
+      "Les deux nœuds",
+      "Aucun : il faut l'adresse du nœud",
+      "Celui qui les demande en premier"
+    ],
+    "answer": 1,
+    "explanation": "Un topic diffuse chaque message à tous ses abonnés. L'éditeur n'a pas besoin de savoir qui écoute."
+  },
+  {
+    "id": "2026-12-14-0307-electronique-6",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "thevenin",
+    "title": "Défi : trouver R_Th",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Un circuit donne 12 V à vide et 3 A en court-circuit. Quelle est sa résistance de Thévenin ?",
+    "choices": [
+      "36 Ω",
+      "4 Ω",
+      "0,25 Ω",
+      "15 Ω"
+    ],
+    "answer": 1,
+    "explanation": "R_Th = V_vide / I_cc = 12 / 3 = 4 Ω. Le circuit équivaut à une source de 12 V en série avec 4 Ω."
+  },
+  {
+    "id": "2026-12-14-0307-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "champ-fil",
+    "title": "Défi : deux fois tout",
+    "source": "HyperPhysics (Georgia State University), Magnetic Field of Current",
+    "kind": "defi",
+    "question": "On double le courant dans le fil et on se place deux fois plus loin. Le champ magnétique est :",
+    "choices": [
+      "Inchangé",
+      "Doublé",
+      "Divisé par 2",
+      "Multiplié par 4"
+    ],
+    "answer": 0,
+    "explanation": "B est proportionnel à I / r : doubler I et r laisse le rapport, donc le champ, inchangé."
+  },
+  {
+    "id": "2026-12-14-0307-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "programmation-dynamique",
+    "title": "Défi : quand l'utiliser ?",
+    "source": "Cormen et al., Introduction to Algorithms, programmation dynamique",
+    "kind": "defi",
+    "question": "La programmation dynamique est utile quand un problème…",
+    "choices": [
+      "…a des sous-problèmes qui se répètent",
+      "…ne contient aucune boucle",
+      "…porte sur des données déjà triées",
+      "…tient dans le cache du processeur"
+    ],
+    "answer": 0,
+    "explanation": "Si les mêmes sous-problèmes reviennent souvent, mémoriser leurs résultats évite de les recalculer : c'est tout le gain de la méthode."
+  },
+  {
+    "id": "2026-12-14-0307-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vor",
+    "title": "Défi : sur le radial 090",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 16",
+    "kind": "defi",
+    "question": "Un avion se trouve sur le radial 090 d'une balise VOR. Où est-il par rapport à la station ?",
+    "choices": [
+      "Au nord",
+      "À l'est",
+      "Au sud",
+      "À l'ouest"
+    ],
+    "answer": 1,
+    "explanation": "Un radial se mesure depuis la station : 090°, c'est l'est magnétique. L'avion est donc à l'est de la balise."
+  }
+]
