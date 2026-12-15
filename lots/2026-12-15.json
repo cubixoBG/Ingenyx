@@ -1,0 +1,982 @@
+[
+  {
+    "id": "2026-12-15-0306-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "adam",
+    "title": "Adam, un pas sur mesure",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Algorithmes d'optimisation, Adam",
+    "kind": "lecture",
+    "body": "L'optimiseur Adam combine le momentum, une moyenne des gradients passés, et un pas adapté à chaque paramètre : il divise par la racine d'une moyenne des gradients au carré. Un paramètre aux gradients très grands avance donc avec prudence.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θ ← θ − η · m̂ / (√v̂ + ε)",
+      "legend": [
+        {
+          "symbol": "θ",
+          "meaning": "paramètre du modèle"
+        },
+        {
+          "symbol": "η",
+          "meaning": "taux d'apprentissage (learning rate)"
+        },
+        {
+          "symbol": "m̂",
+          "meaning": "moyenne des gradients (momentum)"
+        },
+        {
+          "symbol": "v̂",
+          "meaning": "moyenne des gradients au carré"
+        },
+        {
+          "symbol": "ε",
+          "meaning": "petit nombre qui évite de diviser par 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "rrt",
+    "title": "RRT, l'arbre qui explore",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "lecture",
+    "body": "L'algorithme RRT (rapidly-exploring random tree) fait pousser un arbre depuis le départ. À chaque tour, il tire une configuration au hasard, part du nœud le plus proche et avance d'un petit pas vers elle si le trajet est sans collision.",
+    "diagram": {
+      "type": "formule",
+      "expression": "q_new = q_near + δ · (q_rand − q_near) / ‖q_rand − q_near‖",
+      "legend": [
+        {
+          "symbol": "q_rand",
+          "meaning": "configuration tirée au hasard"
+        },
+        {
+          "symbol": "q_near",
+          "meaning": "nœud de l'arbre le plus proche"
+        },
+        {
+          "symbol": "δ",
+          "meaning": "longueur d'un pas"
+        },
+        {
+          "symbol": "q_new",
+          "meaning": "nouveau nœud ajouté"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "reactance",
+    "title": "La réactance d'un condensateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Un condensateur s'oppose au courant alternatif d'autant moins que la fréquence est élevée : c'est sa réactance (reactance), en ohms. En continu, fréquence nulle, il bloque le courant ; à haute fréquence, il le laisse presque passer.",
+    "diagram": {
+      "type": "formule",
+      "expression": "X_C = 1 / (2π f C)",
+      "legend": [
+        {
+          "symbol": "X_C",
+          "meaning": "réactance, en ohms (Ω)"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence, en hertz (Hz)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité, en farads (F)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "transformateur",
+    "title": "Le transformateur",
+    "source": "HyperPhysics (Georgia State University), Transformer",
+    "kind": "lecture",
+    "body": "Deux bobines enroulées sur un même noyau de fer : la tension alternative de la première crée un flux magnétique variable, qui induit une tension dans la seconde. Le rapport des tensions est celui des nombres de spires. Il ne marche pas en continu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U₂ / U₁ = N₂ / N₁",
+      "legend": [
+        {
+          "symbol": "U₁, U₂",
+          "meaning": "tensions primaire et secondaire"
+        },
+        {
+          "symbol": "N₁, N₂",
+          "meaning": "nombres de spires des deux bobines"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-insertion",
+    "title": "Le tri par insertion",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 2",
+    "kind": "lecture",
+    "body": "Le tri par insertion (insertion sort) prend les éléments un par un et glisse chacun à sa place parmi ceux déjà triés, comme on range des cartes dans sa main. Il fait jusqu'à n(n−1)/2 comparaisons, mais seulement n−1 si la liste est déjà triée.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Nombre de comparaisons pour trier 10 éléments :",
+      "items": [
+        {
+          "label": "Pire cas (ordre inverse)",
+          "value": 45
+        },
+        {
+          "label": "Meilleur cas (déjà trié)",
+          "value": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "lacet-inverse",
+    "title": "Le lacet inverse",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 6",
+    "kind": "lecture",
+    "body": "Pour virer à gauche, l'aileron droit descend : l'aile droite porte plus, mais subit aussi plus de traînée induite. Elle freine, et le nez part d'abord vers la droite : c'est le lacet inverse (adverse yaw). Le pilote le corrige au palonnier.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Traînée des deux ailes à l'entrée d'un virage à gauche :",
+      "items": [
+        {
+          "label": "Aile droite (aileron baissé)",
+          "value": 70
+        },
+        {
+          "label": "Aile gauche (aileron levé)",
+          "value": 50
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-15-0306-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "rag-citations",
+    "title": "Bonne réponse, citations cassées",
+    "source": "arXiv cs.AI, « Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards » (https://arxiv.org/abs/2612.17422) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "La génération augmentée par récupération (RAG) donne des documents au modèle avant qu'il réponde. Une étude sur des normes d'ingénierie montre qu'un modèle peut bien répondre sans fournir de citations vérifiables par un logiciel.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Qwen3-14B avec RAG, en % :",
+      "items": [
+        {
+          "label": "Base : réponses justes",
+          "value": 83
+        },
+        {
+          "label": "Base : citations traçables",
+          "value": 90
+        },
+        {
+          "label": "Spécialisé : réponses justes",
+          "value": 80
+        },
+        {
+          "label": "Spécialisé : citations traçables",
+          "value": 4
+        }
+      ],
+      "caption": "Modèle de base et modèle affiné (SFT) sur le domaine"
+    }
+  },
+  {
+    "id": "2026-12-15-0306-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "adam",
+    "title": "Défi : un gradient géant",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Algorithmes d'optimisation, Adam",
+    "kind": "defi",
+    "question": "Avec Adam, un paramètre reçoit depuis le début des gradients beaucoup plus grands que les autres. Que devient son pas de mise à jour ?",
+    "choices": [
+      "Il devient énorme, proportionnel au gradient",
+      "Il reste raisonnable, car Adam divise par √v̂",
+      "Il vaut toujours exactement 0",
+      "Il change de signe à chaque itération"
+    ],
+    "answer": 1,
+    "explanation": "v̂ suit la moyenne des gradients au carré : si les gradients sont grands, √v̂ l'est aussi, et la division ramène le pas à une taille raisonnable."
+  },
+  {
+    "id": "2026-12-15-0306-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "rrt",
+    "title": "Défi : un tour de RRT",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "defi",
+    "question": "Que fait RRT à chaque itération ?",
+    "choices": [
+      "Il teste toutes les cases d'une grille",
+      "Il relie directement le départ au but",
+      "Il étend le nœud le plus proche d'un point tiré au hasard",
+      "Il supprime les nœuds les plus anciens"
+    ],
+    "answer": 2,
+    "explanation": "RRT tire une configuration au hasard, cherche le nœud de l'arbre le plus proche et l'étend d'un pas vers elle, si ce pas ne heurte aucun obstacle."
+  },
+  {
+    "id": "2026-12-15-0306-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "reactance",
+    "title": "Défi : fréquence doublée",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "La fréquence du signal appliqué à un condensateur double. Que devient sa réactance ?",
+    "choices": [
+      "Elle double",
+      "Elle est divisée par deux",
+      "Elle ne change pas",
+      "Elle est multipliée par quatre"
+    ],
+    "answer": 1,
+    "explanation": "X_C = 1 / (2π f C) : f est au dénominateur, donc doubler la fréquence divise la réactance par deux."
+  },
+  {
+    "id": "2026-12-15-0306-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "transformateur",
+    "title": "Défi : abaisser le secteur",
+    "source": "HyperPhysics (Georgia State University), Transformer",
+    "kind": "defi",
+    "question": "Un transformateur idéal a 1 000 spires au primaire, branché sur 230 V alternatif, et 50 spires au secondaire. Quelle tension obtient-on ?",
+    "choices": [
+      "4,6 V",
+      "11,5 V",
+      "230 V",
+      "4 600 V"
+    ],
+    "answer": 1,
+    "explanation": "U₂ = U₁ × N₂ / N₁ = 230 × 50 / 1 000 = 11,5 V. Moins de spires au secondaire : la tension baisse."
+  },
+  {
+    "id": "2026-12-15-0306-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-insertion",
+    "title": "Défi : une liste déjà triée",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 2",
+    "kind": "defi",
+    "question": "On donne au tri par insertion une liste de n éléments déjà triée. Comment évolue son temps d'exécution ?",
+    "choices": [
+      "En O(n)",
+      "En O(n log n)",
+      "En O(n²)",
+      "En O(1)"
+    ],
+    "answer": 0,
+    "explanation": "Chaque nouvel élément est déjà à sa place : une seule comparaison suffit pour le constater. Cela fait n − 1 comparaisons, donc un temps linéaire."
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "lacet-inverse",
+    "title": "Défi : le nez part à l'envers",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 6",
+    "kind": "defi",
+    "question": "En entrant dans un virage à gauche aux ailerons, le nez de l'avion part vers la droite. Que doit faire le pilote ?",
+    "choices": [
+      "Pousser le manche",
+      "Mettre du pied à gauche, au palonnier",
+      "Mettre du pied à droite",
+      "Réduire les gaz"
+    ],
+    "answer": 1,
+    "explanation": "C'est le lacet inverse, dû à la traînée de l'aile droite. La gouverne de direction, commandée au palonnier, ramène le nez dans le sens du virage."
+  },
+  {
+    "id": "2026-12-15-0306-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "hasard-algorithmes",
+    "title": "Défi : hasard quantique",
+    "source": "arXiv cs.LG, « Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study » (https://arxiv.org/abs/2612.17564) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une étude compare des générateurs de nombres aléatoires quantiques et pseudo-aléatoires (algorithmes PCG64 et MT19937) dans trois algorithmes d'apprentissage. Que trouve-t-elle ?",
+    "choices": [
+      "Le hasard quantique rend les modèles nettement meilleurs",
+      "Aucune différence significative, sans pour autant prouver l'équivalence",
+      "Les générateurs pseudo-aléatoires font échouer les algorithmes",
+      "Le hasard quantique est plus rapide à produire"
+    ],
+    "answer": 1,
+    "explanation": "Sur 22 comparaisons, 21 ne sont pas significatives, et la dernière ne résiste pas à la correction pour comparaisons multiples. Mais aucune ne passe le critère strict d'équivalence."
+  },
+  {
+    "id": "2026-12-15-0306-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "max-pooling",
+    "title": "Le max pooling",
+    "source": "Stanford CS231n, Convolutional Neural Networks",
+    "kind": "lecture",
+    "body": "Dans un réseau convolutif, une couche de max pooling garde la plus grande valeur de chaque petit carré. Avec des carrés 2×2 et un pas (stride) de 2, la largeur et la hauteur sont divisées par deux : 75 % des activations sont écartées.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Part des activations conservées :",
+      "items": [
+        {
+          "label": "Activations avant",
+          "value": 100
+        },
+        {
+          "label": "Après pooling 2×2",
+          "value": 25
+        }
+      ],
+      "caption": "Le pooling 2×2 garde 1 valeur sur 4."
+    }
+  },
+  {
+    "id": "2026-12-15-0306-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "non-holonome",
+    "title": "Pas de pas de côté",
+    "source": "Lynch & Park, Modern Robotics, chap. 13",
+    "kind": "lecture",
+    "body": "Un robot à deux roues ne peut pas glisser de côté : sa vitesse est toujours dans l'axe de ses roues. C'est une contrainte non holonome (nonholonomic) : elle limite les vitesses, pas les positions atteignables, qu'il rejoint par des manœuvres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ẋ · sin θ − ẏ · cos θ = 0",
+      "legend": [
+        {
+          "symbol": "ẋ, ẏ",
+          "meaning": "vitesse au sol"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "orientation du robot"
+        }
+      ]
+    },
+    "analogy": "Comme une voiture qui se gare en créneau : elle ne glisse pas vers le trottoir, elle y arrive en avançant et reculant."
+  },
+  {
+    "id": "2026-12-15-0306-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "resonance-lc",
+    "title": "Le circuit LC résonant",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une bobine et un condensateur échangent de l'énergie comme un balancier. Le circuit LC a une fréquence de résonance (resonant frequency) où cet échange est le plus fort : c'est ce qui permet à un récepteur radio de choisir une station.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f₀ = 1 / (2π √(L C))",
+      "legend": [
+        {
+          "symbol": "f₀",
+          "meaning": "fréquence de résonance, en Hz"
+        },
+        {
+          "symbol": "L",
+          "meaning": "inductance, en henrys (H)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité, en farads (F)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "refraction",
+    "title": "La réfraction",
+    "source": "HyperPhysics (Georgia State University), Refraction of Light",
+    "kind": "lecture",
+    "body": "Quand la lumière passe d'un milieu à un autre, l'air et l'eau par exemple, sa vitesse change et elle dévie : c'est la réfraction (refraction). L'indice n mesure ce ralentissement ; la loi de Snell-Descartes donne le nouvel angle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "n₁ sin θ₁ = n₂ sin θ₂",
+      "legend": [
+        {
+          "symbol": "n₁, n₂",
+          "meaning": "indices de réfraction des deux milieux"
+        },
+        {
+          "symbol": "θ₁",
+          "meaning": "angle d'arrivée, mesuré depuis la normale"
+        },
+        {
+          "symbol": "θ₂",
+          "meaning": "angle après le passage"
+        }
+      ]
+    },
+    "analogy": "C'est pour ça qu'une paille plongée dans un verre d'eau paraît cassée."
+  },
+  {
+    "id": "2026-12-15-0306-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "kruskal",
+    "title": "L'arbre couvrant minimal",
+    "source": "Cormen et al., Introduction to Algorithms, chap. Minimum Spanning Trees",
+    "kind": "lecture",
+    "body": "Pour relier toutes les villes d'un réseau au coût le plus bas, on cherche un arbre couvrant minimal (minimum spanning tree). L'algorithme de Kruskal trie les arêtes par poids et ajoute à chaque fois la plus légère qui ne forme pas de cycle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "O(E log V)",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "nombre d'arêtes du graphe"
+        },
+        {
+          "symbol": "V",
+          "meaning": "nombre de sommets"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "gps",
+    "title": "Le GPS, au temps de trajet",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 16",
+    "kind": "lecture",
+    "body": "Un récepteur GPS calcule sa distance à chaque satellite à partir du temps de trajet du signal radio. Il lui faut au moins quatre satellites pour une position en trois dimensions : trois pour la position, un de plus pour corriger l'erreur de sa propre horloge.",
+    "diagram": {
+      "type": "formule",
+      "expression": "d = c × Δt",
+      "legend": [
+        {
+          "symbol": "d",
+          "meaning": "distance au satellite"
+        },
+        {
+          "symbol": "c",
+          "meaning": "vitesse du signal, celle de la lumière"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "temps de trajet du signal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "erreur-absolue-moyenne",
+    "title": "Deviner la note finale d'un réseau",
+    "source": "arXiv cs.LG, « Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy » (https://arxiv.org/abs/2612.17505) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Trouver la meilleure architecture oblige à entraîner beaucoup de candidats. Une étude prédit leur précision finale dès les trois premières époques : ajouter une mesure interne, l'importance de Taylor, réduit l'erreur absolue moyenne (MAE) de 23,7 à 26,6 %.",
+    "diagram": {
+      "type": "formule",
+      "expression": "MAE = (1/n) Σ |ŷᵢ − yᵢ|",
+      "legend": [
+        {
+          "symbol": "ŷᵢ",
+          "meaning": "précision prédite pour le réseau i"
+        },
+        {
+          "symbol": "yᵢ",
+          "meaning": "précision finale réelle"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de réseaux évalués"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "max-pooling",
+    "title": "Défi : la taille après pooling",
+    "source": "Stanford CS231n, Convolutional Neural Networks",
+    "kind": "defi",
+    "question": "Une image d'activations de 32×32 passe dans un max pooling 2×2 avec un pas de 2. Quelle taille en sort ?",
+    "choices": [
+      "32×32",
+      "16×16",
+      "8×8",
+      "30×30"
+    ],
+    "answer": 1,
+    "explanation": "Chaque carré 2×2 donne une seule valeur et le pas de 2 évite les chevauchements : 32 / 2 = 16 dans chaque direction."
+  },
+  {
+    "id": "2026-12-15-0306-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "non-holonome",
+    "title": "Défi : se décaler d'un mètre",
+    "source": "Lynch & Park, Modern Robotics, chap. 13",
+    "kind": "defi",
+    "question": "Un robot à deux roues doit se décaler d'un mètre sur le côté, en gardant la même orientation à la fin. Que peut-il faire ?",
+    "choices": [
+      "C'est impossible pour lui",
+      "Glisser directement de côté",
+      "Y arriver par une suite de manœuvres",
+      "Seulement s'il possède un lidar"
+    ],
+    "answer": 2,
+    "explanation": "La contrainte non holonome interdit la vitesse latérale, pas la position finale : en combinant avances, reculs et rotations, le robot atteint la position voulue."
+  },
+  {
+    "id": "2026-12-15-0306-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "resonance-lc",
+    "title": "Défi : capacité quadruplée",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Dans un circuit LC, on remplace le condensateur par un autre de capacité quatre fois plus grande. Que devient la fréquence de résonance ?",
+    "choices": [
+      "Elle est multipliée par 4",
+      "Elle est multipliée par 2",
+      "Elle est divisée par 2",
+      "Elle est divisée par 4"
+    ],
+    "answer": 2,
+    "explanation": "f₀ = 1 / (2π √(LC)) : C est sous la racine. √4 = 2, donc la fréquence est divisée par deux."
+  },
+  {
+    "id": "2026-12-15-0306-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "refraction",
+    "title": "Défi : de l'air à l'eau",
+    "source": "HyperPhysics (Georgia State University), Refraction of Light",
+    "kind": "defi",
+    "question": "Un rayon passe de l'air (n ≈ 1,00) à l'eau (n ≈ 1,33). Comment se comporte-t-il ?",
+    "choices": [
+      "Il s'écarte de la normale",
+      "Il se rapproche de la normale",
+      "Il ne dévie jamais",
+      "Il est forcément réfléchi"
+    ],
+    "answer": 1,
+    "explanation": "n₂ > n₁, donc sin θ₂ < sin θ₁ : l'angle diminue et le rayon se rapproche de la normale (sauf s'il arrive pile perpendiculairement : il ne dévie pas)."
+  },
+  {
+    "id": "2026-12-15-0306-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "kruskal",
+    "title": "Défi : l'arête refusée",
+    "source": "Cormen et al., Introduction to Algorithms, chap. Minimum Spanning Trees",
+    "kind": "defi",
+    "question": "Kruskal examine l'arête la plus légère qui reste, mais il la rejette. Pourquoi ?",
+    "choices": [
+      "Elle est trop longue",
+      "Elle relie deux sommets déjà connectés et formerait un cycle",
+      "Elle a un poids pair",
+      "Elle part du sommet de départ"
+    ],
+    "answer": 1,
+    "explanation": "Un arbre n'a pas de cycle. Si les deux extrémités sont déjà reliées par l'arbre en construction, l'arête n'apporte rien et créerait une boucle."
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "gps",
+    "title": "Défi : le quatrième satellite",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 16",
+    "kind": "defi",
+    "question": "Pourquoi un récepteur GPS a-t-il besoin d'un quatrième satellite pour une position en 3D ?",
+    "choices": [
+      "Pour connaître la météo",
+      "Pour corriger l'erreur de sa propre horloge",
+      "Pour mesurer la vitesse du vent",
+      "Pour avoir une copie de secours de la carte"
+    ],
+    "answer": 1,
+    "explanation": "Une erreur d'horloge de quelques microsecondes fausse toutes les distances. Avec quatre mesures, on résout trois coordonnées plus le décalage d'horloge."
+  },
+  {
+    "id": "2026-12-15-0306-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "generalisation",
+    "title": "Défi : des atomes au hasard",
+    "source": "arXiv cs.LG, « Geometry-Agnostic Atom Segmentation with Blob-Net » (https://arxiv.org/abs/2612.17515) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Blob-Net repère les atomes sur des images de microscopie électronique. Sur quoi a-t-il été entraîné pour mieux gérer les structures inconnues et les défauts ?",
+    "choices": [
+      "Des photos de cristaux parfaits",
+      "Des images simulées d'atomes placés au hasard",
+      "Des schémas dessinés à la main",
+      "Des images de galaxies"
+    ],
+    "answer": 1,
+    "explanation": "Entraîné sur des atomes placés au hasard plutôt qu'en réseau cristallin, le modèle n'apprend pas de géométrie a priori : il reste bon sur les réseaux périodiques et progresse sur les défauts, bords et joints."
+  },
+  {
+    "id": "2026-12-15-0306-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "normalisation-lot",
+    "title": "La normalisation par lot",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Réseaux convolutifs modernes, normalisation par lot",
+    "kind": "lecture",
+    "body": "La normalisation par lot (batch normalization) centre et réduit les activations d'une couche avec la moyenne et la variance du mini-lot, puis applique une échelle γ et un décalage β appris. L'entraînement des réseaux profonds devient souvent plus rapide et plus stable.",
+    "diagram": {
+      "type": "formule",
+      "expression": "y = γ · (x − μ_B) / √(σ²_B + ε) + β",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "activation d'entrée"
+        },
+        {
+          "symbol": "μ_B",
+          "meaning": "moyenne sur le mini-lot"
+        },
+        {
+          "symbol": "σ²_B",
+          "meaning": "variance sur le mini-lot"
+        },
+        {
+          "symbol": "γ, β",
+          "meaning": "échelle et décalage appris"
+        },
+        {
+          "symbol": "ε",
+          "meaning": "petit nombre de sécurité"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "dynamique-bras",
+    "title": "L'équation du mouvement d'un bras",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "lecture",
+    "body": "La dynamique relie les couples des moteurs au mouvement des articulations. Une partie sert à accélérer le bras, une autre compense les effets de vitesse (Coriolis et centrifuges), une autre la gravité.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = M(θ) θ̈ + c(θ, θ̇) + g(θ)",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "couples des moteurs"
+        },
+        {
+          "symbol": "M(θ)",
+          "meaning": "matrice de masse"
+        },
+        {
+          "symbol": "θ̈",
+          "meaning": "accélérations des articulations"
+        },
+        {
+          "symbol": "c",
+          "meaning": "termes de Coriolis et centrifuges"
+        },
+        {
+          "symbol": "g(θ)",
+          "meaning": "couples dus à la gravité"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "regulateur-lineaire",
+    "title": "Le régulateur linéaire chauffe",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 9",
+    "kind": "lecture",
+    "body": "Un régulateur linéaire (linear regulator) fournit une tension de sortie fixe en « absorbant » l'écart avec l'entrée. Cet écart, multiplié par le courant, part en chaleur : plus la tension d'entrée est haute, plus il chauffe.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = (U_e − U_s) × I",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "puissance dissipée en chaleur, en W"
+        },
+        {
+          "symbol": "U_e",
+          "meaning": "tension d'entrée, en V"
+        },
+        {
+          "symbol": "U_s",
+          "meaning": "tension de sortie, en V"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant fourni, en A"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "onde-electromagnetique",
+    "title": "La lumière, une onde électromagnétique",
+    "source": "HyperPhysics (Georgia State University), Maxwell's Equations",
+    "kind": "lecture",
+    "body": "Les équations de Maxwell prévoient des ondes de champs électrique et magnétique qui se propagent seules, sans milieu matériel. Leur vitesse dans le vide se calcule à partir de deux constantes de l'électricité et du magnétisme : on trouve celle de la lumière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "c = 1 / √(μ₀ ε₀)",
+      "legend": [
+        {
+          "symbol": "c",
+          "meaning": "vitesse de la lumière, ≈ 3 × 10⁸ m/s"
+        },
+        {
+          "symbol": "μ₀",
+          "meaning": "perméabilité du vide (magnétisme)"
+        },
+        {
+          "symbol": "ε₀",
+          "meaning": "permittivité du vide (électricité)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "tri-topologique",
+    "title": "Le tri topologique",
+    "source": "Cormen et al., Introduction to Algorithms, chap. Elementary Graph Algorithms",
+    "kind": "lecture",
+    "body": "Un tri topologique (topological sort) range les sommets d'un graphe orienté pour que chaque arête aille d'un sommet placé avant vers un sommet placé après. Il n'existe que si le graphe n'a pas de cycle ; on l'obtient avec un parcours en profondeur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Θ(V + E)",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "nombre de sommets"
+        },
+        {
+          "symbol": "E",
+          "meaning": "nombre d'arêtes"
+        }
+      ]
+    },
+    "analogy": "Comme un ordre pour s'habiller : les chaussettes avant les chaussures."
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "vent-decollage",
+    "title": "Décoller face au vent",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "lecture",
+    "body": "L'avion décolle quand sa vitesse par rapport à l'air est suffisante. Face au vent, l'air arrive déjà vers lui : il atteint cette vitesse en roulant moins vite au sol, donc sur une distance plus courte. Vent arrière, c'est l'inverse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_sol = V_air − V_vent",
+      "legend": [
+        {
+          "symbol": "V_sol",
+          "meaning": "vitesse par rapport à la piste"
+        },
+        {
+          "symbol": "V_air",
+          "meaning": "vitesse par rapport à l'air"
+        },
+        {
+          "symbol": "V_vent",
+          "meaning": "composante de vent de face"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "loi-puissance",
+    "title": "Les neurones qu'on retrouve partout",
+    "source": "BAIR Blog, « Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization » (https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)",
+    "kind": "lecture",
+    "body": "Certains neurones, dits « Rosetta », réapparaissent dans des modèles entraînés séparément. Des chercheurs de Berkeley montrent que leur nombre suit une loi de puissance sous-linéaire (sublinear power law) : il grandit avec le modèle, mais leur part diminue.",
+    "diagram": {
+      "type": "formule",
+      "expression": "N_R ∝ N^a, avec a < 1",
+      "legend": [
+        {
+          "symbol": "N_R",
+          "meaning": "nombre de neurones Rosetta"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre total de neurones MLP du modèle"
+        },
+        {
+          "symbol": "a",
+          "meaning": "exposant inférieur à 1 : croissance sous-linéaire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-0306-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "normalisation-lot",
+    "title": "Défi : une seule image",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Réseaux convolutifs modernes, normalisation par lot",
+    "kind": "defi",
+    "question": "Une fois le modèle en service, il ne reçoit qu'une image à la fois. Quelles moyenne et variance la normalisation par lot utilise-t-elle alors ?",
+    "choices": [
+      "Celles de cette seule image",
+      "Des moyennes glissantes estimées pendant l'entraînement",
+      "Toujours 0 et 1, sans rien calculer",
+      "Celles du dernier mini-lot vu à l'entraînement"
+    ],
+    "answer": 1,
+    "explanation": "En mode évaluation, la couche utilise des estimations de la moyenne et de la variance accumulées pendant l'entraînement : la sortie ne dépend plus des autres exemples du lot."
+  },
+  {
+    "id": "2026-12-15-0306-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "dynamique-bras",
+    "title": "Défi : tenir la pose",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "defi",
+    "question": "Un bras robotique reste immobile dans une position fixe. Quels couples ses moteurs doivent-ils fournir ?",
+    "choices": [
+      "Aucun couple",
+      "τ = g(θ), juste de quoi compenser la gravité",
+      "τ = M(θ) θ̈",
+      "Un couple infini"
+    ],
+    "answer": 1,
+    "explanation": "Immobile, θ̇ = 0 et θ̈ = 0 : les termes d'accélération et de vitesse s'annulent. Il reste seulement la gravité à compenser."
+  },
+  {
+    "id": "2026-12-15-0306-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "regulateur-lineaire",
+    "title": "Défi : de 12 V à 5 V",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 9",
+    "kind": "defi",
+    "question": "Un régulateur linéaire abaisse 12 V à 5 V et fournit 0,5 A. Quelle puissance dissipe-t-il en chaleur ?",
+    "choices": [
+      "0,5 W",
+      "2,5 W",
+      "3,5 W",
+      "6 W"
+    ],
+    "answer": 2,
+    "explanation": "P = (12 − 5) × 0,5 = 3,5 W. C'est plus que les 2,5 W reçus par la charge : un régulateur linéaire gaspille beaucoup quand l'écart de tension est grand."
+  },
+  {
+    "id": "2026-12-15-0306-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "onde-electromagnetique",
+    "title": "Défi : le vide spatial",
+    "source": "HyperPhysics (Georgia State University), Maxwell's Equations",
+    "kind": "defi",
+    "question": "La lumière du Soleil nous parvient à travers le vide spatial, mais pas le bruit de ses explosions. Pourquoi ?",
+    "choices": [
+      "La lumière est trop rapide pour être arrêtée",
+      "L'onde électromagnétique n'a pas besoin de milieu matériel",
+      "Le son est absorbé par l'atmosphère terrestre seulement",
+      "Le Soleil n'émet aucun son"
+    ],
+    "answer": 1,
+    "explanation": "Une onde électromagnétique est faite de champs qui s'entretiennent mutuellement : elle se propage dans le vide. Le son, lui, a besoin de matière pour vibrer."
+  },
+  {
+    "id": "2026-12-15-0306-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "tri-topologique",
+    "title": "Défi : des prérequis en boucle",
+    "source": "Cormen et al., Introduction to Algorithms, chap. Elementary Graph Algorithms",
+    "kind": "defi",
+    "question": "Le cours A exige B, B exige C, et C exige A. Que donne un tri topologique de ces cours ?",
+    "choices": [
+      "A, B, C",
+      "C, B, A",
+      "Aucun ordre possible : il y a un cycle",
+      "N'importe quel ordre convient"
+    ],
+    "answer": 2,
+    "explanation": "Chaque cours devrait venir avant un autre qui doit venir avant lui : ce cycle rend tout ordre impossible. Le tri topologique n'existe que sans cycle."
+  },
+  {
+    "id": "2026-12-15-0306-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "vent-decollage",
+    "title": "Défi : 15 kt de vent de face",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "defi",
+    "question": "Un avion décolle à 60 kt de vitesse air, avec 15 kt de vent de face. À quelle vitesse roule-t-il sur la piste au moment de décoller ?",
+    "choices": [
+      "15 kt",
+      "45 kt",
+      "60 kt",
+      "75 kt"
+    ],
+    "answer": 1,
+    "explanation": "V_sol = 60 − 15 = 45 kt. Moins de vitesse au sol à atteindre, c'est une course de décollage plus courte."
+  },
+  {
+    "id": "2026-12-15-0306-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "controle-actif-bruit",
+    "title": "Défi : le bruit du moteur",
+    "source": "arXiv eess.SY, « Pretrained RPM-Scheduled Feedforward Control for Engine Order Noise » (https://arxiv.org/abs/2612.17364) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une nouvelle commande réduit le bruit du moteur dans l'habitacle d'une voiture. En roulant, comment obtient-elle ses poids de commande ?",
+    "choices": [
+      "En les adaptant sans cesse grâce à un micro d'erreur",
+      "En les interpolant dans une bibliothèque calculée à l'avance, selon le régime moteur",
+      "En les tirant au hasard",
+      "En demandant au conducteur"
+    ],
+    "answer": 1,
+    "explanation": "Les poids optimaux sont calculés hors ligne à plusieurs régimes fixes. En conduite, on interpole selon le régime (tr/min) mesuré, sans micro d'erreur : la méthode suit mieux les fortes accélérations."
+  }
+]

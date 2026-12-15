@@ -48,7 +48,13 @@
       "La convolution",
       "Défi : la taille de sortie",
       "L'arrêt précoce",
-      "Défi : quel modèle garder ?"
+      "Défi : quel modèle garder ?",
+      "Adam, un pas sur mesure",
+      "Défi : un gradient géant",
+      "Le max pooling",
+      "Défi : la taille après pooling",
+      "La normalisation par lot",
+      "Défi : une seule image"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -98,7 +104,13 @@
       "L'amortissement de l'erreur",
       "Défi : vite et sans dépasser",
       "Les topics ROS",
-      "Défi : deux abonnés"
+      "Défi : deux abonnés",
+      "RRT, l'arbre qui explore",
+      "Défi : un tour de RRT",
+      "Pas de pas de côté",
+      "Défi : se décaler d'un mètre",
+      "L'équation du mouvement d'un bras",
+      "Défi : tenir la pose"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -148,7 +160,13 @@
       "La diode de roue libre",
       "Défi : le transistor qui claque",
       "L'équivalent de Thévenin",
-      "Défi : trouver R_Th"
+      "Défi : trouver R_Th",
+      "La réactance d'un condensateur",
+      "Défi : fréquence doublée",
+      "Le circuit LC résonant",
+      "Défi : capacité quadruplée",
+      "Le régulateur linéaire chauffe",
+      "Défi : de 12 V à 5 V"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -198,7 +216,13 @@
       "Les ondes stationnaires",
       "Défi : la corde raccourcie",
       "Le champ d'un fil",
-      "Défi : deux fois tout"
+      "Défi : deux fois tout",
+      "Le transformateur",
+      "Défi : abaisser le secteur",
+      "La réfraction",
+      "Défi : de l'air à l'eau",
+      "La lumière, une onde électromagnétique",
+      "Défi : le vide spatial"
     ],
     "informatique": [
       "Bits et octets",
@@ -248,7 +272,13 @@
       "Le parcours en profondeur",
       "Défi : la structure du DFS",
       "La programmation dynamique",
-      "Défi : quand l'utiliser ?"
+      "Défi : quand l'utiliser ?",
+      "Le tri par insertion",
+      "Défi : une liste déjà triée",
+      "L'arbre couvrant minimal",
+      "Défi : l'arête refusée",
+      "Le tri topologique",
+      "Défi : des prérequis en boucle"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -298,7 +328,13 @@
       "Le moteur à pistons en altitude",
       "Défi : à quoi sert le turbo ?",
       "La balise VOR",
-      "Défi : sur le radial 090"
+      "Défi : sur le radial 090",
+      "Le lacet inverse",
+      "Défi : le nez part à l'envers",
+      "Le GPS, au temps de trajet",
+      "Défi : le quatrième satellite",
+      "Décoller face au vent",
+      "Défi : 15 kt de vent de face"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -346,7 +382,13 @@
       "Trouver un émetteur au retard près",
       "Défi : voir l'invisible en direct",
       "Quand l'épi d'orge casse",
-      "Défi : le Commodore 128 écoute le ciel"
+      "Défi : le Commodore 128 écoute le ciel",
+      "Bonne réponse, citations cassées",
+      "Défi : hasard quantique",
+      "Deviner la note finale d'un réseau",
+      "Défi : des atomes au hasard",
+      "Les neurones qu'on retrouve partout",
+      "Défi : le bruit du moteur"
     ]
   },
   "liens": [
@@ -395,6 +437,12 @@
     "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
     "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
     "https://physicsworld.com/a/researchers-uncover-the-mechanics-of-barley-head-loss/",
-    "https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/"
+    "https://physicsworld.com/a/seeing-the-invisible-with-a-new-approach-to-real-time-hyperspectral-imaging/",
+    "https://arxiv.org/abs/2612.17422",
+    "https://arxiv.org/abs/2612.17505",
+    "https://arxiv.org/abs/2612.17515",
+    "https://arxiv.org/abs/2612.17564",
+    "https://arxiv.org/abs/2612.17364",
+    "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
   ]
 }
