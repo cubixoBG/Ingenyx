@@ -54,7 +54,13 @@
       "Le max pooling",
       "Défi : la taille après pooling",
       "La normalisation par lot",
-      "Défi : une seule image"
+      "Défi : une seule image",
+      "La normalisation de couche",
+      "Défi : couche ou lot ?",
+      "Le masque causal",
+      "Défi : sans masque",
+      "Le gradient qui s'évanouit",
+      "Défi : dix sigmoïdes"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -110,7 +116,13 @@
       "Pas de pas de côté",
       "Défi : se décaler d'un mètre",
       "L'équation du mouvement d'un bras",
-      "Défi : tenir la pose"
+      "Défi : tenir la pose",
+      "La commande par couple calculé",
+      "Défi : un modèle faux",
+      "La commande en impédance",
+      "Défi : une raideur faible",
+      "Les services ROS",
+      "Défi : topic ou service ?"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -166,7 +178,13 @@
       "Le circuit LC résonant",
       "Défi : capacité quadruplée",
       "Le régulateur linéaire chauffe",
-      "Défi : de 12 V à 5 V"
+      "Défi : de 12 V à 5 V",
+      "Le convertisseur abaisseur",
+      "Défi : un abaisseur à 25 %",
+      "Le bus SPI",
+      "Défi : quatre périphériques SPI",
+      "Le trigger de Schmitt",
+      "Défi : un signal qui tremble"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -222,7 +240,13 @@
       "La réfraction",
       "Défi : de l'air à l'eau",
       "La lumière, une onde électromagnétique",
-      "Défi : le vide spatial"
+      "Défi : le vide spatial",
+      "La poussée d'Archimède",
+      "Défi : un litre sous l'eau",
+      "Les interférences",
+      "Défi : un demi-λ d'écart",
+      "Le condensateur plan",
+      "Défi : plaques rapprochées"
     ],
     "informatique": [
       "Bits et octets",
@@ -278,7 +302,13 @@
       "L'arbre couvrant minimal",
       "Défi : l'arête refusée",
       "Le tri topologique",
-      "Défi : des prérequis en boucle"
+      "Défi : des prérequis en boucle",
+      "L'algorithme glouton",
+      "Défi : rendre 9 €",
+      "Le tableau dynamique",
+      "Défi : le coût d'un ajout",
+      "Le cache HTTP",
+      "Défi : revenir 10 minutes après"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -334,7 +364,13 @@
       "Le GPS, au temps de trajet",
       "Défi : le quatrième satellite",
       "Décoller face au vent",
-      "Défi : 15 kt de vent de face"
+      "Défi : 15 kt de vent de face",
+      "Le dièdre",
+      "Défi : l'aile basse",
+      "L'altitude-densité",
+      "Défi : un jour de canicule",
+      "L'aile en flèche",
+      "Défi : 30° de flèche"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -388,7 +424,13 @@
       "Deviner la note finale d'un réseau",
       "Défi : des atomes au hasard",
       "Les neurones qu'on retrouve partout",
-      "Défi : le bruit du moteur"
+      "Défi : le bruit du moteur",
+      "Le robot qui gagne les commandes",
+      "Défi : quel checkpoint garder ?",
+      "Le Soleil en 3 millions de tokens",
+      "Défi : culture ou chiffres ?",
+      "Diagnostiquer un robot imitateur",
+      "Défi : plusieurs filigranes"
     ]
   },
   "liens": [
@@ -443,6 +485,12 @@
     "https://arxiv.org/abs/2612.17515",
     "https://arxiv.org/abs/2612.17564",
     "https://arxiv.org/abs/2612.17364",
-    "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
+    "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+    "https://arxiv.org/abs/2612.19048",
+    "https://arxiv.org/abs/2612.19091",
+    "https://arxiv.org/abs/2612.19098",
+    "https://arxiv.org/abs/2612.19174",
+    "https://arxiv.org/abs/2612.19296",
+    "https://arxiv.org/abs/2612.19325"
   ]
 }

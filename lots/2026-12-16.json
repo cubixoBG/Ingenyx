@@ -1,0 +1,950 @@
+[
+  {
+    "id": "2026-12-16-0308-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "layer-norm",
+    "title": "La normalisation de couche",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Mécanismes d'attention et transformers",
+    "kind": "lecture",
+    "body": "La normalisation de couche (layer normalization) recentre et remet à l'échelle les valeurs d'un seul exemple, sur l'ensemble de ses caractéristiques. Contrairement à la normalisation par lot, elle ne dépend pas des autres exemples : c'est celle des transformers.",
+    "diagram": {
+      "type": "formule",
+      "expression": "y = γ · (x − μ) / √(σ² + ε) + β",
+      "legend": [
+        {
+          "symbol": "μ",
+          "meaning": "moyenne des valeurs de l'exemple"
+        },
+        {
+          "symbol": "σ²",
+          "meaning": "variance de ces valeurs"
+        },
+        {
+          "symbol": "γ, β",
+          "meaning": "échelle et décalage appris"
+        },
+        {
+          "symbol": "ε",
+          "meaning": "petit nombre qui évite de diviser par 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "couple-calcule",
+    "title": "La commande par couple calculé",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "lecture",
+    "body": "La commande par couple calculé (computed torque) utilise le modèle du bras : elle compense l'inertie et la gravité prévues, puis ajoute une correction PD sur l'erreur. Si le modèle est exact, chaque articulation suit sa consigne comme un simple système linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = M(θ)(θ̈_d + K_p e + K_d ė) + h(θ, θ̇)",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "couples des moteurs"
+        },
+        {
+          "symbol": "M(θ)",
+          "meaning": "matrice de masse du bras"
+        },
+        {
+          "symbol": "θ̈_d",
+          "meaning": "accélération voulue"
+        },
+        {
+          "symbol": "e",
+          "meaning": "erreur de position"
+        },
+        {
+          "symbol": "h",
+          "meaning": "gravité et effets de vitesse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "buck",
+    "title": "Le convertisseur abaisseur",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "Le convertisseur abaisseur (buck converter) hache la tension d'entrée avec un transistor qui commute très vite, puis une bobine et un condensateur lissent le résultat. La sortie dépend du rapport cyclique, avec bien moins de pertes qu'un régulateur linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U_s = D × U_e",
+      "legend": [
+        {
+          "symbol": "U_s",
+          "meaning": "tension de sortie (cas idéal)"
+        },
+        {
+          "symbol": "U_e",
+          "meaning": "tension d'entrée"
+        },
+        {
+          "symbol": "D",
+          "meaning": "rapport cyclique : temps de conduction / période"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "archimede",
+    "title": "La poussée d'Archimède",
+    "source": "HyperPhysics (Georgia State University), Buoyancy",
+    "kind": "lecture",
+    "body": "Un objet plongé dans un fluide reçoit une force vers le haut égale au poids du fluide qu'il déplace : c'est la poussée d'Archimède (buoyancy). S'il est plus dense que le fluide, son poids l'emporte et il coule.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = ρ × V × g",
+      "legend": [
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique du fluide (kg/m³)"
+        },
+        {
+          "symbol": "V",
+          "meaning": "volume immergé (m³)"
+        },
+        {
+          "symbol": "g",
+          "meaning": "pesanteur, environ 9,8 m/s²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "glouton",
+    "title": "L'algorithme glouton",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "lecture",
+    "body": "Un algorithme glouton (greedy algorithm) fait à chaque étape le choix qui paraît le meilleur sur le moment, sans revenir en arrière. C'est rapide, pas toujours optimal : pour rendre 6 avec des pièces de 1, 3 et 4, il prend 4 + 1 + 1 alors que 3 + 3 suffit.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Rendre 6 avec des pièces de 1, 3 et 4 : nombre de pièces",
+      "items": [
+        {
+          "label": "Glouton (4 + 1 + 1)",
+          "value": 3
+        },
+        {
+          "label": "Optimal (3 + 3)",
+          "value": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "diedre",
+    "title": "Le dièdre",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "Sur beaucoup d'avions, les ailes remontent vers leurs extrémités : c'est le dièdre (dihedral). Si une rafale incline l'avion, il glisse vers l'aile basse, qui prend plus d'incidence et porte plus : l'avion tend à revenir à plat.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Portance des deux ailes pendant la glissade :",
+      "items": [
+        {
+          "label": "Aile basse",
+          "value": 60
+        },
+        {
+          "label": "Aile haute",
+          "value": 40
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-16-0308-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-par-renforcement",
+    "title": "Le robot qui gagne les commandes",
+    "source": "arXiv cs.RO, « Online RL Must Earn Control of the Robot » (https://arxiv.org/abs/2612.19296) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Une méthode d'apprentissage par renforcement (reinforcement learning) laisse d'abord un correcteur classique piloter le robot. La politique apprise gagne de l'autorité à chaque tâche réussie et en perd à chaque échec. Sur un robot Spot, elle double la vitesse d'un correcteur réglé en 75 tours.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Vitesse sur le robot Spot, en relatif :",
+      "items": [
+        {
+          "label": "Correcteur réglé",
+          "value": 50
+        },
+        {
+          "label": "Après 75 tours avec EARN",
+          "value": 100
+        }
+      ],
+      "caption": "EARN atteint le double de la vitesse du correcteur"
+    }
+  },
+  {
+    "id": "2026-12-16-0308-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "layer-norm",
+    "title": "Défi : couche ou lot ?",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Mécanismes d'attention et transformers",
+    "kind": "defi",
+    "question": "Un modèle traite une seule phrase à la fois. Quelle normalisation reste bien définie ?",
+    "choices": [
+      "La normalisation par lot",
+      "La normalisation de couche",
+      "Aucune des deux"
+    ],
+    "answer": 1,
+    "explanation": "La normalisation de couche calcule moyenne et variance sur les caractéristiques d'un seul exemple : elle ne dépend pas de la taille du lot. La normalisation par lot a besoin de plusieurs exemples pour ses statistiques."
+  },
+  {
+    "id": "2026-12-16-0308-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "couple-calcule",
+    "title": "Défi : un modèle faux",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "defi",
+    "question": "Dans une commande par couple calculé, on sous-estime la masse de l'objet tenu. Que se passe-t-il ?",
+    "choices": [
+      "Le suivi reste parfait",
+      "La correction PD doit rattraper l'écart du modèle",
+      "Le bras s'arrête net"
+    ],
+    "answer": 1,
+    "explanation": "La compensation ne correspond plus exactement à la vraie dynamique. L'écart restant est corrigé par les gains K_p et K_d, d'où un suivi moins précis."
+  },
+  {
+    "id": "2026-12-16-0308-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "buck",
+    "title": "Défi : un abaisseur à 25 %",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "Un convertisseur abaisseur idéal reçoit 12 V avec un rapport cyclique de 25 %. Quelle tension sort-il ?",
+    "choices": [
+      "3 V",
+      "9 V",
+      "12 V",
+      "48 V"
+    ],
+    "answer": 0,
+    "explanation": "U_s = D × U_e = 0,25 × 12 V = 3 V. Un abaisseur ne peut jamais donner plus que sa tension d'entrée."
+  },
+  {
+    "id": "2026-12-16-0308-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "archimede",
+    "title": "Défi : un litre sous l'eau",
+    "source": "HyperPhysics (Georgia State University), Buoyancy",
+    "kind": "defi",
+    "question": "Un objet de 1 litre est entièrement plongé dans l'eau (1 000 kg/m³). Quelle poussée reçoit-il ?",
+    "choices": [
+      "Environ 1 N",
+      "Environ 10 N",
+      "Environ 100 N",
+      "Ça dépend de sa masse"
+    ],
+    "answer": 1,
+    "explanation": "F = 1 000 × 0,001 × 9,8 ≈ 9,8 N, le poids d'un litre d'eau. La poussée dépend du volume immergé, pas de la masse de l'objet."
+  },
+  {
+    "id": "2026-12-16-0308-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "glouton",
+    "title": "Défi : rendre 9 €",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Avec des pièces de 1, 2 et 5 €, combien de pièces l'algorithme glouton utilise-t-il pour rendre 9 € ?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Il prend 5, reste 4 ; puis 2, reste 2 ; puis 2. Trois pièces, et ici c'est optimal : avec ces valeurs de pièces, le glouton fonctionne."
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "diedre",
+    "title": "Défi : l'aile basse",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Un avion à dièdre est incliné par une rafale et glisse vers son aile basse. Quelle aile porte le plus ?",
+    "choices": [
+      "L'aile basse",
+      "L'aile haute",
+      "Les deux autant"
+    ],
+    "answer": 0,
+    "explanation": "Le vent relatif de la glissade arrive du côté de l'aile basse ; avec le dièdre, elle voit une incidence plus grande et porte plus. Cela ramène l'avion vers les ailes à plat."
+  },
+  {
+    "id": "2026-12-16-0308-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "selection-checkpoint",
+    "title": "Défi : quel checkpoint garder ?",
+    "source": "arXiv cs.LG, « Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning » (https://arxiv.org/abs/2612.19174) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une étude analyse 107 078 entraînements en apprentissage automatique sur des molécules. Quelle façon de choisir le modèle sauvegardé (checkpoint) généralise le mieux dans la grande majorité des cas ?",
+    "choices": [
+      "L'arrêt précoce (early stopping) dès que la validation stagne",
+      "Le checkpoint au meilleur score de validation, choisi après coup",
+      "Le dernier checkpoint de l'entraînement"
+    ],
+    "answer": 1,
+    "explanation": "Choisir après l'entraînement le checkpoint au meilleur score de validation généralise le mieux, alors que l'arrêt précoce avec patience est la méthode la plus citée dans les publications du domaine."
+  },
+  {
+    "id": "2026-12-16-0308-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "masque-causal",
+    "title": "Le masque causal",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "Quand un transformer génère du texte, chaque position ne doit voir que les tokens précédents. On ajoute −∞ aux scores d'attention des positions futures avant le softmax (masked attention) : leur poids devient exactement 0.",
+    "diagram": {
+      "type": "formule",
+      "expression": "softmax(QKᵀ / √dₖ + M)",
+      "legend": [
+        {
+          "symbol": "Q, K",
+          "meaning": "requêtes et clés"
+        },
+        {
+          "symbol": "dₖ",
+          "meaning": "dimension des clés"
+        },
+        {
+          "symbol": "M",
+          "meaning": "masque : 0 pour le passé, −∞ pour le futur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "impedance",
+    "title": "La commande en impédance",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "lecture",
+    "body": "Au lieu d'imposer une position rigide, la commande en impédance (impedance control) fait réagir le bout du bras comme un ressort et un amortisseur virtuels. Poussé, il cède puis revient : utile pour toucher une pièce ou travailler près d'un humain.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = K (x_d − x) + B (ẋ_d − ẋ)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force exercée par le bras"
+        },
+        {
+          "symbol": "K",
+          "meaning": "raideur virtuelle"
+        },
+        {
+          "symbol": "B",
+          "meaning": "amortissement virtuel"
+        },
+        {
+          "symbol": "x_d, x",
+          "meaning": "position voulue, position réelle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "spi",
+    "title": "Le bus SPI",
+    "source": "Documentation Arduino, SPI",
+    "kind": "lecture",
+    "body": "Le bus SPI (Serial Peripheral Interface) relie un maître à ses périphériques par une horloge et deux lignes de données, une dans chaque sens. Chaque périphérique a en plus sa ligne de sélection (chip select) : le maître l'abaisse pour lui parler.",
+    "diagram": {
+      "type": "formule",
+      "expression": "lignes = 3 + N",
+      "legend": [
+        {
+          "symbol": "3",
+          "meaning": "horloge SCK et données MOSI, MISO, partagées"
+        },
+        {
+          "symbol": "N",
+          "meaning": "une ligne de sélection CS par périphérique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "interferences",
+    "title": "Les interférences",
+    "source": "The Feynman Lectures on Physics, vol. I, chap. 29",
+    "kind": "lecture",
+    "body": "Quand deux ondes de même fréquence se croisent, leurs amplitudes s'additionnent. Arrivées en phase, elles se renforcent ; si l'une a une demi-longueur d'onde de retard, elles s'annulent. Ce sont les interférences (interference).",
+    "diagram": {
+      "type": "formule",
+      "expression": "δ = k × λ : renforcement ; δ = (k + ½) × λ : annulation",
+      "legend": [
+        {
+          "symbol": "δ",
+          "meaning": "différence de chemin entre les deux ondes"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "longueur d'onde"
+        },
+        {
+          "symbol": "k",
+          "meaning": "nombre entier"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "complexite-amortie",
+    "title": "Le tableau dynamique",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "lecture",
+    "body": "Un tableau dynamique (dynamic array) double sa capacité quand il est plein et recopie tout dans le nouvel espace. Une recopie coûte cher, mais elle devient de plus en plus rare : en moyenne, un ajout reste en temps constant. C'est une complexité amortie (amortized).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Ajouter 16 éléments en partant d'une capacité de 1 :",
+      "items": [
+        {
+          "label": "Ajouts",
+          "value": 16
+        },
+        {
+          "label": "Éléments recopiés (1 + 2 + 4 + 8)",
+          "value": 15
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "altitude-densite",
+    "title": "L'altitude-densité",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "L'altitude-densité (density altitude) est l'altitude de l'atmosphère standard où l'air aurait la même densité que l'air réel. Par temps chaud ou en altitude, l'air est moins dense : l'aile porte moins, le moteur donne moins et le décollage s'allonge.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ρ = p / (R × T)",
+      "legend": [
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air"
+        },
+        {
+          "symbol": "p",
+          "meaning": "pression"
+        },
+        {
+          "symbol": "R",
+          "meaning": "constante de l'air sec, 287 J/(kg·K)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "température absolue (K)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "longueur-contexte",
+    "title": "Le Soleil en 3 millions de tokens",
+    "source": "arXiv cs.LG, « Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics » (https://arxiv.org/abs/2612.19091) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un modèle de vision découpe l'image en petits carrés (patches), chacun devenant un token. Surya 2.0 lit des images du Soleil en pleine résolution, 4096 × 4096, avec plus de 3 millions de tokens : trois fois plus que les travaux précédents, sans réduire l'image.",
+    "diagram": {
+      "type": "formule",
+      "expression": "> 3 000 000 tokens",
+      "legend": [
+        {
+          "symbol": "4096 × 4096",
+          "meaning": "résolution native des images, en pixels"
+        },
+        {
+          "symbol": "13",
+          "meaning": "canaux observés"
+        },
+        {
+          "symbol": "8 × 8",
+          "meaning": "taille d'un carré, en pixels"
+        },
+        {
+          "symbol": "× 3",
+          "meaning": "progrès sur les travaux précédents"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "masque-causal",
+    "title": "Défi : sans masque",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "defi",
+    "question": "Pendant l'entraînement à prédire le token suivant, on retire le masque causal. Que risque-t-on ?",
+    "choices": [
+      "Le modèle voit le token à prédire et triche",
+      "Le softmax ne somme plus à 1",
+      "Le modèle ne peut plus lire le début de la phrase"
+    ],
+    "answer": 0,
+    "explanation": "Sans masque, chaque position peut regarder les tokens suivants, y compris celui qu'elle doit prédire. Le coût baisse à l'entraînement, mais le modèle n'a rien appris d'utile pour générer, où le futur est inconnu."
+  },
+  {
+    "id": "2026-12-16-0308-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "impedance",
+    "title": "Défi : une raideur faible",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "defi",
+    "question": "Un opérateur pousse un bras en commande d'impédance réglé avec une faible raideur K. Que fait le bras ?",
+    "choices": [
+      "Il cède facilement, puis revient vers sa consigne",
+      "Il résiste comme un mur",
+      "Il s'arrête de bouger"
+    ],
+    "answer": 0,
+    "explanation": "La force de rappel vaut K fois l'écart : avec K petit, une petite force suffit à déplacer le bras. Il revient vers x_d quand on le lâche."
+  },
+  {
+    "id": "2026-12-16-0308-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "spi",
+    "title": "Défi : quatre périphériques SPI",
+    "source": "Documentation Arduino, SPI",
+    "kind": "defi",
+    "question": "Combien de lignes de signal faut-il pour relier 4 périphériques SPI à un maître, masse non comptée ?",
+    "choices": [
+      "2",
+      "4",
+      "7",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "SCK, MOSI et MISO sont partagées, et chaque périphérique a sa ligne CS : 3 + 4 = 7. L'I2C se contente de 2 lignes, car il désigne chaque composant par une adresse."
+  },
+  {
+    "id": "2026-12-16-0308-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "interferences",
+    "title": "Défi : un demi-λ d'écart",
+    "source": "The Feynman Lectures on Physics, vol. I, chap. 29",
+    "kind": "defi",
+    "question": "Deux haut-parleurs émettent le même son pur. À un endroit, le chemin depuis l'un est plus long d'une demi-longueur d'onde. Qu'entend-on ?",
+    "choices": [
+      "Un son deux fois plus fort",
+      "Un son très faible, voire rien",
+      "Un son plus aigu"
+    ],
+    "answer": 1,
+    "explanation": "Avec λ/2 de retard, les creux d'une onde arrivent avec les crêtes de l'autre : elles s'annulent (interférence destructive). Le son est très atténué à cet endroit."
+  },
+  {
+    "id": "2026-12-16-0308-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "complexite-amortie",
+    "title": "Défi : le coût d'un ajout",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "kind": "defi",
+    "question": "Un tableau dynamique double sa capacité quand il est plein. Quel est le coût amorti d'un ajout ?",
+    "choices": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n²)"
+    ],
+    "answer": 0,
+    "explanation": "Pour n ajouts, les recopies totalisent moins de 2n opérations (1 + 2 + 4 + …). Divisé par n, cela reste une constante : O(1) amorti, même si un ajout isolé peut coûter O(n)."
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "altitude-densite",
+    "title": "Défi : un jour de canicule",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Même terrain, même avion, même masse : il fait 35 °C au lieu de 15 °C. Que devient la distance de décollage ?",
+    "choices": [
+      "Elle s'allonge",
+      "Elle raccourcit",
+      "Elle ne change pas"
+    ],
+    "answer": 0,
+    "explanation": "Air plus chaud, donc moins dense : l'altitude-densité monte. Il faut une vitesse vraie plus grande pour porter le même poids et le moteur donne moins : la course au sol s'allonge."
+  },
+  {
+    "id": "2026-12-16-0308-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "robustesse-llm",
+    "title": "Défi : culture ou chiffres ?",
+    "source": "arXiv cs.AI, « Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning » (https://arxiv.org/abs/2612.19048) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Des LLM réussissent moins bien des problèmes de maths adaptés à d'autres cultures. Une étude change séparément les noms et lieux, et les valeurs numériques. Que montre-t-elle ?",
+    "choices": [
+      "La précision baisse quand les nombres grandissent, même sans rien changer d'autre",
+      "Seuls les noms de lieux font baisser la précision",
+      "Changer les nombres n'a aucun effet"
+    ],
+    "answer": 0,
+    "explanation": "Avec des nombres plus grands mais le même texte et la même culture, la précision diminue progressivement. Or adapter un problème change aussi monnaies, unités et donc les nombres : la baisse ne vient pas forcément de la culture."
+  },
+  {
+    "id": "2026-12-16-0308-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "gradient-evanescent",
+    "title": "Le gradient qui s'évanouit",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 8",
+    "kind": "lecture",
+    "body": "La rétropropagation multiplie les dérivées couche après couche. Avec la sigmoïde, chaque dérivée vaut au plus 0,25 : dans un réseau profond, le produit devient minuscule et les premières couches n'apprennent presque plus. C'est la disparition du gradient (vanishing gradient).",
+    "diagram": {
+      "type": "formule",
+      "expression": "σ′(x) = σ(x) · (1 − σ(x)) ≤ 0,25",
+      "legend": [
+        {
+          "symbol": "σ",
+          "meaning": "sigmoïde, sortie entre 0 et 1"
+        },
+        {
+          "symbol": "σ′",
+          "meaning": "sa dérivée, maximale en x = 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "services-ros",
+    "title": "Les services ROS",
+    "source": "Documentation ROS",
+    "kind": "lecture",
+    "body": "Un service ROS (service) marche en question-réponse : un nœud envoie une requête et attend la réponse d'un serveur. C'est fait pour une action ponctuelle, alors qu'un topic diffuse un flux continu de messages à tous ses abonnés.",
+    "diagram": {
+      "type": "formule",
+      "expression": "service = requête + réponse",
+      "legend": [
+        {
+          "symbol": "requête",
+          "meaning": "message envoyé par le nœud client"
+        },
+        {
+          "symbol": "réponse",
+          "meaning": "message renvoyé par le nœud serveur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "trigger-schmitt",
+    "title": "Le trigger de Schmitt",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Un comparateur à un seul seuil bascule en rafale si un signal bruité traîne autour de ce seuil. Le trigger de Schmitt (Schmitt trigger) a deux seuils : il passe à 1 au-dessus du seuil haut et ne revient à 0 que sous le seuil bas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "hystérésis = V_haut − V_bas",
+      "legend": [
+        {
+          "symbol": "V_haut",
+          "meaning": "seuil de passage à 1"
+        },
+        {
+          "symbol": "V_bas",
+          "meaning": "seuil de retour à 0"
+        },
+        {
+          "symbol": "hystérésis",
+          "meaning": "écart entre les deux (hysteresis)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "condensateur-plan",
+    "title": "Le condensateur plan",
+    "source": "HyperPhysics (Georgia State University), Parallel plate capacitor",
+    "kind": "lecture",
+    "body": "Deux plaques conductrices face à face, séparées par un isolant, forment un condensateur. Sa capacité grandit avec la surface des plaques et baisse avec leur écart. L'isolant (dielectric) la multiplie par sa permittivité relative.",
+    "diagram": {
+      "type": "formule",
+      "expression": "C = ε₀ × ε_r × S / d",
+      "legend": [
+        {
+          "symbol": "ε₀",
+          "meaning": "permittivité du vide, 8,85 × 10⁻¹² F/m"
+        },
+        {
+          "symbol": "ε_r",
+          "meaning": "permittivité relative de l'isolant"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface des plaques (m²)"
+        },
+        {
+          "symbol": "d",
+          "meaning": "distance entre les plaques (m)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cache-http",
+    "title": "Le cache HTTP",
+    "source": "MDN Web Docs, HTTP caching",
+    "kind": "lecture",
+    "body": "Un navigateur peut garder une copie d'une réponse pour ne pas la redemander. L'en-tête Cache-Control: max-age=3600 dit qu'elle reste fraîche (fresh) pendant 3 600 secondes : d'ici là, il la réutilise sans contacter le serveur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "fraîche si âge < max-age",
+      "legend": [
+        {
+          "symbol": "âge",
+          "meaning": "temps écoulé depuis la réponse (s)"
+        },
+        {
+          "symbol": "max-age",
+          "meaning": "durée de fraîcheur annoncée par le serveur (s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "aile-en-fleche",
+    "title": "L'aile en flèche",
+    "source": "Anderson, Introduction to Flight",
+    "kind": "lecture",
+    "body": "Sur une aile en flèche (swept wing), seule la composante de la vitesse perpendiculaire au bord d'attaque compte pour la compressibilité. L'aile « voit » un Mach plus faible que l'avion, ce qui retarde les ondes de choc près de Mach 1.",
+    "diagram": {
+      "type": "formule",
+      "expression": "M_n = M × cos Λ",
+      "legend": [
+        {
+          "symbol": "M",
+          "meaning": "nombre de Mach de l'avion"
+        },
+        {
+          "symbol": "Λ",
+          "meaning": "angle de flèche"
+        },
+        {
+          "symbol": "M_n",
+          "meaning": "Mach perpendiculaire au bord d'attaque"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-0308-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-par-imitation",
+    "title": "Diagnostiquer un robot imitateur",
+    "source": "arXiv cs.RO, « Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics » (https://arxiv.org/abs/2612.19325) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "En apprentissage par imitation (imitation learning), un robot copie des démonstrations. Dix vérifications sur les fichiers laissés par l'entraînement ont repéré une politique entraînée 2 pas au lieu de 20 000, et d'autres qui tirent 98 à 100 % de leur sortie des caméras.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Origine de la sortie de certaines politiques repérées, en % :",
+      "items": [
+        {
+          "label": "Caméras (98 à 100 %)",
+          "value": 98
+        },
+        {
+          "label": "Lectures des articulations (presque rien)",
+          "value": 2
+        }
+      ],
+      "caption": "Bas de la fourchette indiquée par l'étude"
+    }
+  },
+  {
+    "id": "2026-12-16-0308-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "gradient-evanescent",
+    "title": "Défi : dix sigmoïdes",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 8",
+    "kind": "defi",
+    "question": "Dans un réseau de 10 couches, chaque sigmoïde multiplie le gradient par 0,25 au mieux. Que reste-t-il, au mieux, pour la première couche ?",
+    "choices": [
+      "Environ 2,5 fois le gradient",
+      "Environ 0,25 fois le gradient",
+      "Environ un millionième du gradient",
+      "Exactement 0"
+    ],
+    "answer": 2,
+    "explanation": "0,25¹⁰ ≈ 0,000001 : le signal d'erreur devient environ un million de fois plus faible. C'est une raison du succès de ReLU, dont la dérivée vaut 1 pour une entrée positive."
+  },
+  {
+    "id": "2026-12-16-0308-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "services-ros",
+    "title": "Défi : topic ou service ?",
+    "source": "Documentation ROS",
+    "kind": "defi",
+    "question": "Un nœud doit demander une seule fois de remettre à zéro l'odométrie et savoir si c'est fait. Que choisir ?",
+    "choices": [
+      "Un topic",
+      "Un service",
+      "Rien : c'est impossible en ROS"
+    ],
+    "answer": 1,
+    "explanation": "Une demande ponctuelle qui attend un résultat, c'est le rôle du service. Un topic convient à un flux continu, comme les mesures d'un capteur, sans réponse attendue."
+  },
+  {
+    "id": "2026-12-16-0308-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "trigger-schmitt",
+    "title": "Défi : un signal qui tremble",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "Un signal bruité oscille de ±0,1 V autour de 2,5 V. Un trigger de Schmitt a ses seuils à 2 V et 3 V. Combien de basculements parasites ?",
+    "choices": [
+      "Aucun : le signal ne franchit aucun seuil",
+      "Un à chaque oscillation",
+      "Deux à chaque oscillation"
+    ],
+    "answer": 0,
+    "explanation": "Il faut monter au-dessus de 3 V pour passer à 1 et descendre sous 2 V pour revenir à 0. Un bruit de 0,1 V autour de 2,5 V ne franchit ni l'un ni l'autre : la sortie ne bouge pas."
+  },
+  {
+    "id": "2026-12-16-0308-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "condensateur-plan",
+    "title": "Défi : plaques rapprochées",
+    "source": "HyperPhysics (Georgia State University), Parallel plate capacitor",
+    "kind": "defi",
+    "question": "On rapproche les plaques d'un condensateur plan à la moitié de leur distance. Que devient sa capacité ?",
+    "choices": [
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle double",
+      "Elle quadruple"
+    ],
+    "answer": 2,
+    "explanation": "La capacité est inversement proportionnelle à d : diviser la distance par 2 multiplie C par 2."
+  },
+  {
+    "id": "2026-12-16-0308-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cache-http",
+    "title": "Défi : revenir 10 minutes après",
+    "source": "MDN Web Docs, HTTP caching",
+    "kind": "defi",
+    "question": "Une image arrive avec Cache-Control: max-age=3600. On revient sur la page par un lien 10 minutes plus tard. Que fait le navigateur ?",
+    "choices": [
+      "Il retélécharge l'image",
+      "Il réutilise sa copie sans contacter le serveur",
+      "Il affiche une erreur"
+    ],
+    "answer": 1,
+    "explanation": "10 minutes font 600 s, moins que 3 600 s : la copie est encore fraîche, il la réutilise directement. Après une heure, il devra revérifier auprès du serveur."
+  },
+  {
+    "id": "2026-12-16-0308-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "aile-en-fleche",
+    "title": "Défi : 30° de flèche",
+    "source": "Anderson, Introduction to Flight",
+    "kind": "defi",
+    "question": "Un avion vole à Mach 0,8 avec des ailes en flèche de 30° (cos 30° ≈ 0,87). Quel Mach « voit » l'aile selon ce modèle ?",
+    "choices": [
+      "Environ 0,4",
+      "Environ 0,7",
+      "Environ 0,8",
+      "Environ 0,9"
+    ],
+    "answer": 1,
+    "explanation": "M_n = 0,8 × 0,87 ≈ 0,7. La flèche permet donc de voler plus vite avant que l'aile ne subisse les effets de compressibilité."
+  },
+  {
+    "id": "2026-12-16-0308-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "distillation",
+    "title": "Défi : plusieurs filigranes",
+    "source": "arXiv cs.LG, « Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation » (https://arxiv.org/abs/2612.19098) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un modèle élève est distillé (distillation) à partir des textes de plusieurs LLM, chacun marqué d'un filigrane (watermark) à clé secrète indépendante. Selon une étude théorique, que deviennent les filigranes ?",
+    "choices": [
+      "Ils s'effacent les uns les autres",
+      "Ils restent tous détectables, mais dilués",
+      "Seul celui du plus gros modèle survit"
+    ],
+    "answer": 1,
+    "explanation": "Des clés indépendantes n'interfèrent pas : chez l'élève, le signal de chaque enseignant est réduit selon le poids que l'élève lui donne. Il faut alors plus de tokens pour le détecter."
+  }
+]
