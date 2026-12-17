@@ -1,0 +1,941 @@
+[
+  {
+    "id": "2026-12-17-0311-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "initialisation-xavier",
+    "title": "L'initialisation de Xavier",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Stabilité numérique et initialisation",
+    "kind": "lecture",
+    "body": "Des poids initiaux trop grands ou trop petits font exploser ou s'éteindre le signal d'une couche à l'autre. L'initialisation de Xavier (Xavier initialization) tire les poids au hasard avec une variance qui dépend du nombre d'entrées et de sorties de la couche, pour garder une variance à peu près constante.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Var(w) = 2 / (n_entrée + n_sortie)",
+      "legend": [
+        {
+          "symbol": "Var(w)",
+          "meaning": "variance des poids tirés au départ"
+        },
+        {
+          "symbol": "n_entrée",
+          "meaning": "nombre d'entrées de la couche"
+        },
+        {
+          "symbol": "n_sortie",
+          "meaning": "nombre de sorties de la couche"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "actions-ros",
+    "title": "Les actions ROS",
+    "source": "Documentation ROS, Understanding actions",
+    "kind": "lecture",
+    "body": "Une action ROS (action) sert aux tâches longues : le client envoie un but (goal), le serveur renvoie des retours réguliers (feedback) puis un résultat (result). Contrairement à un service, le client peut annuler la tâche en cours de route.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Ce que chaque mode de communication permet :",
+      "items": [
+        {
+          "label": "Topic : flux continu",
+          "value": 30
+        },
+        {
+          "label": "Service : question-réponse",
+          "value": 60
+        },
+        {
+          "label": "Action : but, suivi, annulation",
+          "value": 100
+        }
+      ],
+      "caption": "Valeurs illustratives : richesse croissante de l'échange"
+    }
+  },
+  {
+    "id": "2026-12-17-0311-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "passe-haut-rc",
+    "title": "Le filtre passe-haut RC",
+    "source": "All About Circuits, High-pass Filters",
+    "kind": "lecture",
+    "body": "En plaçant le condensateur en série et la résistance vers la masse, on obtient un filtre passe-haut (high-pass filter) : il laisse passer les fréquences élevées et atténue les basses. La fréquence de coupure suit la même formule que le passe-bas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f_c = 1 / (2π · R · C)",
+      "legend": [
+        {
+          "symbol": "f_c",
+          "meaning": "fréquence de coupure, en hertz"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance, en ohms"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité, en farads"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "moment-cinetique",
+    "title": "Le moment cinétique",
+    "source": "HyperPhysics (Georgia State University), Angular momentum",
+    "kind": "lecture",
+    "body": "Un objet qui tourne a un moment cinétique (angular momentum) égal à son moment d'inertie fois sa vitesse de rotation. Sans couple extérieur, il se conserve : si la masse se rapproche de l'axe, la rotation s'accélère.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = I · ω",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "moment cinétique"
+        },
+        {
+          "symbol": "I",
+          "meaning": "moment d'inertie : la masse et sa distance à l'axe"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "vitesse angulaire, en rad/s"
+        }
+      ]
+    },
+    "analogy": "La patineuse qui ramène ses bras contre elle tourne soudain beaucoup plus vite."
+  },
+  {
+    "id": "2026-12-17-0311-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "facteur-de-charge",
+    "title": "Le facteur de charge",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 11",
+    "kind": "lecture",
+    "body": "Dans une table de hachage à chaînage, le facteur de charge (load factor) est le nombre moyen d'éléments par case. Avec un bon hachage, une recherche coûte en moyenne de l'ordre de 1 + α : tant que α reste petit, elle est quasi immédiate.",
+    "diagram": {
+      "type": "formule",
+      "expression": "α = n / m",
+      "legend": [
+        {
+          "symbol": "α",
+          "meaning": "facteur de charge"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments stockés"
+        },
+        {
+          "symbol": "m",
+          "meaning": "nombre de cases de la table"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-de-manoeuvre",
+    "title": "La vitesse de manœuvre",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "lecture",
+    "body": "Sous la vitesse de manœuvre (maneuvering speed, Va), un braquage brutal des gouvernes fait décrocher l'aile avant que le facteur de charge ne dépasse la limite de la structure. Au-dessus, la même manœuvre peut surcharger l'avion.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Va = Vs · √n",
+      "legend": [
+        {
+          "symbol": "Va",
+          "meaning": "vitesse de manœuvre"
+        },
+        {
+          "symbol": "Vs",
+          "meaning": "vitesse de décrochage à 1 g"
+        },
+        {
+          "symbol": "n",
+          "meaning": "facteur de charge limite"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "etat-latent-transformer",
+    "title": "Un transformer qui garde un état",
+    "source": "arXiv cs.LG, « Deep Latent State Propagation for Autoregressive Transformers » (https://arxiv.org/abs/2612.23076) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un transformer autorégressif transmet un état latent continu de la sortie d'un token à l'entrée du suivant, en plus de l'auto-attention causale (causal self-attention). Cela abaisse la perplexité (perplexity) de pré-entraînement de 10,5 à 12,4 %, sans calcul en plus par token au décodage.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Perplexité de pré-entraînement, en relatif :",
+      "items": [
+        {
+          "label": "Sans état",
+          "value": 100
+        },
+        {
+          "label": "Avec état latent",
+          "value": 89
+        }
+      ],
+      "caption": "Ordre de grandeur : la baisse mesurée va de 10,5 à 12,4 % selon les modèles"
+    }
+  },
+  {
+    "id": "2026-12-17-0311-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "initialisation-xavier",
+    "title": "Défi : tous les poids égaux",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Stabilité numérique et initialisation",
+    "kind": "defi",
+    "question": "Que se passe-t-il si tous les poids d'une couche cachée partent de la même valeur ?",
+    "choices": [
+      "Le réseau apprend plus vite",
+      "Tous les neurones de la couche calculent la même chose et reçoivent le même gradient",
+      "Le coût devient négatif"
+    ],
+    "answer": 1,
+    "explanation": "Avec des poids identiques, les neurones restent symétriques : même sortie, même gradient, même mise à jour. Le tirage au hasard brise cette symétrie et laisse chaque neurone apprendre autre chose."
+  },
+  {
+    "id": "2026-12-17-0311-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "actions-ros",
+    "title": "Défi : rejoindre un point",
+    "source": "Documentation ROS, Understanding actions",
+    "kind": "defi",
+    "question": "Un robot doit rouler deux minutes jusqu'à un point, en signalant sa progression, et l'opérateur doit pouvoir l'arrêter. Quel mécanisme ROS choisir ?",
+    "choices": [
+      "Un topic",
+      "Un service",
+      "Une action"
+    ],
+    "answer": 2,
+    "explanation": "L'action est faite pour les tâches longues : elle envoie des retours pendant l'exécution et peut être annulée. Un service bloque jusqu'à sa réponse, sans suivi ni annulation."
+  },
+  {
+    "id": "2026-12-17-0311-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "passe-haut-rc",
+    "title": "Défi : une tension continue",
+    "source": "All About Circuits, High-pass Filters",
+    "kind": "defi",
+    "question": "On applique une tension continue fixe à l'entrée d'un filtre passe-haut RC. Une fois le régime établi, que vaut la sortie ?",
+    "choices": [
+      "La tension d'entrée",
+      "Environ 0 V",
+      "Le double de l'entrée"
+    ],
+    "answer": 1,
+    "explanation": "Une tension continue a une fréquence nulle. Le condensateur se charge puis ne laisse plus passer de courant : plus de courant dans R, donc plus de tension en sortie."
+  },
+  {
+    "id": "2026-12-17-0311-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "moment-cinetique",
+    "title": "Défi : la patineuse",
+    "source": "HyperPhysics (Georgia State University), Angular momentum",
+    "kind": "defi",
+    "question": "En ramenant ses bras, une patineuse divise son moment d'inertie par 2. Que devient sa vitesse de rotation ?",
+    "choices": [
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle double"
+    ],
+    "answer": 2,
+    "explanation": "L = I · ω reste constant faute de couple extérieur : si I est divisé par 2, ω doit doubler."
+  },
+  {
+    "id": "2026-12-17-0311-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "facteur-de-charge",
+    "title": "Défi : 1 000 éléments, 100 cases",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 11",
+    "kind": "defi",
+    "question": "Une table de hachage à chaînage a 100 cases et contient 1 000 éléments. Que vaut son facteur de charge, et qu'en déduire ?",
+    "choices": [
+      "α = 0,1 : recherches très rapides",
+      "α = 10 : chaînes longues, il faudrait agrandir la table",
+      "α = 1 000 : la table est pleine"
+    ],
+    "answer": 1,
+    "explanation": "α = 1 000 / 100 = 10 éléments par case en moyenne. Une recherche parcourt donc une chaîne d'une dizaine d'éléments : on agrandit la table pour faire redescendre α."
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vitesse-de-manoeuvre",
+    "title": "Défi : une limite à 4 g",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "defi",
+    "question": "Un avion décroche à 50 kt à 1 g et sa structure supporte 4 g. Quelle est sa vitesse de manœuvre ?",
+    "choices": [
+      "50 kt",
+      "100 kt",
+      "200 kt"
+    ],
+    "answer": 1,
+    "explanation": "Va = Vs · √n = 50 × √4 = 50 × 2 = 100 kt. En dessous, l'aile décroche avant d'atteindre 4 g."
+  },
+  {
+    "id": "2026-12-17-0311-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "optimiseur-confirmation",
+    "title": "Défi : un avantage qui s'efface",
+    "source": "arXiv cs.LG, « GaussW: Momentum with Per-Weight Step Sizes from the Weight Distribution » (https://arxiv.org/abs/2612.23077) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "L'optimiseur GaussW bat AdamW dans des essais exploratoires sur un petit GPT. Que donne ensuite une confirmation fixée à l'avance, avec 8 nouvelles graines aléatoires (seeds) ?",
+    "choices": [
+      "L'avantage est confirmé partout",
+      "Aucun avantage n'est reproduit",
+      "GaussW ne converge plus du tout"
+    ],
+    "answer": 1,
+    "explanation": "Avec des réglages choisis sur des données mises de côté et 8 nouvelles graines, l'avantage ne se reproduit pas : les intervalles à 95 % de l'écart avec AdamW contiennent zéro sur GPT, CIFAR-10 et SST-2."
+  },
+  {
+    "id": "2026-12-17-0311-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "ecretage-gradient",
+    "title": "L'écrêtage du gradient",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Réseaux de neurones récurrents",
+    "kind": "lecture",
+    "body": "Quand le gradient explose, un seul pas peut ruiner l'entraînement. L'écrêtage du gradient (gradient clipping) réduit le vecteur gradient s'il dépasse une norme θ : il garde sa direction mais sa longueur est ramenée à θ.",
+    "diagram": {
+      "type": "formule",
+      "expression": "g ← min(1, θ / ‖g‖) · g",
+      "legend": [
+        {
+          "symbol": "g",
+          "meaning": "vecteur gradient"
+        },
+        {
+          "symbol": "‖g‖",
+          "meaning": "norme (longueur) du gradient"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "seuil choisi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "redondance",
+    "title": "Le robot redondant",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 3",
+    "kind": "lecture",
+    "body": "Un bras est redondant (redundant) quand il a plus d'articulations que de grandeurs à régler pour sa tâche. Pour une même pose de la pince, il existe alors une infinité de configurations : on peut bouger le coude sans bouger l'outil, par exemple pour éviter un obstacle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "r = n − m",
+      "legend": [
+        {
+          "symbol": "r",
+          "meaning": "degré de redondance"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre d'articulations"
+        },
+        {
+          "symbol": "m",
+          "meaning": "nombre de grandeurs imposées par la tâche"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "decibel",
+    "title": "Le décibel",
+    "source": "All About Circuits, The Decibel",
+    "kind": "lecture",
+    "body": "Le décibel (decibel, dB) exprime un gain sur une échelle logarithmique : multiplier une tension par 10 ajoute 20 dB. Un gain négatif en dB signale une atténuation : à sa fréquence de coupure, un filtre RC est à −3 dB.",
+    "diagram": {
+      "type": "formule",
+      "expression": "G_dB = 20 · log₁₀(U_s / U_e)",
+      "legend": [
+        {
+          "symbol": "G_dB",
+          "meaning": "gain en tension, en décibels"
+        },
+        {
+          "symbol": "U_s",
+          "meaning": "tension de sortie"
+        },
+        {
+          "symbol": "U_e",
+          "meaning": "tension d'entrée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-de-lenz",
+    "title": "La loi de Lenz",
+    "source": "HyperPhysics (Georgia State University), Lenz's law",
+    "kind": "lecture",
+    "body": "Le courant induit dans un circuit circule toujours dans le sens qui s'oppose à la variation du flux magnétique qui l'a créé : c'est la loi de Lenz (Lenz's law). Elle explique le signe moins de la loi de Faraday.",
+    "diagram": {
+      "type": "formule",
+      "expression": "e = − dΦ / dt",
+      "legend": [
+        {
+          "symbol": "e",
+          "meaning": "force électromotrice induite, en volts"
+        },
+        {
+          "symbol": "Φ",
+          "meaning": "flux magnétique à travers le circuit"
+        },
+        {
+          "symbol": "−",
+          "meaning": "l'effet s'oppose à sa cause"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "borne-tri-comparaison",
+    "title": "La limite des tris par comparaison",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 8",
+    "kind": "lecture",
+    "body": "Un tri qui n'utilise que des comparaisons doit distinguer les n! ordres possibles, et chaque comparaison n'a que deux issues. Dans le pire cas, il lui faut donc au moins log₂(n!) comparaisons, soit de l'ordre de n log n : aucun tri par comparaison ne fait mieux.",
+    "diagram": {
+      "type": "formule",
+      "expression": "comparaisons ≥ log₂(n!) ≈ n · log₂ n",
+      "legend": [
+        {
+          "symbol": "n!",
+          "meaning": "nombre d'ordres possibles de n éléments"
+        },
+        {
+          "symbol": "log₂",
+          "meaning": "nombre de questions oui/non pour les départager"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "impulsion-specifique",
+    "title": "L'impulsion spécifique",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Specific Impulse",
+    "kind": "lecture",
+    "body": "L'impulsion spécifique (specific impulse, Isp) mesure l'efficacité d'un moteur-fusée : la poussée obtenue par unité de débit de propergol, rapportée à la gravité. Elle s'exprime en secondes ; plus elle est élevée, moins on brûle de propergol pour la même poussée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Isp = F / (ṁ · g₀)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "poussée, en newtons"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "débit de propergol, en kg/s"
+        },
+        {
+          "symbol": "g₀",
+          "meaning": "pesanteur standard, 9,81 m/s²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-fermee-image",
+    "title": "Un cathéter qui vise tout seul",
+    "source": "arXiv cs.RO, « Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound » (https://arxiv.org/abs/2612.23042) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un robot oriente un cathéter d'échographie intracardiaque à partir des seules images de son capteur en bout : il compare la vue actuelle à la vue demandée par le clinicien, puis corrige le geste. C'est une boucle fermée (closed loop) : sur un cœur artificiel, la vue cible arrive en 1 à 3 itérations.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Écart moyen entre la cible anatomique et le centre de l'image prédite, sur des cas cliniques (mm) :",
+      "items": [
+        {
+          "label": "Classe de cible la plus précise",
+          "value": 6.5
+        },
+        {
+          "label": "Classe la moins précise",
+          "value": 11.3
+        }
+      ],
+      "caption": "Six classes de cibles, évaluation sur 858 cas cliniques"
+    }
+  },
+  {
+    "id": "2026-12-17-0311-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "ecretage-gradient",
+    "title": "Défi : une norme de 10",
+    "source": "Dive into Deep Learning (d2l.ai), chap. Réseaux de neurones récurrents",
+    "kind": "defi",
+    "question": "Le gradient a une norme de 10 et le seuil d'écrêtage vaut θ = 5. Que devient-il ?",
+    "choices": [
+      "Il est mis à zéro",
+      "Il est divisé par 2, même direction",
+      "Il reste inchangé",
+      "Il change de direction"
+    ],
+    "answer": 1,
+    "explanation": "min(1, 5/10) = 0,5 : chaque composante est multipliée par 0,5. La norme passe à 5 et la direction ne change pas."
+  },
+  {
+    "id": "2026-12-17-0311-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "redondance",
+    "title": "Défi : un bras à 7 axes",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 3",
+    "kind": "defi",
+    "question": "Un bras à 7 articulations doit placer sa pince à une position et une orientation précises dans l'espace (6 grandeurs). Combien de configurations conviennent ?",
+    "choices": [
+      "Une seule",
+      "Exactement deux",
+      "Une infinité"
+    ],
+    "answer": 2,
+    "explanation": "r = 7 − 6 = 1 : il reste un degré de liberté en trop. Le bras peut bouger le long d'une famille continue de configurations, typiquement en faisant tourner le coude, sans déplacer la pince."
+  },
+  {
+    "id": "2026-12-17-0311-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "decibel",
+    "title": "Défi : un gain de 100",
+    "source": "All About Circuits, The Decibel",
+    "kind": "defi",
+    "question": "Un amplificateur multiplie la tension par 100. Quel est son gain en décibels ?",
+    "choices": [
+      "2 dB",
+      "20 dB",
+      "40 dB",
+      "100 dB"
+    ],
+    "answer": 2,
+    "explanation": "20 · log₁₀(100) = 20 × 2 = 40 dB. Chaque facteur 10 sur la tension ajoute 20 dB."
+  },
+  {
+    "id": "2026-12-17-0311-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-de-lenz",
+    "title": "Défi : l'aimant dans le tube",
+    "source": "HyperPhysics (Georgia State University), Lenz's law",
+    "kind": "defi",
+    "question": "On lâche un aimant dans un tube vertical en cuivre (non magnétique). Comment tombe-t-il ?",
+    "choices": [
+      "Comme dans l'air",
+      "Plus lentement, freiné",
+      "Il reste collé au tube"
+    ],
+    "answer": 1,
+    "explanation": "L'aimant qui tombe fait varier le flux dans le cuivre. Les courants induits créent un champ qui s'oppose à cette variation, donc au mouvement : l'aimant est freiné."
+  },
+  {
+    "id": "2026-12-17-0311-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "borne-tri-comparaison",
+    "title": "Défi : un tri miracle",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 8",
+    "kind": "defi",
+    "question": "Quelqu'un annonce un tri qui n'utilise que des comparaisons et trie toujours n éléments en temps linéaire, même dans le pire cas. Qu'en penser ?",
+    "choices": [
+      "C'est impossible",
+      "C'est possible si n est grand",
+      "C'est le tri fusion"
+    ],
+    "answer": 0,
+    "explanation": "Tout tri par comparaison fait au moins de l'ordre de n log n comparaisons dans le pire cas. Le tri fusion atteint cette borne, mais ne la bat pas."
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "impulsion-specifique",
+    "title": "Défi : 300 s contre 450 s",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Specific Impulse",
+    "kind": "defi",
+    "question": "Deux moteurs-fusées brûlent le même débit de propergol. Le moteur A a une Isp de 300 s, le moteur B de 450 s. Lequel pousse le plus ?",
+    "choices": [
+      "A, 1,5 fois plus",
+      "B, 1,5 fois plus",
+      "Ils poussent autant"
+    ],
+    "answer": 1,
+    "explanation": "F = Isp · ṁ · g₀ : à débit égal, la poussée est proportionnelle à l'Isp. 450 / 300 = 1,5, donc B pousse 1,5 fois plus."
+  },
+  {
+    "id": "2026-12-17-0311-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "frequence-charge-reseau",
+    "title": "Défi : le rythme d'un entraînement",
+    "source": "arXiv eess.SY, « Impact of Measurement-Calibrated Periodic Large Language Model Training Loads on System Frequency and Inter-Area Oscillations » (https://arxiv.org/abs/2612.23294) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "La consommation d'un campus qui entraîne des grands modèles de langage monte et descend à chaque pas d'entraînement. Mesurée sur de vrais entraînements, à quelle fréquence ?",
+    "choices": [
+      "Environ 50 Hz, comme le secteur",
+      "Environ 1 Hz, comme supposé dans les études de réseau",
+      "Environ 0,1 Hz, un dixième de ce qui était supposé"
+    ],
+    "answer": 2,
+    "explanation": "La charge mesurée est un signal en créneaux presque périodique à 0,09-0,10 Hz, soit une période d'environ 10 s : un dixième de la fréquence supposée, dans la bande du réglage primaire de fréquence du réseau."
+  },
+  {
+    "id": "2026-12-17-0311-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "encodage-position",
+    "title": "L'encodage de position sinusoïdal",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "lecture",
+    "body": "L'attention seule ignore l'ordre des tokens. Le transformer ajoute donc à chaque plongement un encodage de position (positional encoding) fait de sinus et de cosinus : chaque dimension oscille à sa propre fréquence, si bien que chaque position reçoit une signature unique.",
+    "diagram": {
+      "type": "formule",
+      "expression": "PE(pos, 2i) = sin(pos / 10000^(2i/d))",
+      "legend": [
+        {
+          "symbol": "pos",
+          "meaning": "position du token dans la phrase"
+        },
+        {
+          "symbol": "i",
+          "meaning": "indice de la dimension"
+        },
+        {
+          "symbol": "d",
+          "meaning": "taille du plongement"
+        }
+      ]
+    },
+    "analogy": "Comme les aiguilles d'une horloge : chacune tourne à sa vitesse, et leur combinaison donne l'heure exacte."
+  },
+  {
+    "id": "2026-12-17-0311-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "profil-trapezoidal",
+    "title": "Le profil de vitesse trapézoïdal",
+    "source": "Lynch & Park, Modern Robotics, chap. 9",
+    "kind": "lecture",
+    "body": "Pour aller d'un point à un autre, un moteur peut accélérer à a constant, rouler à vitesse maximale v, puis freiner à −a : la courbe de vitesse a la forme d'un trapèze (trapezoidal profile). Si la distance d est assez longue pour atteindre v, la durée totale vaut d/v + v/a.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T = d / v + v / a",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "durée du mouvement"
+        },
+        {
+          "symbol": "d",
+          "meaning": "distance à parcourir"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse maximale"
+        },
+        {
+          "symbol": "a",
+          "meaning": "accélération (et freinage)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "decouplage",
+    "title": "Le condensateur de découplage",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "Quand un circuit intégré commute, il réclame des pointes de courant brèves que les fils d'alimentation, trop longs, fournissent mal. Un condensateur de découplage (decoupling capacitor), souvent 100 nF, placé tout près de ses broches d'alimentation, délivre ce courant et stabilise la tension.",
+    "diagram": {
+      "type": "formule",
+      "expression": "i = C · dU/dt",
+      "legend": [
+        {
+          "symbol": "i",
+          "meaning": "courant fourni par le condensateur"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité"
+        },
+        {
+          "symbol": "dU/dt",
+          "meaning": "vitesse de variation de la tension"
+        }
+      ]
+    },
+    "analogy": "Comme une petite réserve d'eau au pied de l'immeuble, qui répond tout de suite quand le château d'eau est trop loin."
+  },
+  {
+    "id": "2026-12-17-0311-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "resonance",
+    "title": "La résonance",
+    "source": "HyperPhysics (Georgia State University), Resonance",
+    "kind": "lecture",
+    "body": "Un système masse-ressort a une fréquence propre (natural frequency) à laquelle il oscille seul. Si on le pousse en rythme près de cette fréquence, l'amplitude grandit fortement : c'est la résonance (resonance), freinée seulement par l'amortissement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f₀ = (1 / 2π) · √(k / m)",
+      "legend": [
+        {
+          "symbol": "f₀",
+          "meaning": "fréquence propre, en hertz"
+        },
+        {
+          "symbol": "k",
+          "meaning": "raideur du ressort, en N/m"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse, en kg"
+        }
+      ]
+    },
+    "analogy": "Une balançoire qu'on pousse au bon moment monte de plus en plus haut."
+  },
+  {
+    "id": "2026-12-17-0311-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "tri-comptage",
+    "title": "Le tri par comptage",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 8",
+    "kind": "lecture",
+    "body": "Si les valeurs sont des entiers entre 0 et k, le tri par comptage (counting sort) compte combien de fois chaque valeur apparaît, puis réécrit la liste dans l'ordre. Il ne compare jamais deux éléments, ce qui lui permet d'échapper à la limite n log n.",
+    "diagram": {
+      "type": "formule",
+      "expression": "temps = O(n + k)",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments à trier"
+        },
+        {
+          "symbol": "k",
+          "meaning": "plus grande valeur possible"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vent-traversier",
+    "title": "La composante de vent traversier",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "lecture",
+    "body": "À l'atterrissage, seule la part du vent perpendiculaire à la piste pousse l'avion de côté : c'est la composante traversière (crosswind component). Elle dépend de la force du vent et de l'angle entre le vent et l'axe de piste.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_travers = V_vent · sin θ",
+      "legend": [
+        {
+          "symbol": "V_travers",
+          "meaning": "composante traversière"
+        },
+        {
+          "symbol": "V_vent",
+          "meaning": "vitesse du vent"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angle entre le vent et l'axe de piste"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-0311-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "materiau-adaptatif",
+    "title": "Un matériau qui se corrige seul",
+    "source": "arXiv cs.RO, « Adaptation by design in piezoelectric architected materials » (https://arxiv.org/abs/2612.23027) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Des treillis piézoélectriques (piezoelectric lattices) portent une charge, la mesurent et corrigent leur forme. En optimisant ensemble structure, capteurs et actionneurs en boucle fermée, leur adaptation sous charge est 20 fois meilleure qu'avec un matériau conçu pour l'actionnement seul, puis piloté.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Performance d'adaptation sous charge, en relatif :",
+      "items": [
+        {
+          "label": "Conçu pour l'actionnement, puis piloté",
+          "value": 5
+        },
+        {
+          "label": "Structure, capteurs et actionneurs conçus ensemble",
+          "value": 100
+        }
+      ],
+      "caption": "Rapport de 1 à 20 rapporté par l'étude"
+    }
+  },
+  {
+    "id": "2026-12-17-0311-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "encodage-position",
+    "title": "Défi : le rôle de i",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017",
+    "kind": "defi",
+    "question": "Dans l'encodage de position sinusoïdal, que change l'indice de dimension i ?",
+    "choices": [
+      "La fréquence de la sinusoïde",
+      "La position du token",
+      "Le nombre de têtes d'attention"
+    ],
+    "answer": 0,
+    "explanation": "Le dénominateur 10000^(2i/d) grandit avec i : les premières dimensions oscillent vite, les dernières lentement. Les longueurs d'onde forment une progression géométrique."
+  },
+  {
+    "id": "2026-12-17-0311-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "profil-trapezoidal",
+    "title": "Défi : 2 mètres en trapèze",
+    "source": "Lynch & Park, Modern Robotics, chap. 9",
+    "kind": "defi",
+    "question": "Un axe parcourt d = 2 m avec v = 1 m/s et a = 1 m/s². Quelle est la durée du mouvement ?",
+    "choices": [
+      "2 s",
+      "3 s",
+      "4 s"
+    ],
+    "answer": 1,
+    "explanation": "T = d/v + v/a = 2/1 + 1/1 = 3 s : 1 s d'accélération, 1 s à vitesse constante, 1 s de freinage."
+  },
+  {
+    "id": "2026-12-17-0311-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "decouplage",
+    "title": "Défi : où le placer ?",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "Où placer le condensateur de découplage d'un microcontrôleur ?",
+    "choices": [
+      "Près de l'alimentation générale, loin de la puce",
+      "Au plus près des broches d'alimentation de la puce",
+      "N'importe où sur la carte"
+    ],
+    "answer": 1,
+    "explanation": "Le condensateur doit fournir les pointes de courant par le chemin le plus court : de longues pistes ajoutent une inductance qui freine justement ces variations rapides."
+  },
+  {
+    "id": "2026-12-17-0311-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "resonance",
+    "title": "Défi : quatre fois plus lourd",
+    "source": "HyperPhysics (Georgia State University), Resonance",
+    "kind": "defi",
+    "question": "On multiplie par 4 la masse accrochée à un ressort. Que devient sa fréquence propre ?",
+    "choices": [
+      "Elle est divisée par 4",
+      "Elle est divisée par 2",
+      "Elle double"
+    ],
+    "answer": 1,
+    "explanation": "f₀ varie comme √(k/m) : avec une masse 4 fois plus grande, √4 = 2, donc la fréquence propre est divisée par 2."
+  },
+  {
+    "id": "2026-12-17-0311-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "tri-comptage",
+    "title": "Défi : des valeurs immenses",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 8",
+    "kind": "defi",
+    "question": "On doit trier 100 entiers compris entre 0 et 1 milliard. Le tri par comptage est-il un bon choix ?",
+    "choices": [
+      "Oui, il est toujours linéaire",
+      "Non, le terme k d'un milliard domine le coût",
+      "Oui, car n est petit"
+    ],
+    "answer": 1,
+    "explanation": "Le coût est O(n + k) : avec k = 1 milliard, il faut un tableau de compteurs gigantesque pour seulement 100 éléments. Un tri par comparaison en n log n est bien meilleur ici."
+  },
+  {
+    "id": "2026-12-17-0311-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vent-traversier",
+    "title": "Défi : 20 kt à 30°",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "defi",
+    "question": "Le vent souffle à 20 kt, à 30° de l'axe de la piste. Quelle est la composante traversière ?",
+    "choices": [
+      "10 kt",
+      "17 kt",
+      "20 kt"
+    ],
+    "answer": 0,
+    "explanation": "sin 30° = 0,5, donc 20 × 0,5 = 10 kt de travers. Les 17 kt environ restants (20 × cos 30°) sont la composante de face."
+  },
+  {
+    "id": "2026-12-17-0311-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "perception-embarquee",
+    "title": "Défi : un pongiste sans studio",
+    "source": "IEEE Spectrum Robotique, « Ping-Pong Robot Is a Breakthrough for Humanoids » (https://spectrum.ieee.org/ping-pong-humanoid-robot)",
+    "kind": "defi",
+    "question": "Qu'est-ce qui distingue le robot humanoïde pongiste SMASH de ses prédécesseurs ?",
+    "choices": [
+      "Il a besoin d'une salle de capture de mouvement",
+      "Il suit la balle avec ses seules caméras embarquées",
+      "Il joue sans voir la balle"
+    ],
+    "answer": 1,
+    "explanation": "Les robots pongistes précédents dépendaient de systèmes externes de capture de mouvement, coûteux. SMASH s'appuie uniquement sur ses caméras embarquées : il peut jouer partout, même dehors, pourvu qu'il y ait une table."
+  }
+]

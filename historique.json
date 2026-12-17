@@ -60,7 +60,13 @@
       "Le masque causal",
       "Défi : sans masque",
       "Le gradient qui s'évanouit",
-      "Défi : dix sigmoïdes"
+      "Défi : dix sigmoïdes",
+      "L'initialisation de Xavier",
+      "Défi : tous les poids égaux",
+      "L'écrêtage du gradient",
+      "Défi : une norme de 10",
+      "L'encodage de position sinusoïdal",
+      "Défi : le rôle de i"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -122,7 +128,13 @@
       "La commande en impédance",
       "Défi : une raideur faible",
       "Les services ROS",
-      "Défi : topic ou service ?"
+      "Défi : topic ou service ?",
+      "Les actions ROS",
+      "Défi : rejoindre un point",
+      "Le robot redondant",
+      "Défi : un bras à 7 axes",
+      "Le profil de vitesse trapézoïdal",
+      "Défi : 2 mètres en trapèze"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -184,7 +196,12 @@
       "Le bus SPI",
       "Défi : quatre périphériques SPI",
       "Le trigger de Schmitt",
-      "Défi : un signal qui tremble"
+      "Défi : un signal qui tremble",
+      "Le filtre passe-haut RC",
+      "Défi : une tension continue",
+      "Le décibel",
+      "Le condensateur de découplage",
+      "Défi : où le placer ?"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -246,7 +263,13 @@
       "Les interférences",
       "Défi : un demi-λ d'écart",
       "Le condensateur plan",
-      "Défi : plaques rapprochées"
+      "Défi : plaques rapprochées",
+      "Le moment cinétique",
+      "Défi : la patineuse",
+      "La loi de Lenz",
+      "Défi : l'aimant dans le tube",
+      "La résonance",
+      "Défi : quatre fois plus lourd"
     ],
     "informatique": [
       "Bits et octets",
@@ -308,7 +331,13 @@
       "Le tableau dynamique",
       "Défi : le coût d'un ajout",
       "Le cache HTTP",
-      "Défi : revenir 10 minutes après"
+      "Défi : revenir 10 minutes après",
+      "Le facteur de charge",
+      "Défi : 1 000 éléments, 100 cases",
+      "La limite des tris par comparaison",
+      "Défi : un tri miracle",
+      "Le tri par comptage",
+      "Défi : des valeurs immenses"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -370,7 +399,13 @@
       "L'altitude-densité",
       "Défi : un jour de canicule",
       "L'aile en flèche",
-      "Défi : 30° de flèche"
+      "Défi : 30° de flèche",
+      "La vitesse de manœuvre",
+      "Défi : une limite à 4 g",
+      "L'impulsion spécifique",
+      "Défi : 300 s contre 450 s",
+      "La composante de vent traversier",
+      "Défi : 20 kt à 30°"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -430,7 +465,13 @@
       "Le Soleil en 3 millions de tokens",
       "Défi : culture ou chiffres ?",
       "Diagnostiquer un robot imitateur",
-      "Défi : plusieurs filigranes"
+      "Défi : plusieurs filigranes",
+      "Un transformer qui garde un état",
+      "Défi : un avantage qui s'efface",
+      "Un cathéter qui vise tout seul",
+      "Défi : le rythme d'un entraînement",
+      "Un matériau qui se corrige seul",
+      "Défi : un pongiste sans studio"
     ]
   },
   "liens": [
@@ -491,6 +532,12 @@
     "https://arxiv.org/abs/2612.19098",
     "https://arxiv.org/abs/2612.19174",
     "https://arxiv.org/abs/2612.19296",
-    "https://arxiv.org/abs/2612.19325"
+    "https://arxiv.org/abs/2612.19325",
+    "https://arxiv.org/abs/2612.23076",
+    "https://arxiv.org/abs/2612.23077",
+    "https://arxiv.org/abs/2612.23027",
+    "https://arxiv.org/abs/2612.23042",
+    "https://arxiv.org/abs/2612.23294",
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot"
   ]
 }
