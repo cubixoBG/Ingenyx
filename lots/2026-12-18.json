@@ -1,0 +1,992 @@
+[
+  {
+    "id": "2026-12-18-0311-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "cache-kv",
+    "title": "Le cache KV",
+    "source": "Hugging Face",
+    "kind": "lecture",
+    "body": "Quand un LLM génère un texte, chaque nouveau token doit regarder tous les tokens précédents. Plutôt que de tout recalculer, le modèle garde en mémoire leurs clés et leurs valeurs : c'est le cache KV (KV cache). On gagne du temps, mais la mémoire grandit avec la longueur du texte.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Mémoire ∝ 2 × L × n × d",
+      "legend": [
+        {
+          "symbol": "2",
+          "meaning": "une clé (K) et une valeur (V) par token"
+        },
+        {
+          "symbol": "L",
+          "meaning": "nombre de couches du modèle"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de tokens déjà lus ou générés"
+        },
+        {
+          "symbol": "d",
+          "meaning": "taille d'un vecteur caché"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "formule-grubler",
+    "title": "La formule de Grübler",
+    "source": "Lynch & Park, Modern Robotics, chap. 2",
+    "kind": "lecture",
+    "body": "Pour un mécanisme fait de corps reliés par des liaisons, la formule de Grübler (Grübler's formula) compte ses degrés de liberté : on part de la liberté de tous les corps, puis on retire les contraintes imposées par chaque liaison.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ddl = m(N − 1 − J) + Σ fᵢ",
+      "legend": [
+        {
+          "symbol": "m",
+          "meaning": "3 dans le plan, 6 dans l'espace"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre de corps, bâti compris"
+        },
+        {
+          "symbol": "J",
+          "meaning": "nombre de liaisons"
+        },
+        {
+          "symbol": "fᵢ",
+          "meaning": "degrés de liberté permis par la liaison i"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-en-h",
+    "title": "Le pont en H",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "lecture",
+    "body": "Pour faire tourner un moteur à courant continu dans les deux sens, on l'entoure de quatre interrupteurs (souvent des transistors) : le pont en H (H-bridge). En fermant deux interrupteurs en diagonale, on inverse le sens du courant dans le moteur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "S1 + S4 → avant ; S2 + S3 → arrière",
+      "legend": [
+        {
+          "symbol": "S1, S2",
+          "meaning": "interrupteurs du côté gauche (haut, bas)"
+        },
+        {
+          "symbol": "S3, S4",
+          "meaning": "interrupteurs du côté droit (haut, bas)"
+        },
+        {
+          "symbol": "→",
+          "meaning": "sens de rotation obtenu"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "pendule-simple",
+    "title": "Le pendule simple",
+    "source": "HyperPhysics (Georgia State University), Simple Pendulum",
+    "kind": "lecture",
+    "body": "Pour de petites oscillations, la période d'un pendule ne dépend ni de sa masse ni de l'amplitude : seulement de sa longueur et de la pesanteur. C'est ce qui a permis les horloges à balancier.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T = 2π × √(L / g)",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "période, en secondes (s)"
+        },
+        {
+          "symbol": "L",
+          "meaning": "longueur du fil, en mètres (m)"
+        },
+        {
+          "symbol": "g",
+          "meaning": "pesanteur, environ 9,8 m/s²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "meme-origine",
+    "title": "La politique de même origine",
+    "source": "MDN Web Docs, Same-origin policy",
+    "kind": "lecture",
+    "body": "Dans un navigateur, un script d'une page ne peut pas lire librement les réponses d'un autre site : c'est la politique de même origine (same-origin policy). Deux adresses ont la même origine si le protocole, l'hôte et le port sont identiques.",
+    "diagram": {
+      "type": "formule",
+      "expression": "origine = protocole + hôte + port",
+      "legend": [
+        {
+          "symbol": "protocole",
+          "meaning": "http ou https"
+        },
+        {
+          "symbol": "hôte",
+          "meaning": "nom de domaine, par exemple exemple.fr"
+        },
+        {
+          "symbol": "port",
+          "meaning": "443 par défaut en https"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "virage-standard",
+    "title": "Le virage au taux standard",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "En vol aux instruments, les pilotes tournent souvent au taux standard (standard-rate turn) : 3 degrés de cap par seconde. Un tour complet prend alors exactement deux minutes, ce qui rend les virages faciles à chronométrer.",
+    "diagram": {
+      "type": "formule",
+      "expression": "durée = angle / 3 °/s",
+      "legend": [
+        {
+          "symbol": "angle",
+          "meaning": "changement de cap voulu, en degrés"
+        },
+        {
+          "symbol": "3 °/s",
+          "meaning": "taux de virage standard"
+        },
+        {
+          "symbol": "durée",
+          "meaning": "temps du virage : 360° en 120 s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "decodage-speculatif",
+    "title": "Deviner les tokens sans hasard",
+    "source": "arXiv cs.LG, « Zero Entropy Speculative Decoding » (https://arxiv.org/abs/2612.25280) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Dans le décodage spéculatif (speculative decoding), un petit modèle propose des tokens que le grand modèle vérifie en parallèle. En fixant à l'avance les bits aléatoires du tirage, des chercheurs rendent la suite du grand modèle déterministe, donc plus facile à anticiper.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Gain de débit par rapport à DFlash-2 :",
+      "items": [
+        {
+          "label": "ZE (exact)",
+          "value": 15
+        },
+        {
+          "label": "MZE (quasi exact)",
+          "value": 32
+        }
+      ],
+      "caption": "En %, d'après le résumé : ×1,15 et ×1,32"
+    }
+  },
+  {
+    "id": "2026-12-18-0311-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "cache-kv",
+    "title": "Défi : un contexte deux fois plus long",
+    "source": "Hugging Face",
+    "kind": "defi",
+    "question": "Un même modèle traite un texte deux fois plus long. Que devient la mémoire occupée par son cache KV ?",
+    "choices": [
+      "Elle ne change pas",
+      "Elle double",
+      "Elle est multipliée par quatre",
+      "Elle est divisée par deux"
+    ],
+    "answer": 1,
+    "explanation": "Le cache garde une clé et une valeur par token et par couche : sa taille est proportionnelle au nombre de tokens n. Deux fois plus de tokens, deux fois plus de mémoire."
+  },
+  {
+    "id": "2026-12-18-0311-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "formule-grubler",
+    "title": "Défi : le quadrilatère articulé",
+    "source": "Lynch & Park, Modern Robotics, chap. 2",
+    "kind": "defi",
+    "question": "Un quadrilatère plan : 4 corps (bâti compris) reliés par 4 pivots (f = 1 chacun). Combien a-t-il de degrés de liberté ?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "ddl = 3 × (4 − 1 − 4) + 4 = −3 + 4 = 1. Un seul moteur suffit à piloter tout le mécanisme."
+  },
+  {
+    "id": "2026-12-18-0311-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-en-h",
+    "title": "Défi : deux interrupteurs du même côté",
+    "source": "Horowitz & Hill, The Art of Electronics",
+    "kind": "defi",
+    "question": "Dans un pont en H, que se passe-t-il si l'on ferme en même temps les deux interrupteurs d'un même côté (S1 et S2) ?",
+    "choices": [
+      "Le moteur tourne deux fois plus vite",
+      "L'alimentation est mise en court-circuit",
+      "Le moteur freine doucement",
+      "Rien, le courant ne passe pas"
+    ],
+    "answer": 1,
+    "explanation": "S1 et S2 relient directement le + au − de l'alimentation sans passer par le moteur : c'est un court-circuit qui peut détruire les transistors. Le pilote doit l'interdire."
+  },
+  {
+    "id": "2026-12-18-0311-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "pendule-simple",
+    "title": "Défi : un fil quatre fois plus long",
+    "source": "HyperPhysics (Georgia State University), Simple Pendulum",
+    "kind": "defi",
+    "question": "On rend le fil d'un pendule quatre fois plus long. Que devient sa période ?",
+    "choices": [
+      "Elle est divisée par 2",
+      "Elle double",
+      "Elle est multipliée par 4",
+      "Elle ne change pas"
+    ],
+    "answer": 1,
+    "explanation": "T est proportionnelle à √L : √4 = 2, la période double. La masse accrochée, elle, ne joue aucun rôle."
+  },
+  {
+    "id": "2026-12-18-0311-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "meme-origine",
+    "title": "Défi : même origine ?",
+    "source": "MDN Web Docs, Same-origin policy",
+    "kind": "defi",
+    "question": "Laquelle de ces adresses a la même origine que https://exemple.fr/page ?",
+    "choices": [
+      "http://exemple.fr/page",
+      "https://exemple.fr:8080/page",
+      "https://exemple.fr/autre/dossier",
+      "https://api.exemple.fr/page"
+    ],
+    "answer": 2,
+    "explanation": "Le chemin ne compte pas : seule la troisième garde le même protocole (https), le même hôte (exemple.fr) et le même port (443). Les autres changent le protocole, le port ou l'hôte."
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "virage-standard",
+    "title": "Défi : un demi-tour",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Au taux standard, combien de temps faut-il pour faire demi-tour (180°) ?",
+    "choices": [
+      "30 secondes",
+      "1 minute",
+      "2 minutes",
+      "3 minutes"
+    ],
+    "answer": 1,
+    "explanation": "180° ÷ 3 °/s = 60 s, soit une minute : la moitié des deux minutes d'un tour complet."
+  },
+  {
+    "id": "2026-12-18-0311-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "biais-spectral",
+    "title": "Défi : rattraper les hautes fréquences",
+    "source": "arXiv cs.LG, « Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks » (https://arxiv.org/abs/2612.25426) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un réseau de neurones apprend plus vite les basses fréquences que les hautes : c'est le biais spectral (spectral bias). Que fait la méthode HF-Boost pendant l'entraînement d'un réseau informé par la physique (PINN) ?",
+    "choices": [
+      "Elle supprime les hautes fréquences des données",
+      "Elle augmente le poids de la perte liée à l'équation quand l'erreur à haute fréquence domine",
+      "Elle ajoute des couches au réseau",
+      "Elle baisse le taux d'apprentissage (learning rate)"
+    ],
+    "answer": 1,
+    "explanation": "HF-Boost surveille l'erreur sur l'équation (le résidu) par bandes de fréquence et renforce le poids de cette erreur dans la fonction de coût quand les hautes fréquences pèsent lourd."
+  },
+  {
+    "id": "2026-12-18-0311-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "lora",
+    "title": "LoRA, ajuster peu de poids",
+    "source": "Hugging Face, documentation PEFT",
+    "kind": "lecture",
+    "body": "Réentraîner tous les poids d'un grand modèle coûte cher. LoRA (Low-Rank Adaptation) gèle la matrice d'origine W et apprend seulement une petite correction, le produit de deux matrices fines B et A. On ajuste ainsi une infime partie des paramètres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "W' = W + B × A",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "poids d'origine (d × k), gelés"
+        },
+        {
+          "symbol": "B",
+          "meaning": "matrice apprise de taille d × r"
+        },
+        {
+          "symbol": "A",
+          "meaning": "matrice apprise de taille r × k"
+        },
+        {
+          "symbol": "r",
+          "meaning": "rang, très petit devant d et k"
+        }
+      ]
+    },
+    "analogy": "Comme coller des annotations dans un livre au lieu de le réécrire."
+  },
+  {
+    "id": "2026-12-18-0311-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "cone-frottement",
+    "title": "Le cône de frottement",
+    "source": "Lynch & Park, Modern Robotics, chap. 12",
+    "kind": "lecture",
+    "body": "Une pince ne glisse pas tant que la force de contact reste dans le cône de frottement (friction cone) : la composante tangente ne doit pas dépasser μ fois la composante normale. Serrer plus fort élargit la force tangente admissible.",
+    "diagram": {
+      "type": "formule",
+      "expression": "|f_t| ≤ μ × f_n",
+      "legend": [
+        {
+          "symbol": "f_t",
+          "meaning": "force tangente au contact (N)"
+        },
+        {
+          "symbol": "f_n",
+          "meaning": "force normale, qui presse la surface (N)"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "coefficient de frottement, sans unité"
+        }
+      ]
+    },
+    "analogy": "Comme tenir un verre : plus on serre, plus il est difficile de le faire glisser."
+  },
+  {
+    "id": "2026-12-18-0311-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "ampli-inverseur",
+    "title": "Le montage inverseur",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "lecture",
+    "body": "Avec deux résistances, un amplificateur opérationnel devient un montage inverseur (inverting amplifier). Le gain ne dépend que du rapport des résistances, et le signe moins indique que la sortie est inversée par rapport à l'entrée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vs = −(R2 / R1) × Ve",
+      "legend": [
+        {
+          "symbol": "Ve",
+          "meaning": "tension d'entrée"
+        },
+        {
+          "symbol": "Vs",
+          "meaning": "tension de sortie"
+        },
+        {
+          "symbol": "R1",
+          "meaning": "résistance d'entrée"
+        },
+        {
+          "symbol": "R2",
+          "meaning": "résistance de contre-réaction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-inverse-carre",
+    "title": "La loi en inverse du carré",
+    "source": "HyperPhysics (Georgia State University), Inverse Square Law",
+    "kind": "lecture",
+    "body": "Une source sonore ou lumineuse répartit sa puissance sur une sphère qui grandit avec la distance. L'intensité reçue diminue donc comme l'inverse du carré de la distance (inverse square law).",
+    "diagram": {
+      "type": "formule",
+      "expression": "I = P / (4π r²)",
+      "legend": [
+        {
+          "symbol": "I",
+          "meaning": "intensité reçue, en W/m²"
+        },
+        {
+          "symbol": "P",
+          "meaning": "puissance de la source, en watts"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance à la source, en mètres"
+        }
+      ]
+    },
+    "analogy": "Comme une même couche de peinture étalée sur un ballon qu'on gonfle : elle devient de plus en plus fine."
+  },
+  {
+    "id": "2026-12-18-0311-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "base64",
+    "title": "Base64, du binaire en texte",
+    "source": "MDN Web Docs, Base64",
+    "kind": "lecture",
+    "body": "Pour glisser des données binaires dans du texte (un courriel, une URL de données), on les code en Base64 : chaque caractère, choisi parmi 64, porte 6 bits. Trois octets (24 bits) deviennent donc quatre caractères.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Taille pour 3 octets de données :",
+      "items": [
+        {
+          "label": "Octets d'origine",
+          "value": 75
+        },
+        {
+          "label": "Caractères Base64",
+          "value": 100
+        }
+      ],
+      "caption": "3 octets deviennent 4 caractères : environ un tiers de taille en plus"
+    }
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "atmosphere-standard",
+    "title": "L'atmosphère standard",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "Pour comparer les performances des avions, on utilise une atmosphère type : 15 °C et 1 013,2 hPa au niveau de la mer. La température y baisse d'environ 2 °C tous les 1 000 pieds (ft) d'altitude.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T ≈ 15 °C − 2 °C × (h / 1 000 ft)",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "température standard à l'altitude h"
+        },
+        {
+          "symbol": "15 °C",
+          "meaning": "température standard au niveau de la mer"
+        },
+        {
+          "symbol": "h",
+          "meaning": "altitude, en pieds"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "robots-acoustiques",
+    "title": "Des robots poussés par des bulles",
+    "source": "arXiv cs.RO, « Geometry and collective bubble response govern force generation in bubble-driven acoustic robots » (https://arxiv.org/abs/2612.25162) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "De petits robots avancent sous l'effet d'ondes sonores grâce à des bulles logées dans leur surface. Ajouter des bulles n'augmente pas forcément la force : dans une longue rangée, les bulles voisines freinent leurs oscillations. Plusieurs rangées courtes en parallèle poussent plus fort.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = f(oscillation collective, taille des bulles)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force totale produite par le réseau de bulles"
+        },
+        {
+          "symbol": "oscillation collective",
+          "meaning": "vibration de toutes les bulles ensemble"
+        },
+        {
+          "symbol": "taille des bulles",
+          "meaning": "dimension de chaque bulle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "lora",
+    "title": "Défi : compter les poids LoRA",
+    "source": "Hugging Face, documentation PEFT",
+    "kind": "defi",
+    "question": "Une matrice W fait 1 000 × 1 000 (un million de poids). Avec LoRA de rang r = 8, combien de poids apprend-on ?",
+    "choices": [
+      "8 000",
+      "16 000",
+      "64 000",
+      "1 000 000"
+    ],
+    "answer": 1,
+    "explanation": "B fait 1 000 × 8 et A fait 8 × 1 000 : 8 000 + 8 000 = 16 000 poids, soit 1,6 % de la matrice complète."
+  },
+  {
+    "id": "2026-12-18-0311-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "cone-frottement",
+    "title": "Défi : serrer assez fort",
+    "source": "Lynch & Park, Modern Robotics, chap. 12",
+    "kind": "defi",
+    "question": "Un doigt de pince presse un objet avec 10 N, et μ = 0,5. Quelle force tangente maximale le contact supporte-t-il sans glisser ?",
+    "choices": [
+      "0,5 N",
+      "5 N",
+      "10 N",
+      "20 N"
+    ],
+    "answer": 1,
+    "explanation": "Le contact tient tant que |f_t| ≤ μ × f_n = 0,5 × 10 = 5 N. Au-delà, l'objet glisse."
+  },
+  {
+    "id": "2026-12-18-0311-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "ampli-inverseur",
+    "title": "Défi : inverser 0,1 V",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "defi",
+    "question": "Montage inverseur avec R1 = 10 kΩ et R2 = 47 kΩ. L'entrée vaut 0,1 V. Que vaut la sortie ?",
+    "choices": [
+      "+0,47 V",
+      "−0,47 V",
+      "−4,7 V",
+      "+0,021 V"
+    ],
+    "answer": 1,
+    "explanation": "Vs = −(47 / 10) × 0,1 = −0,47 V. Le gain vaut 4,7 en valeur absolue et la sortie change de signe."
+  },
+  {
+    "id": "2026-12-18-0311-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-inverse-carre",
+    "title": "Défi : deux fois plus loin",
+    "source": "HyperPhysics (Georgia State University), Inverse Square Law",
+    "kind": "defi",
+    "question": "Vous vous éloignez deux fois plus loin d'une source sonore. Que devient l'intensité reçue ?",
+    "choices": [
+      "Divisée par 2",
+      "Divisée par 4",
+      "Divisée par 8",
+      "Inchangée"
+    ],
+    "answer": 1,
+    "explanation": "I varie en 1/r² : doubler r multiplie r² par 4, donc l'intensité est divisée par 4."
+  },
+  {
+    "id": "2026-12-18-0311-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "base64",
+    "title": "Défi : coder 300 octets",
+    "source": "MDN Web Docs, Base64",
+    "kind": "defi",
+    "question": "Combien de caractères Base64 faut-il pour coder 300 octets ?",
+    "choices": [
+      "300",
+      "400",
+      "600",
+      "2 400"
+    ],
+    "answer": 1,
+    "explanation": "300 octets forment 100 groupes de 3 octets, et chaque groupe donne 4 caractères : 100 × 4 = 400."
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "atmosphere-standard",
+    "title": "Défi : la température à 5 000 ft",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "En atmosphère standard, quelle température attend-on à 5 000 pieds ?",
+    "choices": [
+      "15 °C",
+      "5 °C",
+      "−5 °C",
+      "10 °C"
+    ],
+    "answer": 1,
+    "explanation": "On perd environ 2 °C par 1 000 ft : 5 × 2 = 10 °C de moins que les 15 °C du niveau de la mer, soit 5 °C."
+  },
+  {
+    "id": "2026-12-18-0311-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "exposants-lyapunov",
+    "title": "Défi : mesurer le chaos plus vite",
+    "source": "arXiv eess.SY, « Scalable Lyapunov Analysis via Continuous-Time Riccati Equations » (https://arxiv.org/abs/2612.25154) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Les exposants de Lyapunov disent si de petites perturbations d'un système grandissent ou s'éteignent, ce qui compte pour la stabilité et la commande. Qu'apporte la nouvelle méthode fondée sur les équations de Riccati ?",
+    "choices": [
+      "Elle rend tout système stable",
+      "Elle calcule les taux d'expansion et de contraction sans suivre un repère orthonormé",
+      "Elle se passe de tout modèle du système",
+      "Elle remplace les solveurs d'équations différentielles par un réseau de neurones"
+    ],
+    "answer": 1,
+    "explanation": "Les méthodes existantes doivent réorthogonaliser sans cesse un repère. La nouvelle obtient directement les sommes des exposants positifs et négatifs avec des solveurs standard, et réduit la complexité séquentielle de O(n) à O(1)."
+  },
+  {
+    "id": "2026-12-18-0311-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "top-p",
+    "title": "L'échantillonnage top-p",
+    "source": "Hugging Face",
+    "kind": "lecture",
+    "body": "Avec le top-p (nucleus sampling), le modèle trie les tokens du plus probable au moins probable et garde le plus petit groupe dont les probabilités cumulées atteignent p. Il tire ensuite au hasard dans ce groupe : les choix absurdes sont écartés.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Après « Le chat dort sur le… », avec p = 0,7 :",
+      "items": [
+        {
+          "label": "canapé",
+          "value": 42
+        },
+        {
+          "label": "lit",
+          "value": 31
+        },
+        {
+          "label": "tapis",
+          "value": 12
+        },
+        {
+          "label": "toit",
+          "value": 7
+        }
+      ],
+      "caption": "Chiffres d'illustration : canapé + lit = 73 % ≥ 70 %, seuls ces deux tokens restent"
+    }
+  },
+  {
+    "id": "2026-12-18-0311-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "tf2-reperes",
+    "title": "tf2, l'arbre des repères",
+    "source": "Documentation ROS, tf2",
+    "kind": "lecture",
+    "body": "Un robot jongle avec des repères : la base, chaque articulation, la caméra, la carte… Dans ROS, la bibliothèque tf2 les range dans un arbre et garde leurs positions relatives au cours du temps, pour convertir un point d'un repère à l'autre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "map → odom → base_link → camera",
+      "legend": [
+        {
+          "symbol": "map",
+          "meaning": "repère fixe de la carte"
+        },
+        {
+          "symbol": "odom",
+          "meaning": "repère de l'odométrie"
+        },
+        {
+          "symbol": "base_link",
+          "meaning": "repère attaché au robot"
+        },
+        {
+          "symbol": "camera",
+          "meaning": "repère du capteur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "anti-rebond",
+    "title": "L'anti-rebond d'un bouton",
+    "source": "Documentation Arduino, exemple Debounce",
+    "kind": "lecture",
+    "body": "Quand on appuie sur un bouton, ses contacts métalliques rebondissent : la carte voit plusieurs appuis en quelques millisecondes. L'anti-rebond (debounce) n'accepte un changement d'état que s'il reste stable plus longtemps qu'un délai choisi.",
+    "diagram": {
+      "type": "formule",
+      "expression": "accepter si t − t_dernier > délai",
+      "legend": [
+        {
+          "symbol": "t",
+          "meaning": "instant présent (millis())"
+        },
+        {
+          "symbol": "t_dernier",
+          "meaning": "dernier changement de la lecture"
+        },
+        {
+          "symbol": "délai",
+          "meaning": "50 ms dans l'exemple Debounce d'Arduino"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "effet-photoelectrique",
+    "title": "L'effet photoélectrique",
+    "source": "HyperPhysics (Georgia State University), Photoelectric Effect",
+    "kind": "lecture",
+    "body": "Un photon qui frappe un métal peut arracher un électron, à condition d'apporter au moins le travail d'extraction (work function). Le surplus devient l'énergie cinétique de l'électron. Einstein l'a expliqué en 1905.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Ec = h × f − W",
+      "legend": [
+        {
+          "symbol": "Ec",
+          "meaning": "énergie cinétique maximale de l'électron"
+        },
+        {
+          "symbol": "h",
+          "meaning": "constante de Planck"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence de la lumière"
+        },
+        {
+          "symbol": "W",
+          "meaning": "travail d'extraction du métal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "interblocage",
+    "title": "L'interblocage",
+    "source": "MIT OpenCourseWare",
+    "kind": "lecture",
+    "body": "Deux fils d'exécution (threads) ont chacun besoin de deux verrous. Le premier tient A et attend B, le second tient B et attend A : aucun ne peut avancer. C'est un interblocage (deadlock), et le programme reste figé.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T1 : A → attend B ; T2 : B → attend A",
+      "legend": [
+        {
+          "symbol": "T1, T2",
+          "meaning": "deux threads"
+        },
+        {
+          "symbol": "A, B",
+          "meaning": "deux verrous (locks)"
+        },
+        {
+          "symbol": "→",
+          "meaning": "verrou déjà obtenu"
+        }
+      ]
+    },
+    "analogy": "Comme deux voitures face à face sur un pont à une voie, chacune attendant que l'autre recule."
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "helice-pas-variable",
+    "title": "L'hélice à vitesse constante",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "Une hélice à vitesse constante (constant-speed propeller) change l'angle de ses pales en vol. Petit pas et régime élevé pour décoller et monter, grand pas pour croiser : comme les vitesses d'une voiture.",
+    "diagram": {
+      "type": "formule",
+      "expression": "petit pas → décollage ; grand pas → croisière",
+      "legend": [
+        {
+          "symbol": "pas",
+          "meaning": "angle des pales par rapport au plan de rotation"
+        },
+        {
+          "symbol": "petit pas",
+          "meaning": "régime élevé, comme une première vitesse"
+        },
+        {
+          "symbol": "grand pas",
+          "meaning": "régime plus bas, comme une vitesse haute"
+        }
+      ]
+    },
+    "analogy": "Comme la boîte de vitesses d'une voiture : première pour démarrer, rapport long sur l'autoroute."
+  },
+  {
+    "id": "2026-12-18-0311-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "memoire-entrainement",
+    "title": "Des notes d'entraînement plus courtes",
+    "source": "MIT News, « To adapt an AI model to a small device, keep its training notes concise » (https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217)",
+    "kind": "lecture",
+    "body": "Pendant l'entraînement, un modèle d'IA a tendance à noter tous ses calculs. Une nouvelle méthode du MIT l'aide à les résumer, ce qui économise de la mémoire sur du matériel peu puissant et facilite l'adaptation du modèle à un petit appareil.",
+    "diagram": {
+      "type": "formule",
+      "expression": "mémoire ≈ poids + calculs gardés",
+      "legend": [
+        {
+          "symbol": "poids",
+          "meaning": "paramètres du modèle"
+        },
+        {
+          "symbol": "calculs gardés",
+          "meaning": "résultats intermédiaires notés pendant l'entraînement"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-0311-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "top-p",
+    "title": "Défi : top-p à 0,5",
+    "source": "Hugging Face",
+    "kind": "defi",
+    "question": "Probabilités : canapé 42 %, lit 31 %, tapis 12 %, toit 7 %. Avec top-p = 0,5, quels tokens restent candidats ?",
+    "choices": [
+      "canapé seul",
+      "canapé et lit",
+      "canapé, lit et tapis",
+      "les quatre"
+    ],
+    "answer": 1,
+    "explanation": "On cumule dans l'ordre : canapé seul fait 42 %, moins que 50 %. Avec lit, on atteint 73 % : le plus petit groupe qui dépasse 0,5 contient donc canapé et lit."
+  },
+  {
+    "id": "2026-12-18-0311-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "tf2-reperes",
+    "title": "Défi : un obstacle vu par la caméra",
+    "source": "Documentation ROS, tf2",
+    "kind": "defi",
+    "question": "La caméra repère un obstacle dans son propre repère. Que fournit tf2 pour le placer sur la carte ?",
+    "choices": [
+      "Une nouvelle image de la caméra",
+      "La transformation entre le repère caméra et le repère carte",
+      "La vitesse des roues",
+      "Un nouveau plan de trajectoire"
+    ],
+    "answer": 1,
+    "explanation": "tf2 enchaîne les transformations de l'arbre (camera → base_link → odom → map) pour exprimer le point de la caméra dans le repère de la carte."
+  },
+  {
+    "id": "2026-12-18-0311-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "anti-rebond",
+    "title": "Défi : un rebond de 5 ms",
+    "source": "Documentation Arduino, exemple Debounce",
+    "kind": "defi",
+    "question": "Avec un délai d'anti-rebond de 50 ms, la lecture du bouton change, puis rechange 5 ms plus tard. Que retient le programme ?",
+    "choices": [
+      "Deux appuis",
+      "Aucun changement tant que la lecture n'est pas stable 50 ms",
+      "Un appui toutes les 5 ms",
+      "Le programme se bloque"
+    ],
+    "answer": 1,
+    "explanation": "Chaque changement relance le chrono. L'état n'est validé que lorsque la lecture reste identique plus de 50 ms : les rebonds rapides sont ignorés."
+  },
+  {
+    "id": "2026-12-18-0311-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "effet-photoelectrique",
+    "title": "Défi : une lumière très intense",
+    "source": "HyperPhysics (Georgia State University), Photoelectric Effect",
+    "kind": "defi",
+    "question": "Une lumière a une fréquence telle que h × f est inférieur au travail d'extraction du métal. On augmente beaucoup son intensité. Que se passe-t-il ?",
+    "choices": [
+      "Des électrons finissent par sortir",
+      "Aucun électron n'est arraché",
+      "Les électrons sortent plus lentement",
+      "Le métal devient transparent"
+    ],
+    "answer": 1,
+    "explanation": "Chaque électron est arraché par un seul photon. Si un photon n'a pas assez d'énergie, en envoyer davantage n'y change rien : seule la fréquence compte."
+  },
+  {
+    "id": "2026-12-18-0311-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "interblocage",
+    "title": "Défi : éviter l'attente croisée",
+    "source": "MIT OpenCourseWare",
+    "kind": "defi",
+    "question": "Quelle règle empêche à coup sûr l'interblocage entre deux threads qui prennent les verrous A et B ?",
+    "choices": [
+      "Lancer les threads plus vite",
+      "Toujours prendre A avant B, dans tous les threads",
+      "Ajouter un troisième verrou",
+      "Donner plus de mémoire au programme"
+    ],
+    "answer": 1,
+    "explanation": "Si tout le monde prend les verrous dans le même ordre, personne ne peut tenir B en attendant A : l'attente en cercle devient impossible."
+  },
+  {
+    "id": "2026-12-18-0311-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "helice-pas-variable",
+    "title": "Défi : le réglage au décollage",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Au décollage, quel réglage de l'hélice à vitesse constante le pilote choisit-il ?",
+    "choices": [
+      "Grand pas, régime bas",
+      "Petit pas, régime élevé",
+      "Pales en drapeau",
+      "Peu importe le réglage"
+    ],
+    "answer": 1,
+    "explanation": "Le petit pas laisse le moteur tourner vite et donner toute sa puissance, comme une première vitesse pour démarrer."
+  },
+  {
+    "id": "2026-12-18-0311-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "reference-hasard",
+    "title": "Défi : battre le hasard",
+    "source": "arXiv eess.SY, « When chance is hard to beat: exact permutation nulls and degenerate baselines for bearing fault diagnosis and remaining useful life » (https://arxiv.org/abs/2612.25159) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une étude sur le diagnostic de pannes de roulements (bearing fault diagnosis) n'utilise que onze roulements. Quelle précision atteignent des étiquetages sans aucun sens, au 95e centile ?",
+    "choices": [
+      "Environ 10 %",
+      "Environ 50 %",
+      "De 69 à 76 %",
+      "Plus de 99 %"
+    ],
+    "answer": 2,
+    "explanation": "Avec si peu de roulements, le hasard obtient déjà 69,1 à 76,4 %. Un modèle doit dépasser cette référence pour prouver qu'il reconnaît les pannes, et pas seulement les roulements eux-mêmes."
+  }
+]

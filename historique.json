@@ -66,7 +66,13 @@
       "L'écrêtage du gradient",
       "Défi : une norme de 10",
       "L'encodage de position sinusoïdal",
-      "Défi : le rôle de i"
+      "Défi : le rôle de i",
+      "Le cache KV",
+      "Défi : un contexte deux fois plus long",
+      "LoRA, ajuster peu de poids",
+      "Défi : compter les poids LoRA",
+      "L'échantillonnage top-p",
+      "Défi : top-p à 0,5"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -134,7 +140,13 @@
       "Le robot redondant",
       "Défi : un bras à 7 axes",
       "Le profil de vitesse trapézoïdal",
-      "Défi : 2 mètres en trapèze"
+      "Défi : 2 mètres en trapèze",
+      "La formule de Grübler",
+      "Défi : le quadrilatère articulé",
+      "Le cône de frottement",
+      "Défi : serrer assez fort",
+      "tf2, l'arbre des repères",
+      "Défi : un obstacle vu par la caméra"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -201,7 +213,13 @@
       "Défi : une tension continue",
       "Le décibel",
       "Le condensateur de découplage",
-      "Défi : où le placer ?"
+      "Défi : où le placer ?",
+      "Le pont en H",
+      "Défi : deux interrupteurs du même côté",
+      "Le montage inverseur",
+      "Défi : inverser 0,1 V",
+      "L'anti-rebond d'un bouton",
+      "Défi : un rebond de 5 ms"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -269,7 +287,13 @@
       "La loi de Lenz",
       "Défi : l'aimant dans le tube",
       "La résonance",
-      "Défi : quatre fois plus lourd"
+      "Défi : quatre fois plus lourd",
+      "Le pendule simple",
+      "Défi : un fil quatre fois plus long",
+      "La loi en inverse du carré",
+      "Défi : deux fois plus loin",
+      "L'effet photoélectrique",
+      "Défi : une lumière très intense"
     ],
     "informatique": [
       "Bits et octets",
@@ -337,7 +361,13 @@
       "La limite des tris par comparaison",
       "Défi : un tri miracle",
       "Le tri par comptage",
-      "Défi : des valeurs immenses"
+      "Défi : des valeurs immenses",
+      "La politique de même origine",
+      "Défi : même origine ?",
+      "Base64, du binaire en texte",
+      "Défi : coder 300 octets",
+      "L'interblocage",
+      "Défi : éviter l'attente croisée"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -405,7 +435,13 @@
       "L'impulsion spécifique",
       "Défi : 300 s contre 450 s",
       "La composante de vent traversier",
-      "Défi : 20 kt à 30°"
+      "Défi : 20 kt à 30°",
+      "Le virage au taux standard",
+      "Défi : un demi-tour",
+      "L'atmosphère standard",
+      "Défi : la température à 5 000 ft",
+      "L'hélice à vitesse constante",
+      "Défi : le réglage au décollage"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -471,7 +507,13 @@
       "Un cathéter qui vise tout seul",
       "Défi : le rythme d'un entraînement",
       "Un matériau qui se corrige seul",
-      "Défi : un pongiste sans studio"
+      "Défi : un pongiste sans studio",
+      "Deviner les tokens sans hasard",
+      "Défi : rattraper les hautes fréquences",
+      "Des robots poussés par des bulles",
+      "Défi : mesurer le chaos plus vite",
+      "Des notes d'entraînement plus courtes",
+      "Défi : battre le hasard"
     ]
   },
   "liens": [
@@ -538,6 +580,12 @@
     "https://arxiv.org/abs/2612.23027",
     "https://arxiv.org/abs/2612.23042",
     "https://arxiv.org/abs/2612.23294",
-    "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "https://arxiv.org/abs/2612.25280",
+    "https://arxiv.org/abs/2612.25426",
+    "https://arxiv.org/abs/2612.25162",
+    "https://arxiv.org/abs/2612.25154",
+    "https://arxiv.org/abs/2612.25159",
+    "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
   ]
 }
