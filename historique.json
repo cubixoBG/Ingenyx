@@ -72,7 +72,13 @@
       "LoRA, ajuster peu de poids",
       "Défi : compter les poids LoRA",
       "L'échantillonnage top-p",
-      "Défi : top-p à 0,5"
+      "Défi : top-p à 0,5",
+      "La quantification des poids",
+      "Défi : 7 milliards de poids",
+      "La distillation",
+      "Défi : ce que copie l'élève",
+      "Le mélange d'experts",
+      "Défi : 2 experts sur 8"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -146,7 +152,13 @@
       "Le cône de frottement",
       "Défi : serrer assez fort",
       "tf2, l'arbre des repères",
-      "Défi : un obstacle vu par la caméra"
+      "Défi : un obstacle vu par la caméra",
+      "Le filtre complémentaire",
+      "Défi : α = 0,98",
+      "La trajectoire cubique",
+      "Défi : pourquoi pas une droite ?",
+      "Le filtre de Kalman",
+      "Défi : un capteur très bruité"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -219,7 +231,13 @@
       "Le montage inverseur",
       "Défi : inverser 0,1 V",
       "L'anti-rebond d'un bouton",
-      "Défi : un rebond de 5 ms"
+      "Défi : un rebond de 5 ms",
+      "Le relais",
+      "Défi : une bobine de 70 Ω",
+      "Le montage suiveur",
+      "Défi : un gain de 1, à quoi bon ?",
+      "Les interruptions",
+      "Défi : les broches du Uno"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -293,7 +311,13 @@
       "La loi en inverse du carré",
       "Défi : deux fois plus loin",
       "L'effet photoélectrique",
-      "Défi : une lumière très intense"
+      "Défi : une lumière très intense",
+      "Le frottement",
+      "Défi : une caisse deux fois plus lourde",
+      "La diffraction",
+      "Défi : derrière la porte",
+      "Le choc élastique",
+      "Défi : la boule qui s'arrête"
     ],
     "informatique": [
       "Bits et octets",
@@ -367,7 +391,13 @@
       "Base64, du binaire en texte",
       "Défi : coder 300 octets",
       "L'interblocage",
-      "Défi : éviter l'attente croisée"
+      "Défi : éviter l'attente croisée",
+      "Les ensembles disjoints",
+      "Défi : la compression de chemin",
+      "L'algorithme de Bellman-Ford",
+      "Défi : encore une amélioration",
+      "Le cookie",
+      "Défi : un script malveillant"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -441,7 +471,13 @@
       "L'atmosphère standard",
       "Défi : la température à 5 000 ft",
       "L'hélice à vitesse constante",
-      "Défi : le réglage au décollage"
+      "Défi : le réglage au décollage",
+      "La vrille",
+      "Défi : avant la vrille",
+      "Le givrage du carburateur",
+      "Défi : le premier signe",
+      "La turbulence de sillage",
+      "Défi : le pire sillage"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -513,7 +549,13 @@
       "Des robots poussés par des bulles",
       "Défi : mesurer le chaos plus vite",
       "Des notes d'entraînement plus courtes",
-      "Défi : battre le hasard"
+      "Défi : battre le hasard",
+      "Piloter un LLM, réponse après réponse",
+      "Défi : une désintégration alpha-bêta",
+      "Des photons un par un depuis un avion",
+      "Défi : naviguer sans GPS",
+      "Une centrale au fond de la mer",
+      "Défi : le bras souple en boucle"
     ]
   },
   "liens": [
@@ -586,6 +628,12 @@
     "https://arxiv.org/abs/2612.25162",
     "https://arxiv.org/abs/2612.25154",
     "https://arxiv.org/abs/2612.25159",
-    "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "https://arxiv.org/abs/2612.27282",
+    "https://arxiv.org/abs/2612.27250",
+    "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/",
+    "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
   ]
 }

@@ -1,0 +1,948 @@
+[
+  {
+    "id": "2026-12-19-0312-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "quantification",
+    "title": "La quantification des poids",
+    "source": "Hugging Face, documentation sur la quantification",
+    "kind": "lecture",
+    "body": "Quantifier (quantization), c'est stocker chaque poids sur moins de bits : 8 bits au lieu de 32, par exemple. Le modèle prend 4 fois moins de mémoire, au prix d'une petite perte de précision.",
+    "diagram": {
+      "type": "formule",
+      "expression": "mémoire = N × octets par poids",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "nombre de paramètres du modèle"
+        },
+        {
+          "symbol": "octets par poids",
+          "meaning": "4 en float32, 2 en float16, 1 en int8"
+        }
+      ]
+    },
+    "analogy": "Comme arrondir des prix au centime près plutôt qu'au millième : on garde l'essentiel en écrivant moins de chiffres."
+  },
+  {
+    "id": "2026-12-19-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "filtre-complementaire",
+    "title": "Le filtre complémentaire",
+    "source": "Documentation ROS, imu_tools (imu_complementary_filter)",
+    "kind": "lecture",
+    "body": "Le gyroscope donne un angle précis sur un instant mais qui dérive ; l'accéléromètre ne dérive pas mais il est bruité. Le filtre complémentaire (complementary filter) mélange les deux : surtout le gyroscope à court terme, l'accéléromètre pour corriger lentement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θ = α·(θ + ω·Δt) + (1 − α)·θ_acc",
+      "legend": [
+        {
+          "symbol": "θ",
+          "meaning": "angle estimé"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "vitesse angulaire lue par le gyroscope"
+        },
+        {
+          "symbol": "θ_acc",
+          "meaning": "angle déduit de l'accéléromètre"
+        },
+        {
+          "symbol": "α",
+          "meaning": "dosage entre 0 et 1, souvent proche de 1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "relais",
+    "title": "Le relais",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Un relais (relay) est un interrupteur actionné par un électroaimant : un petit courant dans sa bobine ferme un contact sur un autre circuit, isolé du premier. La bobine consomme souvent trop pour être branchée directement sur une broche de microcontrôleur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I = U / R_bobine",
+      "legend": [
+        {
+          "symbol": "I",
+          "meaning": "courant tiré par la bobine, en ampères"
+        },
+        {
+          "symbol": "U",
+          "meaning": "tension de la bobine, en volts"
+        },
+        {
+          "symbol": "R_bobine",
+          "meaning": "résistance de la bobine, en ohms"
+        }
+      ]
+    },
+    "analogy": "Comme demander à quelqu'un de costaud d'ouvrir une lourde porte : un petit signe suffit, c'est lui qui fournit l'effort."
+  },
+  {
+    "id": "2026-12-19-0312-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "frottement",
+    "title": "Le frottement",
+    "source": "HyperPhysics (Georgia State University), Friction",
+    "kind": "lecture",
+    "body": "Quand un objet glisse, le frottement (friction) s'oppose au mouvement. Sa force est proportionnelle à la force qui presse les deux surfaces l'une contre l'autre, et dépend des matériaux via un coefficient μ.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = μ × N",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force de frottement, en newtons (N)"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "coefficient de frottement, sans unité, propre aux deux matériaux"
+        },
+        {
+          "symbol": "N",
+          "meaning": "force normale qui presse les surfaces, en newtons"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-informatique-1",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "union-find",
+    "title": "Les ensembles disjoints",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre « Data Structures for Disjoint Sets »",
+    "kind": "lecture",
+    "body": "La structure union-find (disjoint sets) range des éléments en groupes. find dit à quel groupe appartient un élément, union fusionne deux groupes. Avec l'union par rang et la compression de chemin, chaque opération coûte presque une constante.",
+    "diagram": {
+      "type": "formule",
+      "expression": "coût total = O(m · α(n))",
+      "legend": [
+        {
+          "symbol": "m",
+          "meaning": "nombre d'opérations find et union"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments"
+        },
+        {
+          "symbol": "α(n)",
+          "meaning": "fonction qui croît si lentement qu'elle reste ≤ 4 en pratique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vrille",
+    "title": "La vrille",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aerodynamics of Flight",
+    "kind": "lecture",
+    "body": "Une vrille (spin) est un décrochage aggravé qui fait tourner l'avion sur lui-même en descendant (autorotation). Les deux ailes sont décrochées, mais l'une plus que l'autre : elle porte moins et freine plus, ce qui entretient la rotation.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Portance des deux ailes pendant une vrille :",
+      "items": [
+        {
+          "label": "Aile la moins décrochée",
+          "value": 60
+        },
+        {
+          "label": "Aile la plus décrochée",
+          "value": 30
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "pilotage-activations",
+    "title": "Piloter un LLM, réponse après réponse",
+    "source": "arXiv cs.AI, « Reliable Activation Steering under Sampling » (https://arxiv.org/abs/2612.27282) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Le pilotage des activations (activation steering) oriente un modèle de langage sans toucher à ses poids. Mais un même prompt donne des réponses tirées au hasard, et le pilotage rate parfois. Une méthode apprise par renforcement le rend bien plus fiable.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Chance que 8 réponses au même prompt réussissent toutes (suppression du refus) :",
+      "items": [
+        {
+          "label": "Meilleures méthodes précédentes",
+          "value": 30.1
+        },
+        {
+          "label": "Nouvelle méthode",
+          "value": 85.6
+        }
+      ],
+      "caption": "En %, chiffres de l'article"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "quantification",
+    "title": "Défi : 7 milliards de poids",
+    "source": "Hugging Face, documentation sur la quantification",
+    "kind": "defi",
+    "question": "Un modèle de 7 milliards de paramètres est stocké en float16 (2 octets par poids). Quelle mémoire faut-il pour ses poids ?",
+    "choices": [
+      "3,5 Go",
+      "7 Go",
+      "14 Go",
+      "28 Go"
+    ],
+    "answer": 2,
+    "explanation": "7 milliards × 2 octets = 14 milliards d'octets, soit 14 Go. En int8 (1 octet), il en faudrait moitié moins : 7 Go."
+  },
+  {
+    "id": "2026-12-19-0312-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "filtre-complementaire",
+    "title": "Défi : α = 0,98",
+    "source": "Documentation ROS, imu_tools (imu_complementary_filter)",
+    "kind": "defi",
+    "question": "Avec α = 0,98, quel capteur pèse le plus dans chaque mise à jour de l'angle ?",
+    "choices": [
+      "L'accéléromètre",
+      "Le gyroscope",
+      "Les deux à égalité",
+      "Aucun, l'angle reste fixe"
+    ],
+    "answer": 1,
+    "explanation": "98 % de la nouvelle valeur vient de l'angle intégré avec le gyroscope, 2 % de l'accéléromètre. Ces 2 % suffisent, pas après pas, à effacer la dérive du gyroscope."
+  },
+  {
+    "id": "2026-12-19-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "relais",
+    "title": "Défi : une bobine de 70 Ω",
+    "source": "Documentation Arduino",
+    "kind": "defi",
+    "question": "Une bobine de relais de 70 Ω sous 5 V tire environ 71 mA. Une broche d'Arduino Uno supporte 40 mA au maximum. Que faire ?",
+    "choices": [
+      "Brancher la bobine directement sur la broche",
+      "Commander la bobine par un transistor",
+      "Brancher deux broches en série",
+      "Baisser la tension de la broche à 1 V"
+    ],
+    "answer": 1,
+    "explanation": "71 mA dépasse la limite de la broche. La broche commande un transistor, et c'est lui qui laisse passer le courant de la bobine depuis l'alimentation."
+  },
+  {
+    "id": "2026-12-19-0312-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "frottement",
+    "title": "Défi : une caisse deux fois plus lourde",
+    "source": "HyperPhysics (Georgia State University), Friction",
+    "kind": "defi",
+    "question": "On fait glisser sur un sol plat une caisse deux fois plus lourde, avec les mêmes matériaux. Que devient la force de frottement ?",
+    "choices": [
+      "Elle reste la même",
+      "Elle double",
+      "Elle est divisée par deux",
+      "Elle quadruple"
+    ],
+    "answer": 1,
+    "explanation": "Sur un sol plat, la force normale N égale le poids : elle double. Avec le même μ, F = μ × N double aussi."
+  },
+  {
+    "id": "2026-12-19-0312-informatique-2",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "union-find",
+    "title": "Défi : la compression de chemin",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre « Data Structures for Disjoint Sets »",
+    "kind": "defi",
+    "question": "Chaque groupe est un arbre dont la racine représente le groupe. Après find(x) avec compression de chemin, que devient le chemin parcouru ?",
+    "choices": [
+      "Il est supprimé du groupe",
+      "Chaque nœud du chemin pointe directement vers la racine",
+      "La racine devient x",
+      "Le chemin est inversé"
+    ],
+    "answer": 1,
+    "explanation": "find(x) remonte jusqu'à la racine, puis rattache directement à elle chaque nœud croisé. Les prochaines recherches sur ces nœuds n'ont plus qu'un saut à faire."
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vrille",
+    "title": "Défi : avant la vrille",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aerodynamics of Flight",
+    "kind": "defi",
+    "question": "Quelle condition faut-il d'abord réunir pour qu'un avion parte en vrille ?",
+    "choices": [
+      "Voler très vite",
+      "Avoir les ailes décrochées",
+      "Couper le moteur",
+      "Voler sur le dos"
+    ],
+    "answer": 1,
+    "explanation": "La vrille est un décrochage aggravé : sans aile décrochée, pas de vrille. Elle survient quand un mouvement de lacet s'ajoute au décrochage."
+  },
+  {
+    "id": "2026-12-19-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "radioactivite",
+    "title": "Défi : une désintégration alpha-bêta",
+    "source": "Physics World, « New form of radioactive decay may have been hiding in plain sight » (https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/)",
+    "kind": "defi",
+    "question": "Des physiciens proposent une nouvelle forme de radioactivité, la désintégration « alpha-bêta ». Que ferait-elle ?",
+    "choices": [
+      "Elle réunirait deux mécanismes connus en un seul processus quantique",
+      "Elle rendrait un noyau stable plus lourd",
+      "Elle remplacerait la désintégration alpha",
+      "Elle produirait de la lumière visible"
+    ],
+    "answer": 0,
+    "explanation": "La désintégration alpha et la désintégration bêta sont deux mécanismes connus. La proposition : les combiner en un seul processus quantique, qui serait peut-être passé inaperçu jusqu'ici."
+  },
+  {
+    "id": "2026-12-19-0312-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "distillation",
+    "title": "La distillation",
+    "source": "Hugging Face, DistilBERT",
+    "kind": "lecture",
+    "body": "En distillation (knowledge distillation), un petit modèle élève apprend à imiter les probabilités d'un grand modèle professeur. DistilBERT, distillé depuis BERT, est 40 % plus petit et garde 97 % de ses performances.",
+    "diagram": {
+      "type": "barres",
+      "intro": "DistilBERT comparé à BERT (BERT = 100) :",
+      "items": [
+        {
+          "label": "Taille",
+          "value": 60
+        },
+        {
+          "label": "Performances",
+          "value": 97
+        }
+      ],
+      "caption": "Chiffres annoncés par Hugging Face pour DistilBERT"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "trajectoire-cubique",
+    "title": "La trajectoire cubique",
+    "source": "Lynch & Park, Modern Robotics, chapitre 9",
+    "kind": "lecture",
+    "body": "Pour aller d'un point à un autre en un temps T, on fait suivre au robot un polynôme de degré 3 (cubic time scaling). Ses 4 coefficients imposent la position de départ, celle d'arrivée, et une vitesse nulle aux deux bouts.",
+    "diagram": {
+      "type": "formule",
+      "expression": "s(t) = a₀ + a₁t + a₂t² + a₃t³",
+      "legend": [
+        {
+          "symbol": "s(t)",
+          "meaning": "avancement sur le trajet, de 0 (départ) à 1 (arrivée)"
+        },
+        {
+          "symbol": "t",
+          "meaning": "temps, de 0 à T"
+        },
+        {
+          "symbol": "a₀…a₃",
+          "meaning": "coefficients fixés par les 4 conditions aux bouts"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "montage-suiveur",
+    "title": "Le montage suiveur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 4",
+    "kind": "lecture",
+    "body": "Relié sortie sur entrée inverseuse, un amplificateur opérationnel recopie sa tension d'entrée : c'est le suiveur (voltage follower). Il ne tire presque aucun courant de la source et peut fournir du courant à la charge : il sert de tampon (buffer).",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_sortie = V_entrée",
+      "legend": [
+        {
+          "symbol": "V_entrée",
+          "meaning": "tension sur l'entrée non inverseuse (+)"
+        },
+        {
+          "symbol": "V_sortie",
+          "meaning": "tension de sortie, reliée à l'entrée (−)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "diffraction",
+    "title": "La diffraction",
+    "source": "HyperPhysics (Georgia State University), Single Slit Diffraction",
+    "kind": "lecture",
+    "body": "Une onde qui passe par une ouverture s'étale derrière elle : c'est la diffraction. L'effet est marqué quand l'ouverture est comparable à la longueur d'onde, et presque invisible quand elle est beaucoup plus grande.",
+    "diagram": {
+      "type": "formule",
+      "expression": "sin θ = λ / a",
+      "legend": [
+        {
+          "symbol": "θ",
+          "meaning": "angle du premier minimum, mesure de l'étalement"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "longueur d'onde"
+        },
+        {
+          "symbol": "a",
+          "meaning": "largeur de la fente"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "bellman-ford",
+    "title": "L'algorithme de Bellman-Ford",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre « Single-Source Shortest Paths »",
+    "kind": "lecture",
+    "body": "Bellman-Ford trouve les plus courts chemins même avec des poids négatifs, là où Dijkstra échoue. Il relâche (relax) toutes les arêtes, V − 1 fois de suite. Plus lent que Dijkstra, il détecte en plus les cycles de poids négatif.",
+    "diagram": {
+      "type": "formule",
+      "expression": "temps = O(V × E)",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "nombre de sommets"
+        },
+        {
+          "symbol": "E",
+          "meaning": "nombre d'arêtes, toutes relâchées à chaque passe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "givrage-carburateur",
+    "title": "Le givrage du carburateur",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aircraft Systems",
+    "kind": "lecture",
+    "body": "Dans un carburateur, la baisse de pression et l'évaporation de l'essence refroidissent fortement l'air. L'humidité peut y geler et boucher le passage, même par temps doux (carburetor icing). Le réchauffage carburateur (carburetor heat) fait fondre cette glace.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Température extérieure, en °C :",
+      "items": [
+        {
+          "label": "Givrage probable en dessous de",
+          "value": 21
+        },
+        {
+          "label": "Givrage encore possible jusqu'à",
+          "value": 38
+        }
+      ],
+      "caption": "Avec une forte humidité (FAA)"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "communication-quantique",
+    "title": "Des photons un par un depuis un avion",
+    "source": "NASA, « NASA Takes Quantum Communications to Skies » (https://www.nasa.gov/aeronautics/quantum-communications-first/)",
+    "kind": "lecture",
+    "body": "Au centre Glenn de la NASA, des chercheurs ont envoyé des particules de lumière (photons) une par une entre un avion et une station au sol, une première pour des chercheurs américains. Un pas vers des communications quantiques sécurisées passant par des avions.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = h × f",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie d'un seul photon, le plus petit paquet de lumière"
+        },
+        {
+          "symbol": "h",
+          "meaning": "constante de Planck"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence de la lumière"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "distillation",
+    "title": "Défi : ce que copie l'élève",
+    "source": "Hugging Face, DistilBERT",
+    "kind": "defi",
+    "question": "En distillation, qu'est-ce que le petit modèle élève apprend à reproduire ?",
+    "choices": [
+      "Les poids exacts du professeur",
+      "Les probabilités de sortie du professeur",
+      "Le code source du professeur",
+      "Uniquement les erreurs du professeur"
+    ],
+    "answer": 1,
+    "explanation": "L'élève est entraîné sur les probabilités que donne le professeur pour chaque réponse : elles disent aussi quelles réponses sont presque bonnes, ce qu'une simple étiquette ne dit pas."
+  },
+  {
+    "id": "2026-12-19-0312-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "trajectoire-cubique",
+    "title": "Défi : pourquoi pas une droite ?",
+    "source": "Lynch & Park, Modern Robotics, chapitre 9",
+    "kind": "defi",
+    "question": "Pourquoi ne pas faire avancer s(t) à vitesse constante, de 0 à 1, dès t = 0 ?",
+    "choices": [
+      "Le trajet serait plus long",
+      "La vitesse sauterait d'un coup de 0 à sa valeur : accélération infinie",
+      "Le robot n'arriverait jamais",
+      "Les moteurs tourneraient à l'envers"
+    ],
+    "answer": 1,
+    "explanation": "Partir d'emblée à vitesse constante demande de passer de l'arrêt à cette vitesse en un instant, donc une accélération infinie. Le polynôme de degré 3 démarre et s'arrête avec une vitesse nulle."
+  },
+  {
+    "id": "2026-12-19-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "montage-suiveur",
+    "title": "Défi : un gain de 1, à quoi bon ?",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 4",
+    "kind": "defi",
+    "question": "Le suiveur ne change pas la tension. Pourquoi le placer entre un capteur fragile et une charge ?",
+    "choices": [
+      "Pour doubler la tension",
+      "Pour que la charge ne tire pas de courant sur le capteur",
+      "Pour inverser le signal",
+      "Pour filtrer le bruit à 50 Hz"
+    ],
+    "answer": 1,
+    "explanation": "Le suiveur a une impédance d'entrée très grande : il ne prélève presque rien au capteur. C'est lui qui fournit le courant demandé par la charge, sans fausser la tension du capteur."
+  },
+  {
+    "id": "2026-12-19-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "diffraction",
+    "title": "Défi : derrière la porte",
+    "source": "HyperPhysics (Georgia State University), Single Slit Diffraction",
+    "kind": "defi",
+    "question": "Par une porte ouverte, on entend quelqu'un caché sur le côté, mais on ne le voit pas. Pourquoi ?",
+    "choices": [
+      "Le son va plus vite que la lumière",
+      "La longueur d'onde du son est proche de la taille de la porte, celle de la lumière est bien plus petite",
+      "La lumière ne traverse pas l'air",
+      "Le son ne se diffracte jamais"
+    ],
+    "answer": 1,
+    "explanation": "Le son audible a des longueurs d'onde de l'ordre du mètre, comme la porte : il s'étale beaucoup. La lumière visible, vers 0,5 µm, ne s'étale presque pas par une ouverture aussi large."
+  },
+  {
+    "id": "2026-12-19-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "bellman-ford",
+    "title": "Défi : encore une amélioration",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre « Single-Source Shortest Paths »",
+    "kind": "defi",
+    "question": "Après les V − 1 passes, une arête permet encore de raccourcir une distance. Qu'est-ce que cela signifie ?",
+    "choices": [
+      "Il faut faire une passe de plus",
+      "Le graphe contient un cycle de poids négatif atteignable",
+      "Le graphe n'est pas connexe",
+      "Tout va bien, c'est normal"
+    ],
+    "answer": 1,
+    "explanation": "Sans cycle négatif, un plus court chemin a au plus V − 1 arêtes : tout est fixé après V − 1 passes. Si une distance baisse encore, un cycle négatif permet de la faire baisser sans fin."
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "givrage-carburateur",
+    "title": "Défi : le premier signe",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aircraft Systems",
+    "kind": "defi",
+    "question": "Sur un avion à hélice à pas fixe, quel est le premier signe d'un givrage du carburateur ?",
+    "choices": [
+      "Une hausse du régime moteur",
+      "Une baisse du régime moteur (tr/min)",
+      "Une fumée blanche à l'échappement",
+      "Une alarme de décrochage"
+    ],
+    "answer": 1,
+    "explanation": "La glace réduit le passage de l'air et du carburant : le moteur perd de la puissance et le compte-tours baisse. Il faut alors tirer le réchauffage carburateur."
+  },
+  {
+    "id": "2026-12-19-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "navigation-magnetique",
+    "title": "Défi : naviguer sans GPS",
+    "source": "MIT News, « Quantum magnetic sensor enables navigation in GPS-denied environments » (https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218)",
+    "kind": "defi",
+    "question": "Le Lincoln Laboratory du MIT a mis au point un capteur magnétique quantique pour naviguer sans GPS. Sur quoi s'appuie-t-il ?",
+    "choices": [
+      "Sur les signaux des antennes-relais",
+      "Sur les champs magnétiques de la Terre",
+      "Sur la position des étoiles",
+      "Sur un radar"
+    ],
+    "answer": 1,
+    "explanation": "Le capteur mesure les champs magnétiques de la Terre pour se repérer, là où le GPS est indisponible. La technologie vient d'être transférée à l'industrie."
+  },
+  {
+    "id": "2026-12-19-0312-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "melange-experts",
+    "title": "Le mélange d'experts",
+    "source": "Hugging Face, Mixture of Experts Explained",
+    "kind": "lecture",
+    "body": "Dans un mélange d'experts (mixture of experts), une couche contient plusieurs sous-réseaux. Un routeur (router) choisit pour chaque token les quelques experts à utiliser : le modèle a beaucoup de poids, mais n'en calcule qu'une partie à chaque fois.",
+    "diagram": {
+      "type": "formule",
+      "expression": "y = Σ G(x)ᵢ · Eᵢ(x)",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "le token qui entre dans la couche"
+        },
+        {
+          "symbol": "G(x)ᵢ",
+          "meaning": "poids donné par le routeur à l'expert i, nul pour la plupart"
+        },
+        {
+          "symbol": "Eᵢ(x)",
+          "meaning": "sortie de l'expert i"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "filtre-kalman",
+    "title": "Le filtre de Kalman",
+    "source": "Documentation ROS, robot_localization",
+    "kind": "lecture",
+    "body": "Le filtre de Kalman (Kalman filter) prédit l'état du robot avec son modèle, puis le corrige avec la mesure. Le gain K dose la correction selon la confiance : prédiction fiable, K petit ; capteur fiable, K grand. Le paquet robot_localization de ROS l'utilise.",
+    "diagram": {
+      "type": "formule",
+      "expression": "x̂ = x̂_prédit + K · (z − x̂_prédit)",
+      "legend": [
+        {
+          "symbol": "x̂",
+          "meaning": "état estimé après correction"
+        },
+        {
+          "symbol": "x̂_prédit",
+          "meaning": "état prédit par le modèle"
+        },
+        {
+          "symbol": "z",
+          "meaning": "mesure du capteur"
+        },
+        {
+          "symbol": "K",
+          "meaning": "gain de Kalman, entre 0 et 1 dans un cas simple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "interruption",
+    "title": "Les interruptions",
+    "source": "Documentation Arduino, attachInterrupt()",
+    "kind": "lecture",
+    "body": "Une interruption (interrupt) suspend le programme dès qu'une broche change d'état, exécute une petite fonction, puis reprend. Plus besoin de surveiller la broche en boucle. Cette fonction doit rester courte : delay() n'y fonctionne pas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "attachInterrupt(digitalPinToInterrupt(2), f, RISING)",
+      "legend": [
+        {
+          "symbol": "2",
+          "meaning": "broche surveillée"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fonction appelée à chaque événement"
+        },
+        {
+          "symbol": "RISING",
+          "meaning": "déclenche sur un front montant (aussi FALLING, CHANGE, LOW)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "choc-elastique",
+    "title": "Le choc élastique",
+    "source": "HyperPhysics (Georgia State University), Elastic Collisions",
+    "kind": "lecture",
+    "body": "Dans un choc élastique (elastic collision), rien ne se perd en chaleur ou en déformation : la quantité de mouvement et l'énergie cinétique totales sont les mêmes avant et après. Deux boules de billard s'en approchent.",
+    "diagram": {
+      "type": "formule",
+      "expression": "p_avant = p_après  et  Ec_avant = Ec_après",
+      "legend": [
+        {
+          "symbol": "p",
+          "meaning": "quantité de mouvement totale, somme des m × v"
+        },
+        {
+          "symbol": "Ec",
+          "meaning": "énergie cinétique totale, somme des ½ m v²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cookie-http",
+    "title": "Le cookie",
+    "source": "MDN Web Docs, Using HTTP cookies",
+    "kind": "lecture",
+    "body": "HTTP ne se souvient de rien d'une requête à l'autre. Le serveur envoie donc un cookie dans l'en-tête Set-Cookie ; le navigateur le renvoie ensuite dans l'en-tête Cookie de chaque requête vers ce site, par exemple pour garder une session ouverte.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Set-Cookie: session=a3f9; Secure; HttpOnly",
+      "legend": [
+        {
+          "symbol": "session=a3f9",
+          "meaning": "nom et valeur du cookie"
+        },
+        {
+          "symbol": "Secure",
+          "meaning": "envoyé seulement en HTTPS"
+        },
+        {
+          "symbol": "HttpOnly",
+          "meaning": "illisible par le JavaScript de la page"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "turbulence-sillage",
+    "title": "La turbulence de sillage",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Airport Operations",
+    "kind": "lecture",
+    "body": "Toute aile qui porte laisse derrière elle deux tourbillons de bout d'aile (wingtip vortices) : c'est la turbulence de sillage. Ils descendent lentement derrière l'avion et peuvent retourner un appareil plus petit qui les traverse.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Force des tourbillons selon l'avion qui les crée :",
+      "items": [
+        {
+          "label": "Lourd, lisse, lent",
+          "value": 100
+        },
+        {
+          "label": "Léger, lisse, lent",
+          "value": 50
+        },
+        {
+          "label": "Lourd, volets sortis, rapide",
+          "value": 40
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "geothermie",
+    "title": "Une centrale au fond de la mer",
+    "source": "IEEE Spectrum, « Why Tonga Is Betting on Underwater Volcano Power » (https://spectrum.ieee.org/tonga-offshore-geothermal)",
+    "kind": "lecture",
+    "body": "Pour se passer du diesel importé, Tonga mise sur une centrale sous-marine : elle puise un fluide chaud dans un puits au fond de la mer, près d'un volcan, et un générateur sous-marin en fait de l'électricité envoyée à terre par câble. Posée au fond, elle échappe aux tempêtes.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Puissance prévue, en mégawatts (MW) :",
+      "items": [
+        {
+          "label": "Premier système (fin 2027)",
+          "value": 2
+        },
+        {
+          "label": "Jusqu'à six systèmes",
+          "value": 12
+        }
+      ],
+      "caption": "Chiffres de l'article"
+    }
+  },
+  {
+    "id": "2026-12-19-0312-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "melange-experts",
+    "title": "Défi : 2 experts sur 8",
+    "source": "Hugging Face, Mixture of Experts Explained",
+    "kind": "defi",
+    "question": "Une couche a 8 experts et le routeur en active 2 par token. Pourquoi le calcul coûte-t-il moins cher que si les 8 servaient ?",
+    "choices": [
+      "Les experts inactifs ne sont pas calculés pour ce token",
+      "Les 8 experts partagent les mêmes poids",
+      "Le routeur supprime des tokens",
+      "Les experts travaillent en 8 bits"
+    ],
+    "answer": 0,
+    "explanation": "Quand le routeur donne un poids nul à un expert, sa sortie ne compte pas : inutile de la calculer. Seuls 2 experts sur 8 font le calcul pour ce token."
+  },
+  {
+    "id": "2026-12-19-0312-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "filtre-kalman",
+    "title": "Défi : un capteur très bruité",
+    "source": "Documentation ROS, robot_localization",
+    "kind": "defi",
+    "question": "Le capteur devient très bruité alors que le modèle reste fiable. Que devient le gain K ?",
+    "choices": [
+      "Il se rapproche de 0",
+      "Il se rapproche de 1",
+      "Il devient négatif",
+      "Il ne change pas"
+    ],
+    "answer": 0,
+    "explanation": "Avec K proche de 0, l'estimation suit surtout la prédiction et ne bouge presque pas avec la mesure : c'est ce qu'il faut quand la mesure est peu fiable."
+  },
+  {
+    "id": "2026-12-19-0312-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "interruption",
+    "title": "Défi : les broches du Uno",
+    "source": "Documentation Arduino, attachInterrupt()",
+    "kind": "defi",
+    "question": "Sur un Arduino Uno, quelles broches numériques peuvent déclencher une interruption avec attachInterrupt() ?",
+    "choices": [
+      "Toutes, de 0 à 13",
+      "Seulement 2 et 3",
+      "Seulement 13",
+      "Aucune, seulement les broches analogiques"
+    ],
+    "answer": 1,
+    "explanation": "Sur le Uno, seules les broches 2 et 3 sont reliées à une interruption externe. digitalPinToInterrupt() traduit le numéro de broche en numéro d'interruption."
+  },
+  {
+    "id": "2026-12-19-0312-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "choc-elastique",
+    "title": "Défi : la boule qui s'arrête",
+    "source": "HyperPhysics (Georgia State University), Elastic Collisions",
+    "kind": "defi",
+    "question": "Une boule frappe de face une boule identique immobile, en choc élastique. Que se passe-t-il ?",
+    "choices": [
+      "Les deux repartent ensemble à mi-vitesse",
+      "La première s'arrête, la seconde part à sa vitesse",
+      "La première rebondit en arrière à la même vitesse",
+      "Aucune ne bouge"
+    ],
+    "answer": 1,
+    "explanation": "À masses égales, seul l'échange des vitesses conserve à la fois la quantité de mouvement et l'énergie cinétique. Partir ensemble à mi-vitesse conserverait p, mais perdrait la moitié de l'énergie."
+  },
+  {
+    "id": "2026-12-19-0312-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cookie-http",
+    "title": "Défi : un script malveillant",
+    "source": "MDN Web Docs, Using HTTP cookies",
+    "kind": "defi",
+    "question": "Un script injecté dans la page essaie de lire le cookie de session avec document.cookie. Quel attribut l'en empêche ?",
+    "choices": [
+      "Secure",
+      "HttpOnly",
+      "Max-Age",
+      "Path"
+    ],
+    "answer": 1,
+    "explanation": "Un cookie HttpOnly est envoyé au serveur avec les requêtes, mais document.cookie ne le voit pas. Secure, lui, empêche seulement l'envoi sur une connexion non chiffrée."
+  },
+  {
+    "id": "2026-12-19-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "turbulence-sillage",
+    "title": "Défi : le pire sillage",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Airport Operations",
+    "kind": "defi",
+    "question": "Quel avion crée la turbulence de sillage la plus forte ?",
+    "choices": [
+      "Léger, volets sortis, rapide",
+      "Lourd, lisse (volets rentrés), lent",
+      "Léger, lisse, rapide",
+      "Lourd, volets sortis, rapide"
+    ],
+    "answer": 1,
+    "explanation": "Les tourbillons viennent de la portance. Ils sont les plus forts quand l'avion est lourd, lisse et lent : il doit alors produire beaucoup de portance avec une grande incidence."
+  },
+  {
+    "id": "2026-12-19-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "robot-souple",
+    "title": "Défi : le bras souple en boucle",
+    "source": "arXiv cs.RO, « Online Predictive Coding for Adaptive Shape Control of Soft Robots » (https://arxiv.org/abs/2612.27250) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Sur un bras souple tiré par des câbles, que se passe-t-il si l'on ferme naïvement la boucle autour d'une commande récurrente apprise ?",
+    "choices": [
+      "Le suivi devient parfait",
+      "Le suivi devient moins bon qu'en boucle ouverte",
+      "Le bras devient rigide",
+      "Rien ne change"
+    ],
+    "answer": 1,
+    "explanation": "Les chercheurs montrent que boucler naïvement dégrade le suivi de forme, pire qu'en boucle ouverte. Une correction de la consigne guidée par un apprentissage en ligne, elle, rétablit et améliore le suivi."
+  }
+]
