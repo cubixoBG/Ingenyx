@@ -78,7 +78,13 @@
       "La distillation",
       "Défi : ce que copie l'élève",
       "Le mélange d'experts",
-      "Défi : 2 experts sur 8"
+      "Défi : 2 experts sur 8",
+      "La fusion de paires (BPE)",
+      "Défi : la première fusion",
+      "Le coût de l'attention",
+      "Défi : un texte trois fois plus long",
+      "La perplexité",
+      "Défi : un modèle qui ne sait rien"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -158,7 +164,13 @@
       "La trajectoire cubique",
       "Défi : pourquoi pas une droite ?",
       "Le filtre de Kalman",
-      "Défi : un capteur très bruité"
+      "Défi : un capteur très bruité",
+      "L'axe de vis",
+      "Défi : une rotation pure",
+      "Le produit d'exponentielles",
+      "Défi : tous les angles à zéro",
+      "L'ellipsoïde de manipulabilité",
+      "Défi : un ellipsoïde aplati"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -237,7 +249,13 @@
       "Le montage suiveur",
       "Défi : un gain de 1, à quoi bon ?",
       "Les interruptions",
-      "Défi : les broches du Uno"
+      "Défi : les broches du Uno",
+      "Le comparateur",
+      "Défi : 2 V contre 3 V",
+      "Le pont de Wheatstone",
+      "Défi : trouver Rₓ",
+      "La résistance du MOSFET passant",
+      "Défi : 10 A dans 10 mΩ"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -317,7 +335,13 @@
       "La diffraction",
       "Défi : derrière la porte",
       "Le choc élastique",
-      "Défi : la boule qui s'arrête"
+      "Défi : la boule qui s'arrête",
+      "Une charge qui tourne en rond",
+      "Défi : champ doublé",
+      "Le moment d'inertie",
+      "Défi : la masse plus loin",
+      "Les battements",
+      "Défi : 440 et 444 Hz"
     ],
     "informatique": [
       "Bits et octets",
@@ -397,7 +421,13 @@
       "L'algorithme de Bellman-Ford",
       "Défi : encore une amélioration",
       "Le cookie",
-      "Défi : un script malveillant"
+      "Défi : un script malveillant",
+      "L'arbre rouge-noir",
+      "Défi : des clés déjà triées",
+      "Le théorème maître",
+      "Défi : T(n) = T(n/2) + 1",
+      "Le WebSocket",
+      "Défi : un chat en direct"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -477,7 +507,13 @@
       "Le givrage du carburateur",
       "Défi : le premier signe",
       "La turbulence de sillage",
-      "Défi : le pire sillage"
+      "Défi : le pire sillage",
+      "La marge statique",
+      "Défi : CG derrière le point neutre",
+      "La polaire de traînée",
+      "Défi : la finesse maximale",
+      "La postcombustion",
+      "Défi : pourquoi pas tout le temps ?"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -555,7 +591,13 @@
       "Des photons un par un depuis un avion",
       "Défi : naviguer sans GPS",
       "Une centrale au fond de la mer",
-      "Défi : le bras souple en boucle"
+      "Défi : le bras souple en boucle",
+      "Un seul LoRA pour tous les niveaux",
+      "Défi : de l'oxygène liquide en orbite",
+      "Des ailes basculantes à l'essai",
+      "Défi : le microscope électronique",
+      "Coller au lieu de coudre",
+      "Défi : les métamatériaux"
     ]
   },
   "liens": [
@@ -634,6 +676,12 @@
     "https://spectrum.ieee.org/tonga-offshore-geothermal",
     "https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/",
     "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-    "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
+    "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+    "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+    "https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/",
+    "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+    "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
   ]
 }

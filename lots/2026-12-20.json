@@ -1,0 +1,994 @@
+[
+  {
+    "id": "2026-12-20-0311-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "bpe",
+    "title": "La fusion de paires (BPE)",
+    "source": "Hugging Face, cours LLM, chapitre 6 (tokeniseurs)",
+    "kind": "lecture",
+    "body": "Le codage par paires d'octets (byte pair encoding, BPE) construit le vocabulaire des tokens pas à pas : il compte les paires de symboles voisins dans un corpus et fusionne la plus fréquente en un nouveau symbole. Il recommence jusqu'à la taille de vocabulaire voulue.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Fréquence des paires voisines dans un petit corpus :",
+      "items": [
+        {
+          "label": "« e »+« s »",
+          "value": 80
+        },
+        {
+          "label": "« l »+« e »",
+          "value": 55
+        },
+        {
+          "label": "« t »+« e »",
+          "value": 30
+        },
+        {
+          "label": "« a »+« s »",
+          "value": 15
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    },
+    "analogy": "Comme une abréviation qu'on invente pour le groupe de lettres qu'on écrit le plus souvent."
+  },
+  {
+    "id": "2026-12-20-0311-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "axe-de-vis",
+    "title": "L'axe de vis",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3",
+    "kind": "lecture",
+    "body": "Tout déplacement d'un solide peut s'écrire comme une rotation autour d'un axe combinée à une translation le long de ce même axe : c'est un mouvement de vis (screw motion). Le pas h dit de combien on avance par radian tourné.",
+    "diagram": {
+      "type": "formule",
+      "expression": "𝒱 = 𝒮 · θ̇",
+      "legend": [
+        {
+          "symbol": "𝒱",
+          "meaning": "torsion (twist) : vitesses angulaire et linéaire du solide"
+        },
+        {
+          "symbol": "𝒮",
+          "meaning": "axe de vis (screw axis), de pas h"
+        },
+        {
+          "symbol": "θ̇",
+          "meaning": "vitesse de rotation autour de l'axe"
+        }
+      ]
+    },
+    "analogy": "Comme une vis qu'on serre : elle tourne et avance en même temps."
+  },
+  {
+    "id": "2026-12-20-0311-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "comparateur",
+    "title": "Le comparateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 4",
+    "kind": "lecture",
+    "body": "Un comparateur (comparator) compare deux tensions. Si l'entrée + est plus haute que l'entrée −, la sortie bascule à l'état haut ; sinon, à l'état bas. Il n'y a pas d'état intermédiaire utile.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V+ > V− ⇒ sortie haute",
+      "legend": [
+        {
+          "symbol": "V+",
+          "meaning": "tension sur l'entrée non inverseuse"
+        },
+        {
+          "symbol": "V−",
+          "meaning": "tension sur l'entrée inverseuse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-physique-1",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "rayon-cyclotron",
+    "title": "Une charge qui tourne en rond",
+    "source": "HyperPhysics (Georgia State University), « Magnetic Force »",
+    "kind": "lecture",
+    "body": "Une particule chargée lancée perpendiculairement à un champ magnétique uniforme décrit un cercle : la force magnétique est toujours perpendiculaire à sa vitesse. Le rayon dépend de sa masse, de sa vitesse, de sa charge et du champ.",
+    "diagram": {
+      "type": "formule",
+      "expression": "r = m · v / (|q| · B)",
+      "legend": [
+        {
+          "symbol": "r",
+          "meaning": "rayon du cercle (m)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse de la particule (kg)"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse (m/s)"
+        },
+        {
+          "symbol": "q",
+          "meaning": "charge (C)"
+        },
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique (T)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-informatique-1",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "arbre-rouge-noir",
+    "title": "L'arbre rouge-noir",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 13",
+    "kind": "lecture",
+    "body": "Un arbre binaire de recherche peut dégénérer en longue chaîne. L'arbre rouge-noir (red-black tree) colore ses nœuds et impose des règles qui le gardent équilibré : sa hauteur reste en O(log n).",
+    "diagram": {
+      "type": "formule",
+      "expression": "h ≤ 2 · log₂(n + 1)",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "hauteur de l'arbre"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de nœuds internes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "marge-statique",
+    "title": "La marge statique",
+    "source": "Anderson, Introduction to Flight, chapitre 7",
+    "kind": "lecture",
+    "body": "Le point neutre est le point autour duquel le moment de tangage de l'avion ne change pas quand l'incidence varie. Pour qu'un avion soit stable en tangage, son centre de gravité doit être devant. La distance entre les deux, en fraction de la corde, est la marge statique (static margin).",
+    "diagram": {
+      "type": "formule",
+      "expression": "marge statique = (x_n − x_cg) / c̄",
+      "legend": [
+        {
+          "symbol": "x_n",
+          "meaning": "position du point neutre"
+        },
+        {
+          "symbol": "x_cg",
+          "meaning": "position du centre de gravité"
+        },
+        {
+          "symbol": "c̄",
+          "meaning": "corde aérodynamique moyenne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "lora",
+    "title": "Un seul LoRA pour tous les niveaux",
+    "source": "Blog Hugging Face, « The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level » (https://huggingface.co/blog/qwen4-harness-adapters)",
+    "kind": "lecture",
+    "body": "Le blog Hugging Face présente un adaptateur LoRA unique pour Qwen4, pensé pour la programmation par agents (agentic coding) à chaque niveau de raisonnement. Rappel : LoRA adapte un modèle en n'entraînant que deux petites matrices ajoutées à ses poids figés.",
+    "diagram": {
+      "type": "formule",
+      "expression": "W' = W + B · A",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "poids d'origine, figés"
+        },
+        {
+          "symbol": "B · A",
+          "meaning": "produit de deux petites matrices entraînées (rang faible)"
+        },
+        {
+          "symbol": "W'",
+          "meaning": "poids effectifs du modèle adapté"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "bpe",
+    "title": "Défi : la première fusion",
+    "source": "Hugging Face, cours LLM, chapitre 6 (tokeniseurs)",
+    "kind": "defi",
+    "question": "Au premier tour, quelle paire de symboles l'algorithme BPE fusionne-t-il ?",
+    "choices": [
+      "La paire la plus rare",
+      "La paire la plus fréquente dans le corpus",
+      "La première paire du texte",
+      "Une paire tirée au hasard"
+    ],
+    "answer": 1,
+    "explanation": "Le BPE fusionne toujours la paire voisine la plus fréquente : les suites de lettres courantes deviennent ainsi des tokens uniques."
+  },
+  {
+    "id": "2026-12-20-0311-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "axe-de-vis",
+    "title": "Défi : une rotation pure",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3",
+    "kind": "defi",
+    "question": "Un solide tourne autour d'un axe sans avancer le long de cet axe. Que vaut le pas h de sa vis ?",
+    "choices": [
+      "h = 0",
+      "h = 1",
+      "h est infini",
+      "h est négatif"
+    ],
+    "answer": 0,
+    "explanation": "Le pas est la translation par radian tourné. Sans translation, h = 0. Une translation pure, sans rotation, correspond au contraire à un pas infini."
+  },
+  {
+    "id": "2026-12-20-0311-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "comparateur",
+    "title": "Défi : 2 V contre 3 V",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 4",
+    "kind": "defi",
+    "question": "Un comparateur reçoit 2 V sur son entrée + et 3 V sur son entrée −. Quel est l'état de la sortie ?",
+    "choices": [
+      "Haute",
+      "Basse",
+      "À mi-chemin, 2,5 V",
+      "Elle oscille"
+    ],
+    "answer": 1,
+    "explanation": "L'entrée + (2 V) est plus basse que l'entrée − (3 V) : la sortie bascule à l'état bas."
+  },
+  {
+    "id": "2026-12-20-0311-physique-2",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "rayon-cyclotron",
+    "title": "Défi : champ doublé",
+    "source": "HyperPhysics (Georgia State University), « Magnetic Force »",
+    "kind": "defi",
+    "question": "Un électron tourne dans un champ magnétique. On double le champ B, sans changer sa vitesse. Que devient le rayon ?",
+    "choices": [
+      "Il double",
+      "Il est divisé par 2",
+      "Il est multiplié par 4",
+      "Il ne change pas"
+    ],
+    "answer": 1,
+    "explanation": "r = m·v/(|q|·B) : B est au dénominateur. Avec B deux fois plus grand, le rayon est divisé par 2."
+  },
+  {
+    "id": "2026-12-20-0311-informatique-2",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "arbre-rouge-noir",
+    "title": "Défi : des clés déjà triées",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 13",
+    "kind": "defi",
+    "question": "On insère les clés 1, 2, 3… 1 000 dans cet ordre dans un arbre binaire de recherche simple, sans rééquilibrage. Quelle est sa hauteur ?",
+    "choices": [
+      "Environ 10",
+      "Environ 20",
+      "Environ 1 000",
+      "Environ 500"
+    ],
+    "answer": 2,
+    "explanation": "Chaque clé va à droite de la précédente : l'arbre devient une chaîne de hauteur proche de 1 000. Un arbre rouge-noir resterait sous 2·log₂(1 001), soit environ 20."
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "marge-statique",
+    "title": "Défi : CG derrière le point neutre",
+    "source": "Anderson, Introduction to Flight, chapitre 7",
+    "kind": "defi",
+    "question": "Un avion est chargé de sorte que son centre de gravité se trouve derrière le point neutre. Que se passe-t-il ?",
+    "choices": [
+      "Il devient plus stable en tangage",
+      "Il devient instable en tangage",
+      "Seule sa vitesse maximale change",
+      "Rien, seule la masse compte"
+    ],
+    "answer": 1,
+    "explanation": "La marge statique devient négative : une petite hausse d'incidence crée un moment qui l'augmente encore, au lieu de la corriger. L'avion est instable en tangage."
+  },
+  {
+    "id": "2026-12-20-0311-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "cryogenie",
+    "title": "Défi : de l'oxygène liquide en orbite",
+    "source": "NASA, « NASA-Supported Mission to Test Cryogenic Propellant Technologies » (https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)",
+    "kind": "defi",
+    "question": "Que va tester la charge utile LOXSAT, soutenue par la NASA, pendant neuf mois en orbite basse ?",
+    "choices": [
+      "Des technologies de gestion de fluides cryogéniques",
+      "Un nouveau moteur électrique",
+      "Des panneaux solaires pliables",
+      "Une liaison laser avec la Lune"
+    ],
+    "answer": 0,
+    "explanation": "LOXSAT (Liquid Oxygen Flight Demonstration) teste plusieurs technologies de gestion de fluides cryogéniques, c'est-à-dire très froids, utiles à la propulsion pour l'exploration lointaine."
+  },
+  {
+    "id": "2026-12-20-0311-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-cout",
+    "title": "Le coût de l'attention",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 4",
+    "kind": "lecture",
+    "body": "Dans l'auto-attention (self-attention), chaque token calcule un score avec tous les autres tokens de la séquence. Pour n tokens, il y a donc n × n scores : le coût grandit comme le carré de la longueur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "coût ∝ n² · d",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre de tokens de la séquence"
+        },
+        {
+          "symbol": "d",
+          "meaning": "dimension des vecteurs de chaque token"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "produit-exponentielles",
+    "title": "Le produit d'exponentielles",
+    "source": "Lynch & Park, Modern Robotics, chapitre 4",
+    "kind": "lecture",
+    "body": "La formule du produit d'exponentielles (product of exponentials) donne la pose de l'outil d'un bras. On part de sa pose M quand tous les angles sont à zéro, puis on applique le mouvement de vis de chaque articulation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(θ) = e^[𝒮₁]θ₁ · … · e^[𝒮ₙ]θₙ · M",
+      "legend": [
+        {
+          "symbol": "T(θ)",
+          "meaning": "pose de l'outil pour les angles θ"
+        },
+        {
+          "symbol": "𝒮ᵢ",
+          "meaning": "axe de vis de l'articulation i"
+        },
+        {
+          "symbol": "θᵢ",
+          "meaning": "angle de l'articulation i"
+        },
+        {
+          "symbol": "M",
+          "meaning": "pose de l'outil quand tous les angles valent 0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-wheatstone",
+    "title": "Le pont de Wheatstone",
+    "source": "All About Circuits, « Bridge Circuits »",
+    "kind": "lecture",
+    "body": "Le pont de Wheatstone (Wheatstone bridge) met deux diviseurs de tension côte à côte. Quand les rapports de résistances sont égaux, la tension entre leurs milieux est nulle : le pont est équilibré. On s'en sert pour mesurer une résistance inconnue.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R₁ / R₂ = R₃ / Rₓ",
+      "legend": [
+        {
+          "symbol": "R₁, R₂",
+          "meaning": "résistances du premier diviseur"
+        },
+        {
+          "symbol": "R₃",
+          "meaning": "résistance connue du second diviseur"
+        },
+        {
+          "symbol": "Rₓ",
+          "meaning": "résistance inconnue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "moment-inertie",
+    "title": "Le moment d'inertie",
+    "source": "HyperPhysics (Georgia State University), « Moment of Inertia »",
+    "kind": "lecture",
+    "body": "Le moment d'inertie (moment of inertia) mesure la résistance d'un objet à se mettre à tourner. Il dépend de la masse, mais surtout de sa distance à l'axe, qui compte au carré.",
+    "diagram": {
+      "type": "formule",
+      "expression": "I = Σ m · r²",
+      "legend": [
+        {
+          "symbol": "I",
+          "meaning": "moment d'inertie (kg·m²)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse de chaque morceau (kg)"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance de ce morceau à l'axe (m)"
+        }
+      ]
+    },
+    "analogy": "Une batte tenue par le manche est plus dure à faire tourner que tenue par le bout épais."
+  },
+  {
+    "id": "2026-12-20-0311-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "theoreme-maitre",
+    "title": "Le théorème maître",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 4",
+    "kind": "lecture",
+    "body": "Un algorithme « diviser pour régner » (divide and conquer) découpe un problème en a sous-problèmes de taille n/b, puis combine les résultats. Le théorème maître (master theorem) donne directement sa complexité.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(n) = a · T(n/b) + f(n)",
+      "legend": [
+        {
+          "symbol": "a",
+          "meaning": "nombre de sous-problèmes"
+        },
+        {
+          "symbol": "n/b",
+          "meaning": "taille de chaque sous-problème"
+        },
+        {
+          "symbol": "f(n)",
+          "meaning": "coût du découpage et de la combinaison"
+        }
+      ]
+    },
+    "analogy": "Le tri fusion : a = 2, b = 2, f(n) = n, ce qui donne n log n."
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "polaire-trainee",
+    "title": "La polaire de traînée",
+    "source": "Anderson, Introduction to Flight, chapitre 6",
+    "kind": "lecture",
+    "body": "Le coefficient de traînée d'un avion se décompose en une part fixe, la traînée parasite, et une part qui croît avec le carré du coefficient de portance, la traînée induite. Cette relation s'appelle la polaire de traînée (drag polar).",
+    "diagram": {
+      "type": "formule",
+      "expression": "C_D = C_D,0 + C_L² / (π · e · A)",
+      "legend": [
+        {
+          "symbol": "C_D,0",
+          "meaning": "coefficient de traînée parasite"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "coefficient de portance"
+        },
+        {
+          "symbol": "e",
+          "meaning": "coefficient d'Oswald (efficacité de l'aile)"
+        },
+        {
+          "symbol": "A",
+          "meaning": "allongement de l'aile"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "portance",
+    "title": "Des ailes basculantes à l'essai",
+    "source": "NASA, « Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data » (https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/)",
+    "kind": "lecture",
+    "body": "La NASA publie les données de performance d'un banc d'essai à aile basculante (tilt-wing). Les outils de conception actuels ne sont pas entièrement validés pour les multirotors à décollage vertical (VTOL), surtout à aile basculante ou soufflée (blown-wing).",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = ½ · ρ · V² · S · C_L",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "portance de l'aile (N)"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique de l'air"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse de l'air sur l'aile"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface de l'aile"
+        },
+        {
+          "symbol": "C_L",
+          "meaning": "coefficient de portance"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-cout",
+    "title": "Défi : un texte trois fois plus long",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 4",
+    "kind": "defi",
+    "question": "Une séquence passe de 1 000 à 3 000 tokens. Combien de scores d'attention par couche et par tête en plus ?",
+    "choices": [
+      "3 fois plus",
+      "6 fois plus",
+      "9 fois plus",
+      "Autant"
+    ],
+    "answer": 2,
+    "explanation": "Le nombre de scores vaut n². Avec n multiplié par 3, il est multiplié par 3² = 9."
+  },
+  {
+    "id": "2026-12-20-0311-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "produit-exponentielles",
+    "title": "Défi : tous les angles à zéro",
+    "source": "Lynch & Park, Modern Robotics, chapitre 4",
+    "kind": "defi",
+    "question": "Avec le produit d'exponentielles, que vaut T(θ) quand toutes les articulations sont à 0 ?",
+    "choices": [
+      "La matrice nulle",
+      "M, la pose de référence",
+      "L'identité, quel que soit le bras",
+      "Elle n'est pas définie"
+    ],
+    "answer": 1,
+    "explanation": "Chaque terme e^[𝒮ᵢ]·0 vaut l'identité. Il ne reste que M, la pose de l'outil au zéro des articulations."
+  },
+  {
+    "id": "2026-12-20-0311-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-wheatstone",
+    "title": "Défi : trouver Rₓ",
+    "source": "All About Circuits, « Bridge Circuits »",
+    "kind": "defi",
+    "question": "Un pont est équilibré avec R₁ = 100 Ω, R₂ = 200 Ω et R₃ = 150 Ω. Que vaut Rₓ ?",
+    "choices": [
+      "75 Ω",
+      "150 Ω",
+      "300 Ω",
+      "450 Ω"
+    ],
+    "answer": 2,
+    "explanation": "À l'équilibre, R₁/R₂ = R₃/Rₓ, donc 100/200 = 150/Rₓ, soit Rₓ = 300 Ω."
+  },
+  {
+    "id": "2026-12-20-0311-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "moment-inertie",
+    "title": "Défi : la masse plus loin",
+    "source": "HyperPhysics (Georgia State University), « Moment of Inertia »",
+    "kind": "defi",
+    "question": "On éloigne une petite masse de l'axe de rotation, de 10 cm à 20 cm. Son moment d'inertie est multiplié par :",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "1, il ne change pas"
+    ],
+    "answer": 1,
+    "explanation": "I = m·r² : avec r doublé, I est multiplié par 2² = 4."
+  },
+  {
+    "id": "2026-12-20-0311-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "theoreme-maitre",
+    "title": "Défi : T(n) = T(n/2) + 1",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 4",
+    "kind": "defi",
+    "question": "Un algorithme fait un travail constant puis recommence sur une seule moitié des données. Quelle est sa complexité ?",
+    "choices": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": 1,
+    "explanation": "Avec a = 1, b = 2 et f(n) constant, le théorème maître donne O(log n) : c'est le cas de la recherche dichotomique."
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "polaire-trainee",
+    "title": "Défi : la finesse maximale",
+    "source": "Anderson, Introduction to Flight, chapitre 6",
+    "kind": "defi",
+    "question": "D'après la polaire de traînée, à quel moment la finesse (L/D) d'un avion est-elle maximale ?",
+    "choices": [
+      "Quand la traînée induite est nulle",
+      "Quand la traînée induite égale la traînée parasite",
+      "Quand la traînée parasite est nulle",
+      "À la vitesse maximale"
+    ],
+    "answer": 1,
+    "explanation": "La finesse C_L/C_D est maximale quand C_D,0 = C_L²/(π·e·A), c'est-à-dire quand les deux traînées sont égales."
+  },
+  {
+    "id": "2026-12-20-0311-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "microscope-electronique",
+    "title": "Défi : le microscope électronique",
+    "source": "Hackaday, « Making an Electron Source for your DIY Electron Microscope » (https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/)",
+    "kind": "defi",
+    "question": "Selon Hackaday, de quoi un microscope électronique a-t-il besoin, au fond ?",
+    "choices": [
+      "D'un vide, d'une source d'électrons et d'un capteur",
+      "D'une lampe, de lentilles en verre et d'un écran",
+      "D'un laser, d'un aimant et d'un film photo",
+      "D'air comprimé et d'une caméra"
+    ],
+    "answer": 0,
+    "explanation": "L'article le résume ainsi : un vide, une source d'électrons et un capteur pour les électrons qui ont interagi avec l'échantillon. Il montre comment fabriquer soi-même la source d'électrons."
+  },
+  {
+    "id": "2026-12-20-0311-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "perplexite",
+    "title": "La perplexité",
+    "source": "Hugging Face, documentation Transformers, « Perplexity of fixed-length models »",
+    "kind": "lecture",
+    "body": "La perplexité (perplexity) mesure à quel point un modèle de langue est « surpris » par un texte. C'est l'exponentielle de l'entropie croisée moyenne par token : plus elle est basse, mieux le modèle prédit.",
+    "diagram": {
+      "type": "formule",
+      "expression": "PPL = exp( −(1/N) · Σ log p(xᵢ | x<ᵢ) )",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "nombre de tokens du texte"
+        },
+        {
+          "symbol": "p(xᵢ | x<ᵢ)",
+          "meaning": "probabilité donnée au vrai token, sachant ceux d'avant"
+        },
+        {
+          "symbol": "exp",
+          "meaning": "fonction exponentielle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "manipulabilite",
+    "title": "L'ellipsoïde de manipulabilité",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "lecture",
+    "body": "Si l'on fait tourner les articulations à vitesse unitaire dans toutes les combinaisons, l'outil décrit un ellipsoïde de vitesses. Long dans une direction, l'outil y bouge facilement ; près d'une singularité, l'ellipsoïde s'aplatit.",
+    "diagram": {
+      "type": "formule",
+      "expression": "μ = √det(J · Jᵀ)",
+      "legend": [
+        {
+          "symbol": "μ",
+          "meaning": "volume de l'ellipsoïde (à une constante près)"
+        },
+        {
+          "symbol": "J",
+          "meaning": "jacobienne du bras"
+        },
+        {
+          "symbol": "Jᵀ",
+          "meaning": "transposée de la jacobienne"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "rdson",
+    "title": "La résistance du MOSFET passant",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 3",
+    "kind": "lecture",
+    "body": "Un MOSFET complètement passant ne se comporte pas comme un fil parfait, mais comme une petite résistance appelée R_DS(on). Le courant qui le traverse y dissipe de la chaleur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = I² · R_DS(on)",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "puissance dissipée en chaleur (W)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant traversant le MOSFET (A)"
+        },
+        {
+          "symbol": "R_DS(on)",
+          "meaning": "résistance drain-source à l'état passant (Ω)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "battements",
+    "title": "Les battements",
+    "source": "HyperPhysics (Georgia State University), « Beats »",
+    "kind": "lecture",
+    "body": "Deux sons de fréquences très proches joués ensemble se renforcent puis s'annulent tour à tour. On entend un son dont le volume monte et descend : ce sont les battements (beats), à la fréquence de leur écart.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f_batt = |f₁ − f₂|",
+      "legend": [
+        {
+          "symbol": "f_batt",
+          "meaning": "nombre de battements par seconde (Hz)"
+        },
+        {
+          "symbol": "f₁, f₂",
+          "meaning": "fréquences des deux sons (Hz)"
+        }
+      ]
+    },
+    "analogy": "Les musiciens accordent leur instrument en faisant ralentir les battements jusqu'à ce qu'ils disparaissent."
+  },
+  {
+    "id": "2026-12-20-0311-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "websocket",
+    "title": "Le WebSocket",
+    "source": "MDN Web Docs, « The WebSocket API »",
+    "kind": "lecture",
+    "body": "En HTTP, le serveur ne parle que pour répondre à une requête. Un WebSocket ouvre une connexion qui reste ouverte, sur laquelle client et serveur s'envoient des messages dans les deux sens, à tout moment.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Qui peut prendre l'initiative d'un message ? (100 = oui, 0 = non)",
+      "items": [
+        {
+          "label": "HTTP : le client demande",
+          "value": 100
+        },
+        {
+          "label": "HTTP : le serveur parle seul",
+          "value": 0
+        },
+        {
+          "label": "WebSocket : le client envoie",
+          "value": 100
+        },
+        {
+          "label": "WebSocket : le serveur envoie",
+          "value": 100
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "postcombustion",
+    "title": "La postcombustion",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Afterburning Turbojet »",
+    "kind": "lecture",
+    "body": "Dans un réacteur avec postcombustion (afterburner), on injecte du carburant dans le jet chaud derrière la turbine, puis on l'enflamme. Les gaz sortent plus chauds et plus vite : la poussée augmente fortement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = ṁ · (V_e − V₀)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "poussée (N)"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "débit massique de gaz (kg/s)"
+        },
+        {
+          "symbol": "V_e",
+          "meaning": "vitesse d'éjection des gaz (m/s)"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "vitesse de l'air à l'entrée (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "elasticite",
+    "title": "Coller au lieu de coudre",
+    "source": "The Robot Report, « CreateMe wants to use robots to change how we make clothes, starting with T-shirts » (https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/)",
+    "kind": "lecture",
+    "body": "Les robots de CreateMe déposent un adhésif selon des motifs qui imitent des points de couture. D'après l'entreprise, le vêtement garde la même élasticité et la même durabilité qu'un vêtement cousu. Elle commence par les t-shirts.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = k · x",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force qui étire le tissu (N)"
+        },
+        {
+          "symbol": "k",
+          "meaning": "raideur de l'assemblage (N/m)"
+        },
+        {
+          "symbol": "x",
+          "meaning": "allongement (m)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-0311-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "perplexite",
+    "title": "Défi : un modèle qui ne sait rien",
+    "source": "Hugging Face, documentation Transformers, « Perplexity of fixed-length models »",
+    "kind": "defi",
+    "question": "Un modèle donne la même probabilité à chacun des 50 000 tokens de son vocabulaire. Quelle est sa perplexité ?",
+    "choices": [
+      "1",
+      "500",
+      "50 000",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Chaque token reçoit p = 1/50 000, donc −log p = log 50 000 et PPL = exp(log 50 000) = 50 000 : le modèle hésite autant qu'entre 50 000 choix."
+  },
+  {
+    "id": "2026-12-20-0311-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "manipulabilite",
+    "title": "Défi : un ellipsoïde aplati",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "defi",
+    "question": "L'ellipsoïde de manipulabilité d'un bras devient presque plat. Que peut-on en conclure ?",
+    "choices": [
+      "Le bras est au mieux de sa mobilité",
+      "Le bras approche d'une singularité",
+      "Les moteurs sont trop puissants",
+      "La charge est trop légère"
+    ],
+    "answer": 1,
+    "explanation": "Un axe de l'ellipsoïde qui tend vers zéro signifie qu'une direction devient presque impossible à suivre : c'est le signe d'une singularité, où μ tend vers 0."
+  },
+  {
+    "id": "2026-12-20-0311-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "rdson",
+    "title": "Défi : 10 A dans 10 mΩ",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 3",
+    "kind": "defi",
+    "question": "Un MOSFET passant a R_DS(on) = 10 mΩ et conduit 10 A. Quelle puissance dissipe-t-il ?",
+    "choices": [
+      "0,1 W",
+      "1 W",
+      "10 W",
+      "100 W"
+    ],
+    "answer": 1,
+    "explanation": "P = I² · R = 10² × 0,01 = 1 W. Le courant compte au carré : à 20 A, ce serait 4 W."
+  },
+  {
+    "id": "2026-12-20-0311-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "battements",
+    "title": "Défi : 440 et 444 Hz",
+    "source": "HyperPhysics (Georgia State University), « Beats »",
+    "kind": "defi",
+    "question": "Deux diapasons sonnent à 440 Hz et 444 Hz. Combien de battements entend-on par seconde ?",
+    "choices": [
+      "2",
+      "4",
+      "442",
+      "884"
+    ],
+    "answer": 1,
+    "explanation": "La fréquence des battements est l'écart des fréquences : |444 − 440| = 4 battements par seconde."
+  },
+  {
+    "id": "2026-12-20-0311-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "websocket",
+    "title": "Défi : un chat en direct",
+    "source": "MDN Web Docs, « The WebSocket API »",
+    "kind": "defi",
+    "question": "Une messagerie doit afficher un nouveau message dès qu'il arrive, sans que l'utilisateur recharge. Quelle solution convient le mieux ?",
+    "choices": [
+      "Un WebSocket ouvert entre le navigateur et le serveur",
+      "Une requête HTTP par heure",
+      "Un cookie",
+      "Une requête DNS"
+    ],
+    "answer": 0,
+    "explanation": "Le WebSocket reste ouvert : le serveur peut pousser le message dès qu'il arrive, sans attendre une requête du navigateur."
+  },
+  {
+    "id": "2026-12-20-0311-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "postcombustion",
+    "title": "Défi : pourquoi pas tout le temps ?",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Afterburning Turbojet »",
+    "kind": "defi",
+    "question": "La postcombustion augmente beaucoup la poussée. Pourquoi les avions de chasse ne l'utilisent-ils que par moments ?",
+    "choices": [
+      "Elle consomme beaucoup de carburant",
+      "Elle réduit la poussée en altitude",
+      "Elle n'est possible qu'à l'arrêt",
+      "Elle refroidit trop le moteur"
+    ],
+    "answer": 0,
+    "explanation": "La postcombustion a un mauvais rendement : elle consomme beaucoup de carburant. On la réserve donc aux moments qui demandent un surcroît de poussée, comme le décollage."
+  },
+  {
+    "id": "2026-12-20-0311-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "metamateriaux",
+    "title": "Défi : les métamatériaux",
+    "source": "Physics World, « Metamaterials: engineering sound, strength and invisibility » (https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/)",
+    "kind": "defi",
+    "question": "Parmi ces applications, laquelle Physics World cite-t-il pour les métamatériaux, ces structures conçues sur mesure ?",
+    "choices": [
+      "Des bulles de silence personnelles",
+      "Des batteries plus denses",
+      "Un carburant de synthèse",
+      "Des puces plus rapides"
+    ],
+    "answer": 0,
+    "explanation": "L'article cite des bulles de silence personnelles, des blindages plus légers et des engins spatiaux plus résistants. Un métamatériau tire ses propriétés de sa structure conçue, pas seulement de sa matière."
+  }
+]
