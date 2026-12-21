@@ -1,6 +1,13 @@
 {
   "lots": [
     {
+      "date": "2026-12-21",
+      "fichier": "lots/2026-12-21.json",
+      "cartes": 42,
+      "manquantes": 0,
+      "themesIncomplets": []
+    },
+    {
       "date": "2026-12-20",
       "fichier": "lots/2026-12-20.json",
       "cartes": 42,

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "2026-12-21-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "precision-rappel",
+    "title": "Précision et rappel",
+    "source": "Documentation scikit-learn, « Precision, recall and F-measures »",
+    "kind": "lecture",
+    "body": "La précision (precision) dit, parmi les cas que le modèle déclare positifs, combien le sont vraiment. Le rappel (recall) dit, parmi les vrais positifs, combien le modèle en a trouvé. Un détecteur prudent a souvent une bonne précision mais un rappel faible.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = VP / (VP + FP)   R = VP / (VP + FN)",
+      "legend": [
+        {
+          "symbol": "VP",
+          "meaning": "vrais positifs : positifs bien détectés"
+        },
+        {
+          "symbol": "FP",
+          "meaning": "faux positifs : fausses alertes"
+        },
+        {
+          "symbol": "FN",
+          "meaning": "faux négatifs : positifs ratés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "twist",
+    "title": "Le twist, vitesse d'un solide",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3.3 (twists)",
+    "kind": "lecture",
+    "body": "Un solide qui bouge dans l'espace tourne et se déplace à la fois. Le twist (torseur cinématique) regroupe les deux dans un seul vecteur à 6 composantes : 3 pour la vitesse angulaire, 3 pour la vitesse linéaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "V = (ω, v)",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "twist, vecteur à 6 composantes"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "vitesse angulaire (rad/s), 3 composantes"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse linéaire (m/s), 3 composantes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "diode-zener",
+    "title": "La diode Zener",
+    "source": "All About Circuits, « Zener Diodes »",
+    "kind": "lecture",
+    "body": "Une diode Zener branchée en inverse laisse passer le courant dès que la tension atteint sa tension Zener, puis la garde presque constante. Avec une résistance en série qui limite le courant, elle forme un régulateur de tension très simple.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R = (Vₑ − V_Z) / I",
+      "legend": [
+        {
+          "symbol": "Vₑ",
+          "meaning": "tension d'entrée (V)"
+        },
+        {
+          "symbol": "V_Z",
+          "meaning": "tension Zener de la diode (V)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant voulu dans la résistance (A)"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance série (Ω)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-laplace",
+    "title": "La force sur un fil",
+    "source": "HyperPhysics (Georgia State University), « Magnetic Force on Current »",
+    "kind": "lecture",
+    "body": "Un fil parcouru par un courant et placé dans un champ magnétique subit une force, appelée force de Laplace (Laplace force). Elle est maximale quand le fil est perpendiculaire au champ : c'est elle qui fait tourner les moteurs électriques.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = I · L · B · sin θ",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force sur le fil (N)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant (A)"
+        },
+        {
+          "symbol": "L",
+          "meaning": "longueur de fil dans le champ (m)"
+        },
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique (T)"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angle entre le fil et le champ"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-informatique-1",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "floyd-warshall",
+    "title": "L'algorithme de Floyd-Warshall",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 25",
+    "kind": "lecture",
+    "body": "Floyd-Warshall calcule les plus courts chemins entre toutes les paires de sommets d'un graphe. Il essaie chaque sommet k comme étape intermédiaire : si passer par k raccourcit le trajet de i à j, il garde ce nouveau trajet. Trois boucles imbriquées suffisent.",
+    "diagram": {
+      "type": "formule",
+      "expression": "d[i][j] = min(d[i][j], d[i][k] + d[k][j])",
+      "legend": [
+        {
+          "symbol": "d[i][j]",
+          "meaning": "plus courte distance connue de i à j"
+        },
+        {
+          "symbol": "k",
+          "meaning": "sommet essayé comme étape intermédiaire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "statoreacteur",
+    "title": "Le statoréacteur",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Ramjet / Scramjet Thrust »",
+    "kind": "lecture",
+    "body": "Le statoréacteur (ramjet) n'a ni compresseur ni turbine : c'est la vitesse de l'avion qui comprime l'air dans l'entrée. Très simple, il ne produit donc aucune poussée à l'arrêt et doit d'abord être lancé à grande vitesse par un autre moteur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = ṁ · (Vₑ − V₀)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "poussée (N)"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "débit massique d'air (kg/s)"
+        },
+        {
+          "symbol": "Vₑ",
+          "meaning": "vitesse des gaz en sortie (m/s)"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "vitesse de l'air en entrée, celle du vol (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "cadence",
+    "title": "Atlas, presque prêt pour l'usine",
+    "source": "The Robot Report, « Boston Dynamics targets 2x speed improvement after Atlas pilot » (https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)",
+    "kind": "lecture",
+    "body": "À l'usine Hyundai de Géorgie, le robot humanoïde Atlas de Boston Dynamics a mené à bien 98 % du séquençage des pièces (parts sequencing). Mais il allait deux fois trop lentement et avait besoin d'aide humaine : Boston Dynamics vise maintenant une vitesse doublée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "t = N / v",
+      "legend": [
+        {
+          "symbol": "t",
+          "meaning": "temps pour traiter les pièces (s)"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre de pièces"
+        },
+        {
+          "symbol": "v",
+          "meaning": "cadence du robot (pièces par seconde) : la doubler divise t par deux"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "precision-rappel",
+    "title": "Défi : 10 alertes, 8 justes",
+    "source": "Documentation scikit-learn, « Precision, recall and F-measures »",
+    "kind": "defi",
+    "question": "Un filtre anti-spam signale 10 messages : 8 sont vraiment des spams, 2 sont des messages normaux. Quelle est sa précision ?",
+    "choices": [
+      "0,2",
+      "0,8",
+      "1",
+      "On ne peut pas la calculer"
+    ],
+    "answer": 1,
+    "explanation": "P = VP / (VP + FP) = 8 / (8 + 2) = 0,8. Pour le rappel, il faudrait en plus connaître les spams que le filtre a laissé passer."
+  },
+  {
+    "id": "2026-12-21-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "twist",
+    "title": "Défi : un twist sans rotation",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3.3 (twists)",
+    "kind": "defi",
+    "question": "Le twist d'un solide a ω = 0 et v non nul. Quel mouvement fait le solide ?",
+    "choices": [
+      "Une rotation pure",
+      "Une translation pure",
+      "Il est immobile",
+      "Un mouvement de vis"
+    ],
+    "answer": 1,
+    "explanation": "ω = 0 : le solide ne tourne pas. Seule reste la vitesse linéaire v : c'est une translation pure."
+  },
+  {
+    "id": "2026-12-21-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "diode-zener",
+    "title": "Défi : une Zener de 5,1 V",
+    "source": "All About Circuits, « Zener Diodes »",
+    "kind": "defi",
+    "question": "On alimente une Zener de 5,1 V sous 12 V et on veut 10 mA dans la résistance série. Quelle résistance choisir ?",
+    "choices": [
+      "510 Ω",
+      "690 Ω",
+      "1 200 Ω",
+      "6,9 Ω"
+    ],
+    "answer": 1,
+    "explanation": "R = (12 − 5,1) / 0,010 = 6,9 / 0,010 = 690 Ω. La résistance absorbe la tension en trop."
+  },
+  {
+    "id": "2026-12-21-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-laplace",
+    "title": "Défi : 2 A dans 0,5 T",
+    "source": "HyperPhysics (Georgia State University), « Magnetic Force on Current »",
+    "kind": "defi",
+    "question": "Un fil de 0,1 m, perpendiculaire à un champ de 0,5 T, est parcouru par 2 A. Quelle force subit-il ?",
+    "choices": [
+      "0,01 N",
+      "0,1 N",
+      "1 N",
+      "10 N"
+    ],
+    "answer": 1,
+    "explanation": "F = I · L · B · sin 90° = 2 × 0,1 × 0,5 × 1 = 0,1 N."
+  },
+  {
+    "id": "2026-12-21-0312-informatique-2",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "floyd-warshall",
+    "title": "Défi : 100 sommets",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 25",
+    "kind": "defi",
+    "question": "Floyd-Warshall a trois boucles imbriquées sur les V sommets. Combien de mises à jour fait-il pour V = 100 ?",
+    "choices": [
+      "300",
+      "10 000",
+      "1 000 000",
+      "100 000 000"
+    ],
+    "answer": 2,
+    "explanation": "Le coût est en Θ(V³) : 100 × 100 × 100 = 1 000 000 mises à jour."
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "statoreacteur",
+    "title": "Défi : un statoréacteur au parking",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Ramjet / Scramjet Thrust »",
+    "kind": "defi",
+    "question": "Pourquoi un statoréacteur ne peut-il pas faire décoller un avion seul ?",
+    "choices": [
+      "Il consomme trop de carburant",
+      "À l'arrêt, rien ne comprime l'air dans l'entrée",
+      "Il est trop lourd",
+      "Il ne fonctionne qu'en altitude"
+    ],
+    "answer": 1,
+    "explanation": "Sans compresseur, c'est la vitesse de vol qui comprime l'air. À vitesse nulle, pas de compression, donc pas de poussée."
+  },
+  {
+    "id": "2026-12-21-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "mise-au-point",
+    "title": "Défi : une lentille qui se déforme",
+    "source": "Hackaday, « Camera Lens Changes Shape to Adjust Focus » (https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/)",
+    "kind": "defi",
+    "question": "Comment la lentille d'appareil photo présentée par Hackaday fait-elle sa mise au point ?",
+    "choices": [
+      "Elle change de forme",
+      "Elle avance sur un rail",
+      "Elle change de couleur",
+      "Elle tourne sur elle-même"
+    ],
+    "answer": 0,
+    "explanation": "Elle se déforme pour régler la mise au point. Hackaday la rapproche de l'œil humain, qui fait avec deux lentilles organiques ce qui demande en général quatre éléments ou plus à un objectif."
+  },
+  {
+    "id": "2026-12-21-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "validation-croisee",
+    "title": "La validation croisée",
+    "source": "Documentation scikit-learn, « Cross-validation: evaluating estimator performance »",
+    "kind": "lecture",
+    "body": "La validation croisée en k plis (k-fold cross-validation) coupe les données en k parts. Le modèle est entraîné k fois, chaque fois sur k − 1 parts, et testé sur la part restante. On fait la moyenne des k scores : l'estimation dépend moins d'un découpage chanceux.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Score de test sur chacun des 5 plis :",
+      "items": [
+        {
+          "label": "Pli 1",
+          "value": 82
+        },
+        {
+          "label": "Pli 2",
+          "value": 78
+        },
+        {
+          "label": "Pli 3",
+          "value": 85
+        },
+        {
+          "label": "Pli 4",
+          "value": 80
+        },
+        {
+          "label": "Pli 5",
+          "value": 79
+        }
+      ],
+      "caption": "Chiffres d'illustration : on retient la moyenne, ici 80,8"
+    }
+  },
+  {
+    "id": "2026-12-21-0312-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "wrench",
+    "title": "Le wrench, effort d'un coup",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3.4 (wrenches)",
+    "kind": "lecture",
+    "body": "Comme le twist pour les vitesses, le wrench (torseur d'effort) regroupe un moment m et une force f dans un vecteur à 6 composantes. Le produit scalaire d'un twist et d'un wrench donne la puissance échangée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "puissance = Vᵀ · F",
+      "legend": [
+        {
+          "symbol": "V",
+          "meaning": "twist (ω, v) du solide"
+        },
+        {
+          "symbol": "F",
+          "meaning": "wrench (m, f) appliqué au solide"
+        },
+        {
+          "symbol": "puissance",
+          "meaning": "en watts (W)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-electronique-3",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "convertisseur-boost",
+    "title": "Le convertisseur élévateur",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 9 (alimentations à découpage)",
+    "kind": "lecture",
+    "body": "Le convertisseur élévateur (boost) stocke de l'énergie dans une bobine pendant que l'interrupteur est fermé, puis la rend en série avec l'entrée quand il s'ouvre. La sortie est donc plus haute que l'entrée. Le rapport cyclique D règle la tension.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vₛ = Vₑ / (1 − D)",
+      "legend": [
+        {
+          "symbol": "Vₛ",
+          "meaning": "tension de sortie (V)"
+        },
+        {
+          "symbol": "Vₑ",
+          "meaning": "tension d'entrée (V)"
+        },
+        {
+          "symbol": "D",
+          "meaning": "rapport cyclique, entre 0 et 1 (fraction du temps où l'interrupteur est fermé)"
+        }
+      ]
+    },
+    "analogy": "Comme un bélier hydraulique : l'eau lancée puis brusquement arrêtée monte plus haut que sa source."
+  },
+  {
+    "id": "2026-12-21-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "gaz-parfait",
+    "title": "La loi des gaz parfaits",
+    "source": "HyperPhysics (Georgia State University), « Ideal Gas Law »",
+    "kind": "lecture",
+    "body": "Pour un gaz peu dense, pression, volume et température sont liés par une seule loi : la loi des gaz parfaits (ideal gas law). La température s'y exprime en kelvins, en partant du zéro absolu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P · V = n · R · T",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "pression (Pa)"
+        },
+        {
+          "symbol": "V",
+          "meaning": "volume (m³)"
+        },
+        {
+          "symbol": "n",
+          "meaning": "quantité de gaz (mol)"
+        },
+        {
+          "symbol": "R",
+          "meaning": "constante des gaz parfaits, 8,314 J/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "meaning": "température absolue (K)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "p-np",
+    "title": "P et NP",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 34",
+    "kind": "lecture",
+    "body": "La classe P regroupe les problèmes qu'on sait résoudre en temps polynomial. La classe NP regroupe ceux dont on sait vérifier une solution proposée en temps polynomial. Savoir si P = NP est une grande question ouverte.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Nombre de chiffres du nombre d'étapes, pour n = 30 :",
+      "items": [
+        {
+          "label": "n² = 900",
+          "value": 3
+        },
+        {
+          "label": "n³ = 27 000",
+          "value": 5
+        },
+        {
+          "label": "2ⁿ ≈ 1 milliard",
+          "value": 10
+        }
+      ],
+      "caption": "Chaque chiffre de plus multiplie le travail par 10"
+    }
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "rendement-propulsif",
+    "title": "Le rendement propulsif",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Propulsive Efficiency »",
+    "kind": "lecture",
+    "body": "Un moteur pousse en accélérant de l'air vers l'arrière. Le rendement propulsif (propulsive efficiency) est meilleur quand le jet sort à peine plus vite que l'avion : mieux vaut accélérer beaucoup d'air un peu que peu d'air beaucoup.",
+    "diagram": {
+      "type": "formule",
+      "expression": "η = 2 / (1 + Vₑ / V₀)",
+      "legend": [
+        {
+          "symbol": "η",
+          "meaning": "rendement propulsif (entre 0 et 1)"
+        },
+        {
+          "symbol": "Vₑ",
+          "meaning": "vitesse du jet en sortie"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "vitesse de vol"
+        }
+      ]
+    },
+    "analogy": "Comme ramer avec une large pale plutôt qu'avec une cuillère agitée très vite."
+  },
+  {
+    "id": "2026-12-21-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "spectrometre-gamma",
+    "title": "Dragonfly reçoit son spectromètre",
+    "source": "NASA, « NASA’s Dragonfly Gears Up to Probe Titan, Element by Element » (https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)",
+    "kind": "lecture",
+    "body": "Le spectromètre gamma et neutrons DraGNS a été intégré fin novembre au giravion (rotorcraft) Dragonfly de la NASA, assemblé à l'APL. Destination : Titan, la lune brumeuse de Saturne, à sonder élément par élément. Les rayons gamma sont des photons de très haute énergie.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = h · f",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie d'un photon (J)"
+        },
+        {
+          "symbol": "h",
+          "meaning": "constante de Planck"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence du rayonnement (Hz), très élevée pour les gamma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "validation-croisee",
+    "title": "Défi : 5 plis",
+    "source": "Documentation scikit-learn, « Cross-validation: evaluating estimator performance »",
+    "kind": "defi",
+    "question": "Avec une validation croisée en 5 plis, combien de fois le modèle est-il entraîné ?",
+    "choices": [
+      "1 fois",
+      "4 fois",
+      "5 fois",
+      "25 fois"
+    ],
+    "answer": 2,
+    "explanation": "Chaque pli sert une fois de jeu de test, pendant que les 4 autres servent à l'entraînement : il y a donc 5 entraînements, puis on moyenne les 5 scores."
+  },
+  {
+    "id": "2026-12-21-0312-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "wrench",
+    "title": "Défi : pousser un mur",
+    "source": "Lynch & Park, Modern Robotics, chapitre 3.4 (wrenches)",
+    "kind": "defi",
+    "question": "Un bras pousse fort sur un mur sans bouger. Quelle puissance mécanique transmet-il au mur ?",
+    "choices": [
+      "Une puissance égale à la force",
+      "Zéro",
+      "Une puissance négative",
+      "Elle dépend de la masse du bras"
+    ],
+    "answer": 1,
+    "explanation": "Le bras ne bouge pas : son twist V est nul, donc Vᵀ · F = 0, même si la force est grande."
+  },
+  {
+    "id": "2026-12-21-0312-electronique-4",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "convertisseur-boost",
+    "title": "Défi : de 5 V à combien ?",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre 9 (alimentations à découpage)",
+    "kind": "defi",
+    "question": "Un élévateur idéal reçoit 5 V avec un rapport cyclique de 0,5. Quelle tension donne-t-il ?",
+    "choices": [
+      "2,5 V",
+      "5 V",
+      "7,5 V",
+      "10 V"
+    ],
+    "answer": 3,
+    "explanation": "Vₛ = 5 / (1 − 0,5) = 5 / 0,5 = 10 V. Un abaisseur, lui, aurait donné D × Vₑ = 2,5 V."
+  },
+  {
+    "id": "2026-12-21-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "gaz-parfait",
+    "title": "Défi : une bouteille chauffée",
+    "source": "HyperPhysics (Georgia State University), « Ideal Gas Law »",
+    "kind": "defi",
+    "question": "Une bouteille rigide et fermée passe de 300 K à 600 K. Que devient la pression du gaz ?",
+    "choices": [
+      "Elle est divisée par deux",
+      "Elle ne change pas",
+      "Elle double",
+      "Elle quadruple"
+    ],
+    "answer": 2,
+    "explanation": "V et n ne changent pas, donc P est proportionnelle à T. La température absolue double : la pression double aussi."
+  },
+  {
+    "id": "2026-12-21-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "p-np",
+    "title": "Défi : vérifier un sudoku",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 34",
+    "kind": "defi",
+    "question": "Qu'est-ce qui place un problème dans NP ?",
+    "choices": [
+      "On sait le résoudre en temps polynomial",
+      "On sait vérifier une solution proposée en temps polynomial",
+      "Il n'a aucune solution",
+      "Il demande un temps exponentiel, c'est prouvé"
+    ],
+    "answer": 1,
+    "explanation": "NP, c'est « vérifiable vite » : comme une grille de sudoku remplie, qu'on contrôle facilement même si la trouver est dur."
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "rendement-propulsif",
+    "title": "Défi : un jet deux fois plus rapide",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Propulsive Efficiency »",
+    "kind": "defi",
+    "question": "Le jet d'un moteur sort à deux fois la vitesse de vol (Vₑ / V₀ = 2). Quel est son rendement propulsif ?",
+    "choices": [
+      "50 %",
+      "67 %",
+      "100 %",
+      "200 %"
+    ],
+    "answer": 1,
+    "explanation": "η = 2 / (1 + 2) = 2/3, soit environ 67 %. Plus Vₑ s'approche de V₀, plus η s'approche de 100 %."
+  },
+  {
+    "id": "2026-12-21-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "supervision-humaine",
+    "title": "Défi : qui suit les décisions de l'agent ?",
+    "source": "OpenAI News, « Staying in the loop: Measuring human oversight of agent-mediated AI research » (https://openai.com/index/human-oversight-of-ai-research)",
+    "kind": "defi",
+    "question": "Pour mesurer la supervision humaine d'une recherche en IA menée par un agent, que suit OpenAI ?",
+    "choices": [
+      "Le coût en électricité des expériences",
+      "Les décisions de Codex en concevant les expériences, et la fréquence à laquelle les chercheurs les repèrent",
+      "Le nombre de lignes de code écrites",
+      "La vitesse de frappe des chercheurs"
+    ],
+    "answer": 1,
+    "explanation": "OpenAI suit les décisions prises par Codex quand il conçoit des expériences, et compte combien de fois les chercheurs savent les identifier : c'est ainsi qu'elle mesure si l'humain reste dans la boucle."
+  },
+  {
+    "id": "2026-12-21-0312-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "recherche-faisceau",
+    "title": "La recherche en faisceau",
+    "source": "Dive into Deep Learning (d2l.ai), section « Beam Search »",
+    "kind": "lecture",
+    "body": "Pour générer une phrase, la recherche gloutonne (greedy search) garde à chaque pas le seul token le plus probable. La recherche en faisceau (beam search) garde les k séquences partielles les plus probables, ce qui évite de s'enfermer trop tôt dans un mauvais début.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Probabilité des débuts candidats, faisceau k = 2 :",
+      "items": [
+        {
+          "label": "« le chat »",
+          "value": 45
+        },
+        {
+          "label": "« un chat »",
+          "value": 30
+        },
+        {
+          "label": "« le chien »",
+          "value": 15
+        },
+        {
+          "label": "« la chatte »",
+          "value": 10
+        }
+      ],
+      "caption": "Chiffres d'illustration : les 2 premiers sont gardés pour le pas suivant"
+    }
+  },
+  {
+    "id": "2026-12-21-0312-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "fermeture-forme",
+    "title": "La fermeture de forme",
+    "source": "Lynch & Park, Modern Robotics, chapitre 12.1 (form closure)",
+    "kind": "lecture",
+    "body": "Une pièce est en fermeture de forme (form closure) quand des contacts la bloquent sans compter sur le frottement. Il faut au moins n + 1 contacts ponctuels pour bloquer n degrés de liberté : 4 pour un objet plan, 7 pour un objet dans l'espace.",
+    "diagram": {
+      "type": "formule",
+      "expression": "contacts ≥ n + 1",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "degrés de liberté de l'objet (3 dans le plan, 6 dans l'espace)"
+        },
+        {
+          "symbol": "contacts",
+          "meaning": "contacts ponctuels sans frottement"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "ne555-astable",
+    "title": "Le 555 en clignotant",
+    "source": "All About Circuits, « 555 Timer »",
+    "kind": "lecture",
+    "body": "Le circuit intégré 555 monté en astable (astable) charge et décharge un condensateur à travers deux résistances et donne un signal carré sans fin. La fréquence ne dépend que de R1, R2 et C : c'est le cœur de nombreux clignotants.",
+    "diagram": {
+      "type": "formule",
+      "expression": "f ≈ 1,44 / ((R1 + 2·R2) · C)",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "fréquence du signal (Hz)"
+        },
+        {
+          "symbol": "R1, R2",
+          "meaning": "résistances de charge et de décharge (Ω)"
+        },
+        {
+          "symbol": "C",
+          "meaning": "condensateur de temporisation (F)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "vitesse-liberation",
+    "title": "La vitesse de libération",
+    "source": "HyperPhysics (Georgia State University), « Escape Velocity »",
+    "kind": "lecture",
+    "body": "La vitesse de libération (escape velocity) est la vitesse minimale qu'il faut donner à un objet, sans propulsion ensuite, pour qu'il échappe à l'attraction d'un astre. À la surface de la Terre, elle vaut environ 11,2 km/s.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v = √(2 · G · M / r)",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "vitesse de libération (m/s)"
+        },
+        {
+          "symbol": "G",
+          "meaning": "constante de gravitation"
+        },
+        {
+          "symbol": "M",
+          "meaning": "masse de l'astre (kg)"
+        },
+        {
+          "symbol": "r",
+          "meaning": "distance au centre de l'astre (m)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "kmp",
+    "title": "Chercher un mot sans reculer",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 32",
+    "kind": "lecture",
+    "body": "Pour trouver un motif de m lettres dans un texte de n lettres, la méthode naïve recommence à chaque décalage et coûte jusqu'à O((n − m + 1)·m). L'algorithme de Knuth-Morris-Pratt (KMP) précalcule ce que le motif sait de lui-même et ne recule jamais dans le texte.",
+    "diagram": {
+      "type": "formule",
+      "expression": "KMP : Θ(m) + Θ(n)",
+      "legend": [
+        {
+          "symbol": "Θ(m)",
+          "meaning": "précalcul de la fonction préfixe du motif"
+        },
+        {
+          "symbol": "Θ(n)",
+          "meaning": "lecture du texte, une seule fois"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "declinaison-magnetique",
+    "title": "Cap vrai, cap magnétique",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8 (compas magnétique)",
+    "kind": "lecture",
+    "body": "Le compas pointe vers le pôle Nord magnétique, pas vers le Nord géographique. L'écart entre les deux est la déclinaison (variation), lue sur la carte. Pour passer du cap vrai au cap magnétique, on retranche une déclinaison Est et on ajoute une déclinaison Ouest.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Cap magnétique = Cap vrai − Décl. Est (+ Décl. Ouest)",
+      "legend": [
+        {
+          "symbol": "Cap vrai",
+          "meaning": "cap mesuré depuis le Nord géographique"
+        },
+        {
+          "symbol": "Décl.",
+          "meaning": "déclinaison magnétique, en degrés Est ou Ouest"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "duplex-integral",
+    "title": "Voir, écouter et répondre en même temps",
+    "source": "OpenAI News, « Introducing GPT-Live-1.2 with full-duplex video » (https://openai.com/index/introducing-gpt-live-1-2)",
+    "kind": "lecture",
+    "body": "GPT-Live-1.2 apporte la vidéo en duplex intégral (full-duplex) à ChatGPT et à l'API d'OpenAI : il voit ce qu'on partage tout en écoutant et en répondant en temps réel. En duplex intégral, les deux sens de communication marchent en même temps, sans tour de parole.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Part du temps où chaque sens peut transmettre :",
+      "items": [
+        {
+          "label": "Semi-duplex, sens aller",
+          "value": 50
+        },
+        {
+          "label": "Semi-duplex, sens retour",
+          "value": 50
+        },
+        {
+          "label": "Duplex intégral, sens aller",
+          "value": 100
+        },
+        {
+          "label": "Duplex intégral, sens retour",
+          "value": 100
+        }
+      ],
+      "caption": "Chiffres d'illustration, pour un semi-duplex (half-duplex) partagé à parts égales"
+    }
+  },
+  {
+    "id": "2026-12-21-0312-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "recherche-faisceau",
+    "title": "Défi : un faisceau de 1",
+    "source": "Dive into Deep Learning (d2l.ai), section « Beam Search »",
+    "kind": "defi",
+    "question": "À quoi revient une recherche en faisceau dont la largeur k vaut 1 ?",
+    "choices": [
+      "À une recherche exhaustive",
+      "À la recherche gloutonne",
+      "À un tirage au hasard",
+      "À ne rien générer"
+    ],
+    "answer": 1,
+    "explanation": "Avec k = 1, on ne garde à chaque pas que la meilleure séquence partielle : c'est exactement la recherche gloutonne."
+  },
+  {
+    "id": "2026-12-21-0312-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "fermeture-forme",
+    "title": "Défi : bloquer une pièce plate",
+    "source": "Lynch & Park, Modern Robotics, chapitre 12.1 (form closure)",
+    "kind": "defi",
+    "question": "Une pièce glisse sur une table (3 degrés de liberté dans le plan). Combien de contacts ponctuels sans frottement faut-il au minimum pour la bloquer ?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Il faut n + 1 contacts : 3 + 1 = 4. Sept, c'est le minimum pour un objet libre dans l'espace (6 + 1)."
+  },
+  {
+    "id": "2026-12-21-0312-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "ne555-astable",
+    "title": "Défi : un 555 qui clignote",
+    "source": "All About Circuits, « 555 Timer »",
+    "kind": "defi",
+    "question": "Un 555 astable a R1 = R2 = 10 kΩ et C = 10 µF. Quelle est sa fréquence, à peu près ?",
+    "choices": [
+      "0,5 Hz",
+      "4,8 Hz",
+      "48 Hz",
+      "480 Hz"
+    ],
+    "answer": 1,
+    "explanation": "(R1 + 2·R2) · C = 30 000 × 0,000 01 = 0,3 s, donc f ≈ 1,44 / 0,3 = 4,8 Hz : la LED clignote environ cinq fois par seconde."
+  },
+  {
+    "id": "2026-12-21-0312-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "vitesse-liberation",
+    "title": "Défi : une sonde plus lourde",
+    "source": "HyperPhysics (Georgia State University), « Escape Velocity »",
+    "kind": "defi",
+    "question": "Une sonde pèse deux fois plus qu'une autre. Sa vitesse de libération depuis la Terre est…",
+    "choices": [
+      "deux fois plus grande",
+      "deux fois plus petite",
+      "la même",
+      "√2 fois plus grande"
+    ],
+    "answer": 2,
+    "explanation": "La formule v = √(2GM/r) ne contient que la masse M de l'astre, pas celle de la sonde. Une sonde lourde demande plus d'énergie, mais pas plus de vitesse."
+  },
+  {
+    "id": "2026-12-21-0312-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "kmp",
+    "title": "Défi : le secret de KMP",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 32",
+    "kind": "defi",
+    "question": "Pourquoi KMP est-il plus rapide que la recherche naïve ?",
+    "choices": [
+      "Il trie le texte d'abord",
+      "Il ne revient jamais en arrière dans le texte grâce à un précalcul sur le motif",
+      "Il ne compare que la première lettre",
+      "Il utilise une table de hachage du texte"
+    ],
+    "answer": 1,
+    "explanation": "Après un échec, la fonction préfixe dit de combien décaler le motif sans relire les lettres du texte déjà vues : le texte n'est lu qu'une fois."
+  },
+  {
+    "id": "2026-12-21-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "declinaison-magnetique",
+    "title": "Défi : 10° Est",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8 (compas magnétique)",
+    "kind": "defi",
+    "question": "Le cap vrai est 090° et la déclinaison vaut 10° Est. Quel cap magnétique suivre ?",
+    "choices": [
+      "080°",
+      "090°",
+      "100°",
+      "270°"
+    ],
+    "answer": 0,
+    "explanation": "Une déclinaison Est se retranche : 090 − 10 = 080°."
+  },
+  {
+    "id": "2026-12-21-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "navigateur-web",
+    "title": "Défi : un navigateur maison",
+    "source": "Hackaday, « A Web Browser From Scratch, In 6000 Lines Of C » (https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/)",
+    "kind": "defi",
+    "question": "Hackaday présente un navigateur web écrit de zéro. En combien de lignes de C ?",
+    "choices": [
+      "600",
+      "6 000",
+      "60 000",
+      "6 millions"
+    ],
+    "answer": 1,
+    "explanation": "Il tient en 6 000 lignes de C. Rappel : un navigateur envoie des requêtes HTTP, reçoit des pages HTML et les affiche."
+  }
+]

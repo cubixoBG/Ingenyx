@@ -84,7 +84,13 @@
       "Le coût de l'attention",
       "Défi : un texte trois fois plus long",
       "La perplexité",
-      "Défi : un modèle qui ne sait rien"
+      "Défi : un modèle qui ne sait rien",
+      "Précision et rappel",
+      "Défi : 10 alertes, 8 justes",
+      "La validation croisée",
+      "Défi : 5 plis",
+      "La recherche en faisceau",
+      "Défi : un faisceau de 1"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -170,7 +176,13 @@
       "Le produit d'exponentielles",
       "Défi : tous les angles à zéro",
       "L'ellipsoïde de manipulabilité",
-      "Défi : un ellipsoïde aplati"
+      "Défi : un ellipsoïde aplati",
+      "Le twist, vitesse d'un solide",
+      "Défi : un twist sans rotation",
+      "Le wrench, effort d'un coup",
+      "Défi : pousser un mur",
+      "La fermeture de forme",
+      "Défi : bloquer une pièce plate"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -255,7 +267,13 @@
       "Le pont de Wheatstone",
       "Défi : trouver Rₓ",
       "La résistance du MOSFET passant",
-      "Défi : 10 A dans 10 mΩ"
+      "Défi : 10 A dans 10 mΩ",
+      "La diode Zener",
+      "Défi : une Zener de 5,1 V",
+      "Le convertisseur élévateur",
+      "Défi : de 5 V à combien ?",
+      "Le 555 en clignotant",
+      "Défi : un 555 qui clignote"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -341,7 +359,13 @@
       "Le moment d'inertie",
       "Défi : la masse plus loin",
       "Les battements",
-      "Défi : 440 et 444 Hz"
+      "Défi : 440 et 444 Hz",
+      "La force sur un fil",
+      "Défi : 2 A dans 0,5 T",
+      "La loi des gaz parfaits",
+      "Défi : une bouteille chauffée",
+      "La vitesse de libération",
+      "Défi : une sonde plus lourde"
     ],
     "informatique": [
       "Bits et octets",
@@ -427,7 +451,13 @@
       "Le théorème maître",
       "Défi : T(n) = T(n/2) + 1",
       "Le WebSocket",
-      "Défi : un chat en direct"
+      "Défi : un chat en direct",
+      "L'algorithme de Floyd-Warshall",
+      "Défi : 100 sommets",
+      "P et NP",
+      "Défi : vérifier un sudoku",
+      "Chercher un mot sans reculer",
+      "Défi : le secret de KMP"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -513,7 +543,13 @@
       "La polaire de traînée",
       "Défi : la finesse maximale",
       "La postcombustion",
-      "Défi : pourquoi pas tout le temps ?"
+      "Défi : pourquoi pas tout le temps ?",
+      "Le statoréacteur",
+      "Défi : un statoréacteur au parking",
+      "Le rendement propulsif",
+      "Défi : un jet deux fois plus rapide",
+      "Cap vrai, cap magnétique",
+      "Défi : 10° Est"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -597,7 +633,13 @@
       "Des ailes basculantes à l'essai",
       "Défi : le microscope électronique",
       "Coller au lieu de coudre",
-      "Défi : les métamatériaux"
+      "Défi : les métamatériaux",
+      "Atlas, presque prêt pour l'usine",
+      "Défi : une lentille qui se déforme",
+      "Dragonfly reçoit son spectromètre",
+      "Défi : qui suit les décisions de l'agent ?",
+      "Voir, écouter et répondre en même temps",
+      "Défi : un navigateur maison"
     ]
   },
   "liens": [
@@ -682,6 +724,12 @@
     "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
     "https://physicsworld.com/a/metamaterials-engineering-sound-strength-and-invisibility/",
     "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-    "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+    "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+    "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
   ]
 }
