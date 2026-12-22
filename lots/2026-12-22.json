@@ -1,0 +1,984 @@
+[
+  {
+    "id": "2026-12-22-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "score-f1",
+    "title": "Le score F1",
+    "source": "Documentation scikit-learn, « f1_score »",
+    "kind": "lecture",
+    "body": "Précision et rappel tirent souvent en sens inverse. Le score F1 (F1 score) les résume en un seul nombre : leur moyenne harmonique. Il n'est élevé que si les deux le sont.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F1 = 2 · P · R / (P + R)",
+      "legend": [
+        {
+          "symbol": "F1",
+          "meaning": "score entre 0 et 1"
+        },
+        {
+          "symbol": "P",
+          "meaning": "précision : part des alertes qui sont justes"
+        },
+        {
+          "symbol": "R",
+          "meaning": "rappel : part des vrais cas qui sont trouvés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "commande-hybride",
+    "title": "Pousser et glisser à la fois",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "lecture",
+    "body": "Quand un outil touche une surface, certaines directions sont bloquées par le contact et d'autres restent libres. La commande hybride force-position (hybrid motion-force control) régule la force dans les directions bloquées et la position dans les directions libres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "6 = k + (6 − k)",
+      "legend": [
+        {
+          "symbol": "6",
+          "meaning": "directions d'un solide dans l'espace (3 translations, 3 rotations)"
+        },
+        {
+          "symbol": "k",
+          "meaning": "directions bloquées par le contact : on y commande la force"
+        },
+        {
+          "symbol": "6 − k",
+          "meaning": "directions libres : on y commande le mouvement"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "montage-non-inverseur",
+    "title": "Le montage non inverseur",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "lecture",
+    "body": "On applique le signal sur l'entrée + de l'amplificateur opérationnel et on ramène une fraction de la sortie sur l'entrée − par deux résistances. Le gain (gain) est toujours au moins égal à 1 et la sortie garde le signe de l'entrée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "G = 1 + R₂ / R₁",
+      "legend": [
+        {
+          "symbol": "G",
+          "meaning": "gain : Vsortie / Ventrée"
+        },
+        {
+          "symbol": "R₂",
+          "meaning": "résistance entre la sortie et l'entrée −"
+        },
+        {
+          "symbol": "R₁",
+          "meaning": "résistance entre l'entrée − et la masse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "capacite-thermique",
+    "title": "Chauffer demande de l'énergie",
+    "source": "HyperPhysics (Georgia State University), « Specific Heat »",
+    "kind": "lecture",
+    "body": "Pour élever la température d'un corps, il faut lui apporter de la chaleur, proportionnellement à sa masse et à l'écart de température. La capacité thermique massique (specific heat) dit combien chaque matériau en demande : l'eau en réclame beaucoup.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Q = m · c · ΔT",
+      "legend": [
+        {
+          "symbol": "Q",
+          "meaning": "chaleur apportée (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse (kg)"
+        },
+        {
+          "symbol": "c",
+          "meaning": "capacité thermique massique, environ 4 186 J/(kg·K) pour l'eau"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "hausse de température (K ou °C)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-informatique-1",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "hexadecimal",
+    "title": "L'hexadécimal",
+    "source": "Khan Academy, « Hexadecimal numbers »",
+    "kind": "lecture",
+    "body": "La base 16, ou hexadécimal (hexadecimal), compte avec les chiffres 0 à 9 puis les lettres A à F. Un chiffre hexadécimal vaut exactement 4 bits, donc un octet s'écrit avec deux chiffres : de 00 à FF.",
+    "diagram": {
+      "type": "formule",
+      "expression": "0x2A = 2 × 16 + 10 = 42",
+      "legend": [
+        {
+          "symbol": "0x",
+          "meaning": "préfixe qui signale un nombre hexadécimal"
+        },
+        {
+          "symbol": "2",
+          "meaning": "chiffre des seizaines"
+        },
+        {
+          "symbol": "A",
+          "meaning": "vaut 10 (B = 11, … F = 15)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "compensateur",
+    "title": "Le compensateur",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 6",
+    "kind": "lecture",
+    "body": "Le compensateur (trim tab) est un petit volet articulé au bord de fuite d'une gouverne. Braqué dans un sens, il pousse la gouverne dans l'autre et la maintient là : le pilote n'a plus à tenir l'effort sur le manche.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Effort à tenir sur le manche en montée :",
+      "items": [
+        {
+          "label": "Sans compensateur",
+          "value": 80
+        },
+        {
+          "label": "Compensateur réglé",
+          "value": 5
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "inversion-de-bit",
+    "title": "Un réseau qui se répare dans l'espace",
+    "source": "BAIR Blog, « Hardening Neural Networks for Space » (https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)",
+    "kind": "lecture",
+    "body": "Dans l'espace ou près d'un réacteur, une particule de haute énergie peut inverser un bit (bit flip) dans la mémoire qui stocke les poids d'un réseau de neurones, et changer ses résultats sans bruit. Le BAIR présente Projection Healing, qui détecte ces dégâts et répare poids et activations pendant l'inférence, sans copie du réseau.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Survie du modèle face aux radiations, sur matériel courant :",
+      "items": [
+        {
+          "label": "Sans défense",
+          "value": 50
+        },
+        {
+          "label": "Avec Projection Healing",
+          "value": 100
+        }
+      ],
+      "caption": "Échelle relative : le BAIR annonce une survie environ multipliée par 2"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "score-f1",
+    "title": "Défi : rappel parfait, précision 50 %",
+    "source": "Documentation scikit-learn, « f1_score »",
+    "kind": "defi",
+    "question": "Un détecteur trouve tous les vrais cas (R = 1), mais une alerte sur deux est fausse (P = 0,5). Quel est son score F1 ?",
+    "choices": [
+      "0,5",
+      "environ 0,67",
+      "0,75",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "F1 = 2 × 0,5 × 1 / (0,5 + 1) = 1 / 1,5 ≈ 0,67. C'est moins que la moyenne simple (0,75) : la moyenne harmonique pénalise la valeur faible."
+  },
+  {
+    "id": "2026-12-22-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "commande-hybride",
+    "title": "Défi : laver une vitre",
+    "source": "Lynch & Park, Modern Robotics, chap. 11",
+    "kind": "defi",
+    "question": "Un robot frotte une vitre avec une éponge. Que commande-t-il dans la direction perpendiculaire à la vitre ?",
+    "choices": [
+      "La position",
+      "La force d'appui",
+      "Rien du tout",
+      "La vitesse de glissement"
+    ],
+    "answer": 1,
+    "explanation": "La vitre bloque le mouvement perpendiculaire : on y règle la force d'appui. Dans le plan de la vitre, l'éponge est libre : on y commande sa position."
+  },
+  {
+    "id": "2026-12-22-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "montage-non-inverseur",
+    "title": "Défi : R₂ = 9 kΩ, R₁ = 1 kΩ",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "defi",
+    "question": "Un montage non inverseur a R₂ = 9 kΩ et R₁ = 1 kΩ. On applique 0,2 V en entrée. Quelle tension en sortie ?",
+    "choices": [
+      "−1,8 V",
+      "1,8 V",
+      "2 V",
+      "0,2 V"
+    ],
+    "answer": 2,
+    "explanation": "G = 1 + 9/1 = 10, donc 0,2 V × 10 = 2 V. La sortie est positive : ce montage n'inverse pas le signe."
+  },
+  {
+    "id": "2026-12-22-0312-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "capacite-thermique",
+    "title": "Défi : un litre d'eau, +10 °C",
+    "source": "HyperPhysics (Georgia State University), « Specific Heat »",
+    "kind": "defi",
+    "question": "Combien de chaleur faut-il pour chauffer 1 kg d'eau de 20 °C à 30 °C ? (c ≈ 4 186 J/(kg·K))",
+    "choices": [
+      "Environ 420 J",
+      "Environ 4 200 J",
+      "Environ 42 000 J",
+      "Environ 420 000 J"
+    ],
+    "answer": 2,
+    "explanation": "Q = 1 × 4 186 × 10 ≈ 41 860 J, soit environ 42 kJ."
+  },
+  {
+    "id": "2026-12-22-0312-informatique-2",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "hexadecimal",
+    "title": "Défi : que vaut 0xFF ?",
+    "source": "Khan Academy, « Hexadecimal numbers »",
+    "kind": "defi",
+    "question": "Que vaut le nombre hexadécimal FF en décimal ?",
+    "choices": [
+      "15",
+      "99",
+      "255",
+      "256"
+    ],
+    "answer": 2,
+    "explanation": "F vaut 15 : FF = 15 × 16 + 15 = 255. C'est la plus grande valeur d'un octet (8 bits à 1)."
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "compensateur",
+    "title": "Défi : garder le nez haut",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 6",
+    "kind": "defi",
+    "question": "Pour maintenir le nez de l'avion vers le haut, dans quel sens braque-t-on le compensateur de profondeur ?",
+    "choices": [
+      "Vers le haut",
+      "Vers le bas",
+      "Il reste au neutre",
+      "Vers la gauche"
+    ],
+    "answer": 1,
+    "explanation": "Le compensateur agit à l'inverse de la gouverne : braqué vers le bas, il fait monter la gouverne de profondeur, ce qui lève le nez."
+  },
+  {
+    "id": "2026-12-22-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-par-renforcement",
+    "title": "Défi : attraper une balle au vol",
+    "source": "arXiv cs.RO, « Hyper-Dynamic Robot Manipulation » (https://arxiv.org/abs/2612.29536) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Comment le robot ExoDyn apprend-il à attraper des balles lancées très vite ?",
+    "choices": [
+      "En imitant un humain qui le télécommande",
+      "En regardant le vol des balles, puis en s'entraînant par renforcement dans un simulateur",
+      "En suivant des règles écrites à la main",
+      "En lisant une description du geste"
+    ],
+    "answer": 1,
+    "explanation": "Avant le contact, la balle ne dépend pas du robot : il apprend son vol en regardant. Il s'entraîne ensuite à bouger par apprentissage par renforcement (reinforcement learning) dans un simulateur physique, et attrape 65 % des balles lancées à 6 m."
+  },
+  {
+    "id": "2026-12-22-0312-ia-3",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "k-plus-proches-voisins",
+    "title": "Les k plus proches voisins",
+    "source": "Documentation scikit-learn, « Nearest Neighbors »",
+    "kind": "lecture",
+    "body": "Pour classer un nouveau point, la méthode des k plus proches voisins (k-nearest neighbors) cherche les k exemples d'entraînement les plus proches et donne la classe la plus fréquente parmi eux. Le modèle ne calcule rien à l'avance : il garde les exemples.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Votes des 5 voisins les plus proches d'un nouveau point :",
+      "items": [
+        {
+          "label": "chat",
+          "value": 60
+        },
+        {
+          "label": "chien",
+          "value": 40
+        }
+      ],
+      "caption": "Exemple d'illustration : 3 voisins « chat » sur 5, le point est classé « chat »"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "graphe-visibilite",
+    "title": "Le graphe de visibilité",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "lecture",
+    "body": "Dans un plan aux obstacles polygonaux, le plus court chemin est fait de segments droits qui passent par des sommets des obstacles. Le graphe de visibilité (visibility graph) relie le départ, l'arrivée et ces sommets quand ils se voient ; il ne reste qu'à y chercher le plus court chemin.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Longueur de trois chemins candidats :",
+      "items": [
+        {
+          "label": "Détour large",
+          "value": 90
+        },
+        {
+          "label": "Frôle un coin",
+          "value": 70
+        },
+        {
+          "label": "Frôle deux coins",
+          "value": 60
+        }
+      ],
+      "caption": "Chiffres d'illustration : le plus court frôle les sommets des obstacles"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "darlington",
+    "title": "Le montage Darlington",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "lecture",
+    "body": "On branche deux transistors bipolaires à la suite : le courant d'émetteur du premier commande la base du second. Leurs gains se multiplient, ce qui permet de piloter un fort courant avec un courant de base minuscule. En échange, il faut environ deux fois la tension base-émetteur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "β ≈ β₁ × β₂",
+      "legend": [
+        {
+          "symbol": "β",
+          "meaning": "gain en courant de l'ensemble"
+        },
+        {
+          "symbol": "β₁",
+          "meaning": "gain du premier transistor"
+        },
+        {
+          "symbol": "β₂",
+          "meaning": "gain du second transistor"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "dilatation-thermique",
+    "title": "La dilatation thermique",
+    "source": "HyperPhysics (Georgia State University), « Thermal Expansion »",
+    "kind": "lecture",
+    "body": "En chauffant, la plupart des solides s'allongent un peu : c'est la dilatation thermique (thermal expansion). L'allongement est proportionnel à la longueur et à la hausse de température. C'est pour cela que les ponts ont des joints de dilatation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ΔL = α · L · ΔT",
+      "legend": [
+        {
+          "symbol": "ΔL",
+          "meaning": "allongement (m)"
+        },
+        {
+          "symbol": "α",
+          "meaning": "coefficient de dilatation, environ 12 × 10⁻⁶ par K pour l'acier"
+        },
+        {
+          "symbol": "L",
+          "meaning": "longueur de départ (m)"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "hausse de température (K)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "utf-8",
+    "title": "UTF-8, un texte en octets",
+    "source": "MDN Web Docs, « UTF-8 »",
+    "kind": "lecture",
+    "body": "UTF-8 est l'encodage de caractères (character encoding) le plus utilisé sur le Web. Il code chaque caractère Unicode sur 1 à 4 octets : les caractères ASCII, comme les lettres sans accent, tiennent sur un seul octet.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Nombre d'octets en UTF-8 :",
+      "items": [
+        {
+          "label": "« a »",
+          "value": 1
+        },
+        {
+          "label": "« é »",
+          "value": 2
+        },
+        {
+          "label": "« € »",
+          "value": 3
+        },
+        {
+          "label": "un émoji",
+          "value": 4
+        }
+      ],
+      "caption": "Les valeurs sont des nombres d'octets, de 1 à 4"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vx-vy",
+    "title": "Vx et Vy, deux façons de monter",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "lecture",
+    "body": "Vx est la vitesse de meilleur angle de montée : on gagne le plus de hauteur sur une distance donnée. Vy est la vitesse de meilleur taux de montée (best rate of climb) : on gagne le plus de hauteur en un temps donné. Vx est plus faible que Vy.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Hauteur gagnée après 1 km parcouru :",
+      "items": [
+        {
+          "label": "À Vx",
+          "value": 100
+        },
+        {
+          "label": "À Vy",
+          "value": 80
+        }
+      ],
+      "caption": "Chiffres d'illustration : à Vy, on monte plus vite par minute, mais moins par kilomètre"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-ouverte-fermee",
+    "title": "Tester une IA de conduite en boucle fermée",
+    "source": "arXiv cs.RO, « Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations? » (https://arxiv.org/abs/2612.29585) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "La robustesse d'une IA de conduite aux images dégradées se mesure souvent en boucle ouverte (open loop) : on abîme une image et on regarde de combien la prédiction bouge. Une étude compare enfin cette mesure à 130 trajets en boucle fermée (closed loop) dans le simulateur CARLA, avec le même modèle DriveMoE.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Boucle ouverte : déplacement des points de passage prédits, en cm :",
+      "items": [
+        {
+          "label": "Moyenne la plus faible",
+          "value": 0.7
+        },
+        {
+          "label": "Moyenne la plus forte",
+          "value": 5.2
+        },
+        {
+          "label": "95ᵉ centile, au plus",
+          "value": 15.2
+        }
+      ],
+      "caption": "Des écarts petits à l'échelle d'une voiture"
+    }
+  },
+  {
+    "id": "2026-12-22-0312-ia-4",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "k-plus-proches-voisins",
+    "title": "Défi : pourquoi un k impair ?",
+    "source": "Documentation scikit-learn, « Nearest Neighbors »",
+    "kind": "defi",
+    "question": "Avec deux classes, pourquoi choisit-on souvent un k impair (3, 5, 7…) pour les k plus proches voisins ?",
+    "choices": [
+      "Pour calculer plus vite",
+      "Pour éviter les égalités de votes",
+      "Parce qu'un k pair est interdit",
+      "Pour utiliser moins de mémoire"
+    ],
+    "answer": 1,
+    "explanation": "Avec deux classes et un k pair, le vote peut finir à égalité (2 contre 2, par exemple). Un k impair garantit toujours une majorité."
+  },
+  {
+    "id": "2026-12-22-0312-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "graphe-visibilite",
+    "title": "Défi : les nœuds du graphe",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "defi",
+    "question": "Dans un graphe de visibilité, quels points servent de nœuds en plus du départ et de l'arrivée ?",
+    "choices": [
+      "Des points tirés au hasard",
+      "Les sommets des obstacles",
+      "Les centres des obstacles",
+      "Les cases d'une grille régulière"
+    ],
+    "answer": 1,
+    "explanation": "Le plus court chemin autour d'obstacles polygonaux ne tourne qu'aux sommets des obstacles : ce sont donc eux qu'on relie."
+  },
+  {
+    "id": "2026-12-22-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "darlington",
+    "title": "Défi : deux gains de 100",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "defi",
+    "question": "Deux transistors de gain 100 sont montés en Darlington. Quel est à peu près le gain de l'ensemble ?",
+    "choices": [
+      "100",
+      "200",
+      "1 000",
+      "10 000"
+    ],
+    "answer": 3,
+    "explanation": "Les gains se multiplient : 100 × 100 = 10 000. Un courant de base de 0,1 mA peut alors commander environ 1 A."
+  },
+  {
+    "id": "2026-12-22-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "dilatation-thermique",
+    "title": "Défi : un pont de 100 m",
+    "source": "HyperPhysics (Georgia State University), « Thermal Expansion »",
+    "kind": "defi",
+    "question": "Un tablier en acier de 100 m (α ≈ 12 × 10⁻⁶ par K) se réchauffe de 30 K. De combien s'allonge-t-il ?",
+    "choices": [
+      "Environ 0,36 mm",
+      "Environ 3,6 mm",
+      "Environ 3,6 cm",
+      "Environ 36 cm"
+    ],
+    "answer": 2,
+    "explanation": "ΔL = 12 × 10⁻⁶ × 100 × 30 = 0,036 m, soit environ 3,6 cm : assez pour fissurer l'ouvrage sans joint de dilatation."
+  },
+  {
+    "id": "2026-12-22-0312-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "utf-8",
+    "title": "Défi : le poids de « café »",
+    "source": "MDN Web Docs, « UTF-8 »",
+    "kind": "defi",
+    "question": "Combien d'octets occupe le mot « café » encodé en UTF-8 ?",
+    "choices": [
+      "4",
+      "5",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "« c », « a » et « f » sont des caractères ASCII : 1 octet chacun. « é » en prend 2. Total : 3 + 2 = 5 octets."
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "vx-vy",
+    "title": "Défi : un arbre en bout de piste",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 11",
+    "kind": "defi",
+    "question": "Au décollage, de grands arbres se dressent juste après la piste. À quelle vitesse monter ?",
+    "choices": [
+      "Vx",
+      "Vy",
+      "La vitesse de croisière",
+      "La vitesse de décrochage"
+    ],
+    "answer": 0,
+    "explanation": "Vx donne le meilleur angle : le plus de hauteur sur la distance la plus courte, pour passer l'obstacle."
+  },
+  {
+    "id": "2026-12-22-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "sonde-lineaire",
+    "title": "Défi : repérer une mauvaise réponse",
+    "source": "arXiv cs.LG, « Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning » (https://arxiv.org/abs/2612.29452) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Comment Glassbox devine-t-il qu'un grand modèle fermé comme GPT s'est trompé ?",
+    "choices": [
+      "Il demande au modèle s'il est sûr de lui",
+      "Un petit modèle ouvert lit le raisonnement, et une sonde linéaire lit ses activations internes",
+      "Il compare la réponse à une encyclopédie",
+      "Il ouvre les poids du modèle fermé"
+    ],
+    "answer": 1,
+    "explanation": "Les états internes d'un modèle fermé sont inaccessibles. Glassbox fait lire le raisonnement à un modèle ouvert figé, et une sonde linéaire (linear probe) sur ses activations prédit si la réponse finale est juste."
+  },
+  {
+    "id": "2026-12-22-0312-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "standardisation",
+    "title": "Mettre les données à la même échelle",
+    "source": "Documentation scikit-learn, « StandardScaler »",
+    "kind": "lecture",
+    "body": "Une taille en centimètres et un revenu en euros n'ont pas la même échelle. La standardisation (standardization) retire la moyenne de chaque variable et divise par son écart-type : toutes deviennent centrées sur 0, avec un écart-type de 1.",
+    "diagram": {
+      "type": "formule",
+      "expression": "z = (x − μ) / σ",
+      "legend": [
+        {
+          "symbol": "z",
+          "meaning": "valeur standardisée"
+        },
+        {
+          "symbol": "x",
+          "meaning": "valeur d'origine"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "moyenne de la variable"
+        },
+        {
+          "symbol": "σ",
+          "meaning": "écart-type de la variable"
+        }
+      ]
+    },
+    "analogy": "Comme dire « deux crans au-dessus de la moyenne » plutôt que donner une valeur dans son unité."
+  },
+  {
+    "id": "2026-12-22-0312-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "robot-omnidirectionnel",
+    "title": "Le robot omnidirectionnel",
+    "source": "Lynch & Park, Modern Robotics, chap. 13",
+    "kind": "lecture",
+    "body": "Un robot mobile omnidirectionnel peut avancer, glisser de côté et pivoter, dans n'importe quelle combinaison. Il utilise des roues omnidirectionnelles (omniwheels) ou mecanum, garnies de petits galets qui laissent la roue glisser sur le côté.",
+    "diagram": {
+      "type": "formule",
+      "expression": "q = (θ, x, y)",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "configuration du châssis dans le plan"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "orientation du robot"
+        },
+        {
+          "symbol": "x, y",
+          "meaning": "position du robot"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-electronique-5",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "niveaux-logiques",
+    "title": "Les broches du Raspberry Pi en 3,3 V",
+    "source": "Documentation Raspberry Pi, « GPIO »",
+    "kind": "lecture",
+    "body": "Les broches GPIO (General Purpose Input/Output) du Raspberry Pi fonctionnent en 3,3 V et ne supportent pas le 5 V. Un capteur qui répond en 5 V doit passer par un adaptateur de niveau (level shifter) ou un pont diviseur.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vsortie = Ventrée × R₂ / (R₁ + R₂)",
+      "legend": [
+        {
+          "symbol": "Vsortie",
+          "meaning": "tension envoyée à la broche du Raspberry Pi"
+        },
+        {
+          "symbol": "Ventrée",
+          "meaning": "signal 5 V du capteur"
+        },
+        {
+          "symbol": "R₁, R₂",
+          "meaning": "résistances du pont diviseur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "energie-masse",
+    "title": "La masse, une énergie",
+    "source": "HyperPhysics (Georgia State University), « Relativistic Energy »",
+    "kind": "lecture",
+    "body": "La relativité restreinte (special relativity) montre qu'une masse au repos contient une énergie énorme. Comme la vitesse de la lumière est très grande, une toute petite masse correspond à beaucoup d'énergie : c'est elle que libèrent les réactions nucléaires.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = m · c²",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie de masse (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse au repos (kg)"
+        },
+        {
+          "symbol": "c",
+          "meaning": "vitesse de la lumière, environ 3 × 10⁸ m/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-par-tas",
+    "title": "Le tri par tas",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 6",
+    "kind": "lecture",
+    "body": "Le tri par tas (heapsort) range d'abord le tableau en tas max, puis échange la racine, le plus grand élément, avec la dernière case et répare le tas sur le reste. Il trie en place, en O(n log n) même dans le pire cas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(n) = O(n) + n × O(log n)",
+      "legend": [
+        {
+          "symbol": "O(n)",
+          "meaning": "construction du tas max"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre d'extractions du maximum"
+        },
+        {
+          "symbol": "O(log n)",
+          "meaning": "réparation du tas après chaque extraction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "turbopropulseur",
+    "title": "Le turbopropulseur",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Turboprop Engine »",
+    "kind": "lecture",
+    "body": "Dans un turbopropulseur (turboprop), une turbine à gaz entraîne une hélice par un réducteur. L'hélice accélère un grand volume d'air un peu, au lieu d'un petit volume beaucoup : c'est efficace à basse vitesse, moins quand on vole vite.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = ṁ · (Vₑ − V₀)",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "poussée (N)"
+        },
+        {
+          "symbol": "ṁ",
+          "meaning": "débit d'air accéléré (kg/s), grand pour une hélice"
+        },
+        {
+          "symbol": "Vₑ",
+          "meaning": "vitesse de l'air en sortie (m/s)"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "vitesse de l'air en entrée (m/s)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "apprentissage-continu",
+    "title": "Apprendre en servant les utilisateurs",
+    "source": "BAIR Blog, « Learning Continually from Inference Compute » (https://bair.berkeley.edu/blog/2026/12/21/population-serving/)",
+    "kind": "lecture",
+    "body": "Le BAIR propose le service en population (population serving) : on ajoute un petit bruit gaussien à un modèle commun pour en tirer N variantes, servies chacune à ses propres utilisateurs. Chaque variante est notée sur le trafic réel qu'elle reçoit, puis toutes sont fusionnées en un nouveau modèle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θₜ → θₜ + bruitᵢ (i = 1…N) → θₜ₊₁",
+      "legend": [
+        {
+          "symbol": "θₜ",
+          "meaning": "modèle source servi pendant la fenêtre t"
+        },
+        {
+          "symbol": "bruitᵢ",
+          "meaning": "petite perturbation gaussienne de la variante i"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre de variantes servies en même temps"
+        },
+        {
+          "symbol": "θₜ₊₁",
+          "meaning": "nouveau modèle issu de la fusion des variantes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-0312-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "standardisation",
+    "title": "Défi : standardiser 70",
+    "source": "Documentation scikit-learn, « StandardScaler »",
+    "kind": "defi",
+    "question": "Une variable a une moyenne de 50 et un écart-type de 10. Que devient la valeur 70 après standardisation ?",
+    "choices": [
+      "0,7",
+      "2",
+      "20",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "z = (70 − 50) / 10 = 2 : la valeur est à deux écarts-types au-dessus de la moyenne."
+  },
+  {
+    "id": "2026-12-22-0312-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "robot-omnidirectionnel",
+    "title": "Défi : combien de roues omnis ?",
+    "source": "Lynch & Park, Modern Robotics, chap. 13",
+    "kind": "defi",
+    "question": "Combien de roues omnidirectionnelles faut-il au minimum pour qu'un robot puisse commander à volonté x, y et θ ?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Le châssis a trois degrés de liberté (x, y, θ) : il faut au moins trois roues motorisées pour les commander tous les trois."
+  },
+  {
+    "id": "2026-12-22-0312-electronique-6",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "niveaux-logiques",
+    "title": "Défi : un capteur en 5 V",
+    "source": "Documentation Raspberry Pi, « GPIO »",
+    "kind": "defi",
+    "question": "Un capteur envoie un signal de 5 V. Que faire avant de le brancher sur une broche GPIO du Raspberry Pi ?",
+    "choices": [
+      "Rien, la broche accepte le 5 V",
+      "Abaisser le signal à 3,3 V, par exemple avec un pont diviseur",
+      "Ajouter un condensateur en série",
+      "Brancher le capteur sur la broche de masse"
+    ],
+    "answer": 1,
+    "explanation": "Les GPIO du Raspberry Pi sont en 3,3 V et ne tolèrent pas le 5 V. Un pont diviseur ou un adaptateur de niveau ramène le signal à 3,3 V."
+  },
+  {
+    "id": "2026-12-22-0312-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "energie-masse",
+    "title": "Défi : un gramme de masse",
+    "source": "HyperPhysics (Georgia State University), « Relativistic Energy »",
+    "kind": "defi",
+    "question": "Quelle énergie correspond à une masse de 1 g (0,001 kg) ? (c ≈ 3 × 10⁸ m/s)",
+    "choices": [
+      "9 × 10⁵ J",
+      "3 × 10⁵ J",
+      "9 × 10¹³ J",
+      "9 × 10¹⁶ J"
+    ],
+    "answer": 2,
+    "explanation": "E = 0,001 × (3 × 10⁸)² = 0,001 × 9 × 10¹⁶ = 9 × 10¹³ J. 9 × 10¹⁶ J serait l'énergie d'un kilogramme entier."
+  },
+  {
+    "id": "2026-12-22-0312-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-par-tas",
+    "title": "Défi : tas ou tri rapide ?",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 6",
+    "kind": "defi",
+    "question": "Quel avantage le tri par tas a-t-il sur le tri rapide ?",
+    "choices": [
+      "Il est stable",
+      "Il reste en O(n log n) dans le pire cas",
+      "Il est en O(n) sur une liste triée",
+      "Il n'utilise aucune comparaison"
+    ],
+    "answer": 1,
+    "explanation": "Le tri rapide peut tomber à O(n²) dans le pire cas ; le tri par tas reste en O(n log n). Il n'est en revanche pas stable."
+  },
+  {
+    "id": "2026-12-22-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "turbopropulseur",
+    "title": "Défi : ce que fait la turbine",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, « Turboprop Engine »",
+    "kind": "defi",
+    "question": "Dans un turbopropulseur, à quoi sert surtout la turbine à gaz ?",
+    "choices": [
+      "À faire tourner l'hélice",
+      "À chauffer la cabine",
+      "À freiner l'avion",
+      "À remplacer les ailes"
+    ],
+    "answer": 0,
+    "explanation": "La turbine entraîne l'hélice par un réducteur ; c'est l'hélice qui produit l'essentiel de la poussée."
+  },
+  {
+    "id": "2026-12-22-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "propulseur",
+    "title": "Défi : des décennies sur un plein",
+    "source": "NASA, « NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel » (https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/)",
+    "kind": "defi",
+    "question": "Selon la NASA, comment l'orbiteur lunaire LRO économise-t-il son carburant ?",
+    "choices": [
+      "Il a été ravitaillé en orbite",
+      "Il n'a presque plus besoin d'allumer ses propulseurs pour une manœuvre critique",
+      "Il a changé de carburant",
+      "Il s'est posé sur la Lune"
+    ],
+    "answer": 1,
+    "explanation": "La NASA indique que LRO a pratiquement supprimé l'allumage de ses propulseurs pour une manœuvre critique, qui consommait auparavant l'essentiel de son carburant."
+  }
+]

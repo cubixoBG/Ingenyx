@@ -90,7 +90,13 @@
       "La validation croisée",
       "Défi : 5 plis",
       "La recherche en faisceau",
-      "Défi : un faisceau de 1"
+      "Défi : un faisceau de 1",
+      "Le score F1",
+      "Défi : rappel parfait, précision 50 %",
+      "Les k plus proches voisins",
+      "Défi : pourquoi un k impair ?",
+      "Mettre les données à la même échelle",
+      "Défi : standardiser 70"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -182,7 +188,13 @@
       "Le wrench, effort d'un coup",
       "Défi : pousser un mur",
       "La fermeture de forme",
-      "Défi : bloquer une pièce plate"
+      "Défi : bloquer une pièce plate",
+      "Pousser et glisser à la fois",
+      "Défi : laver une vitre",
+      "Le graphe de visibilité",
+      "Défi : les nœuds du graphe",
+      "Le robot omnidirectionnel",
+      "Défi : combien de roues omnis ?"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -273,7 +285,13 @@
       "Le convertisseur élévateur",
       "Défi : de 5 V à combien ?",
       "Le 555 en clignotant",
-      "Défi : un 555 qui clignote"
+      "Défi : un 555 qui clignote",
+      "Le montage non inverseur",
+      "Défi : R₂ = 9 kΩ, R₁ = 1 kΩ",
+      "Le montage Darlington",
+      "Défi : deux gains de 100",
+      "Les broches du Raspberry Pi en 3,3 V",
+      "Défi : un capteur en 5 V"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -365,7 +383,13 @@
       "La loi des gaz parfaits",
       "Défi : une bouteille chauffée",
       "La vitesse de libération",
-      "Défi : une sonde plus lourde"
+      "Défi : une sonde plus lourde",
+      "Chauffer demande de l'énergie",
+      "Défi : un litre d'eau, +10 °C",
+      "La dilatation thermique",
+      "Défi : un pont de 100 m",
+      "La masse, une énergie",
+      "Défi : un gramme de masse"
     ],
     "informatique": [
       "Bits et octets",
@@ -457,7 +481,13 @@
       "P et NP",
       "Défi : vérifier un sudoku",
       "Chercher un mot sans reculer",
-      "Défi : le secret de KMP"
+      "Défi : le secret de KMP",
+      "L'hexadécimal",
+      "Défi : que vaut 0xFF ?",
+      "UTF-8, un texte en octets",
+      "Défi : le poids de « café »",
+      "Le tri par tas",
+      "Défi : tas ou tri rapide ?"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -549,7 +579,13 @@
       "Le rendement propulsif",
       "Défi : un jet deux fois plus rapide",
       "Cap vrai, cap magnétique",
-      "Défi : 10° Est"
+      "Défi : 10° Est",
+      "Le compensateur",
+      "Défi : garder le nez haut",
+      "Vx et Vy, deux façons de monter",
+      "Défi : un arbre en bout de piste",
+      "Le turbopropulseur",
+      "Défi : ce que fait la turbine"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -639,7 +675,13 @@
       "Dragonfly reçoit son spectromètre",
       "Défi : qui suit les décisions de l'agent ?",
       "Voir, écouter et répondre en même temps",
-      "Défi : un navigateur maison"
+      "Défi : un navigateur maison",
+      "Un réseau qui se répare dans l'espace",
+      "Défi : attraper une balle au vol",
+      "Tester une IA de conduite en boucle fermée",
+      "Défi : repérer une mauvaise réponse",
+      "Apprendre en servant les utilisateurs",
+      "Défi : des décennies sur un plein"
     ]
   },
   "liens": [
@@ -730,6 +772,12 @@
     "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
     "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
     "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
-    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+    "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+    "https://arxiv.org/abs/2612.29452",
+    "https://arxiv.org/abs/2612.29536",
+    "https://arxiv.org/abs/2612.29585",
+    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
   ]
 }
