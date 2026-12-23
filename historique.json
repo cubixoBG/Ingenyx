@@ -96,7 +96,13 @@
       "Les k plus proches voisins",
       "Défi : pourquoi un k impair ?",
       "Mettre les données à la même échelle",
-      "Défi : standardiser 70"
+      "Défi : standardiser 70",
+      "La régression logistique",
+      "Défi : un score nul",
+      "L'arbre de décision",
+      "Défi : un nœud pur",
+      "La forêt aléatoire",
+      "Défi : pourquoi tant d'arbres ?"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -194,7 +200,13 @@
       "Le graphe de visibilité",
       "Défi : les nœuds du graphe",
       "Le robot omnidirectionnel",
-      "Défi : combien de roues omnis ?"
+      "Défi : combien de roues omnis ?",
+      "Les angles d'Euler",
+      "Défi : θ = 0",
+      "Le quaternion unitaire",
+      "Défi : un demi-tour",
+      "La force contre-électromotrice",
+      "Défi : moteur bloqué"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -291,7 +303,13 @@
       "Le montage Darlington",
       "Défi : deux gains de 100",
       "Les broches du Raspberry Pi en 3,3 V",
-      "Défi : un capteur en 5 V"
+      "Défi : un capteur en 5 V",
+      "L'optocoupleur",
+      "Défi : un CTR de 50 %",
+      "Les trois mémoires de l'Uno",
+      "Défi : garder un réglage",
+      "Les mAh d'une batterie",
+      "Défi : 1 000 mAh à 50 mA"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -389,7 +407,13 @@
       "La dilatation thermique",
       "Défi : un pont de 100 m",
       "La masse, une énergie",
-      "Défi : un gramme de masse"
+      "Défi : un gramme de masse",
+      "La réflexion totale",
+      "Défi : de l'air vers l'eau",
+      "La chaleur latente",
+      "Défi : 2 kg de glace",
+      "La lentille mince",
+      "Défi : l'objet au foyer"
     ],
     "informatique": [
       "Bits et octets",
@@ -487,7 +511,13 @@
       "UTF-8, un texte en octets",
       "Défi : le poids de « café »",
       "Le tri par tas",
-      "Défi : tas ou tri rapide ?"
+      "Défi : tas ou tri rapide ?",
+      "Le codage de Huffman",
+      "Défi : le code le plus court",
+      "Le chiffrement à clé publique",
+      "Défi : ce qu'on peut publier",
+      "Le tri par base",
+      "Défi : pourquoi un tri stable ?"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -585,7 +615,13 @@
       "Vx et Vy, deux façons de monter",
       "Défi : un arbre en bout de piste",
       "Le turbopropulseur",
-      "Défi : ce que fait la turbine"
+      "Défi : ce que fait la turbine",
+      "L'angle de Mach",
+      "Défi : à Mach 2",
+      "La charge alaire",
+      "Défi : une aile deux fois plus grande",
+      "Les spoilers",
+      "Défi : spoilers au toucher"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -681,7 +717,13 @@
       "Tester une IA de conduite en boucle fermée",
       "Défi : repérer une mauvaise réponse",
       "Apprendre en servant les utilisateurs",
-      "Défi : des décennies sur un plein"
+      "Défi : des décennies sur un plein",
+      "Le retour de la récurrence",
+      "Défi : l'éolienne qui anticipe",
+      "Le réseau cible, vraiment utile ?",
+      "Défi : une politique pour tous les robots",
+      "Une grille qui sait où rouler",
+      "Défi : apprendre les maths par lemmes"
     ]
   },
   "liens": [
@@ -778,6 +820,12 @@
     "https://arxiv.org/abs/2612.29585",
     "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
     "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-    "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+    "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "https://arxiv.org/abs/2612.31380",
+    "https://arxiv.org/abs/2612.31470",
+    "https://arxiv.org/abs/2612.31577",
+    "https://arxiv.org/abs/2612.31585",
+    "https://arxiv.org/abs/2612.31427",
+    "https://spectrum.ieee.org/recurrent-neural-network"
   ]
 }

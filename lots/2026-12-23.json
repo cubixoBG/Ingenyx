@@ -1,0 +1,977 @@
+[
+  {
+    "id": "2026-12-23-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "regression-logistique",
+    "title": "La régression logistique",
+    "source": "Documentation scikit-learn, Logistic regression",
+    "kind": "lecture",
+    "body": "Pour classer en deux catégories, la régression logistique (logistic regression) calcule un score z = w·x + b, puis le passe dans la sigmoïde. Le résultat, entre 0 et 1, se lit comme la probabilité d'appartenir à la classe positive.",
+    "diagram": {
+      "type": "formule",
+      "expression": "σ(z) = 1 / (1 + e^(−z))",
+      "legend": [
+        {
+          "symbol": "z",
+          "meaning": "score linéaire w·x + b"
+        },
+        {
+          "symbol": "σ(z)",
+          "meaning": "probabilité estimée, entre 0 et 1"
+        },
+        {
+          "symbol": "e",
+          "meaning": "constante d'Euler, environ 2,718"
+        }
+      ]
+    },
+    "analogy": "Un curseur qui transforme n'importe quel score en pourcentage de confiance."
+  },
+  {
+    "id": "2026-12-23-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "angles-euler",
+    "title": "Les angles d'Euler",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 2",
+    "kind": "lecture",
+    "body": "Une orientation peut s'écrire avec trois angles d'Euler (Euler angles) : trois rotations successives autour d'axes choisis, par exemple Z puis Y puis Z. C'est compact, mais pour certaines valeurs deux axes s'alignent et la représentation devient singulière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R = R_z(φ) · R_y(θ) · R_z(ψ)",
+      "legend": [
+        {
+          "symbol": "R",
+          "meaning": "matrice de rotation finale"
+        },
+        {
+          "symbol": "φ, θ, ψ",
+          "meaning": "les trois angles d'Euler"
+        },
+        {
+          "symbol": "R_z, R_y",
+          "meaning": "rotations élémentaires autour de z et y"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "optocoupleur",
+    "title": "L'optocoupleur",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Un optocoupleur (optocoupler) enferme une LED et un phototransistor dans le même boîtier. La lumière transmet le signal sans fil électrique entre les deux côtés : c'est une isolation galvanique, utile pour protéger un microcontrôleur d'un circuit de puissance.",
+    "diagram": {
+      "type": "formule",
+      "expression": "CTR = I_C / I_F × 100 %",
+      "legend": [
+        {
+          "symbol": "CTR",
+          "meaning": "taux de transfert en courant (current transfer ratio)"
+        },
+        {
+          "symbol": "I_F",
+          "meaning": "courant dans la LED d'entrée"
+        },
+        {
+          "symbol": "I_C",
+          "meaning": "courant de collecteur en sortie"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "reflexion-totale",
+    "title": "La réflexion totale",
+    "source": "HyperPhysics (Georgia State University), Total Internal Reflection",
+    "kind": "lecture",
+    "body": "Quand la lumière passe d'un milieu à un autre moins réfringent, par exemple du verre vers l'air, elle s'écarte de la normale. Au-delà d'un angle critique, elle ne sort plus du tout : c'est la réflexion totale interne (total internal reflection), qui guide la lumière dans les fibres optiques.",
+    "diagram": {
+      "type": "formule",
+      "expression": "sin θc = n₂ / n₁",
+      "legend": [
+        {
+          "symbol": "θc",
+          "meaning": "angle critique, mesuré depuis la normale"
+        },
+        {
+          "symbol": "n₁",
+          "meaning": "indice du milieu de départ (le plus grand)"
+        },
+        {
+          "symbol": "n₂",
+          "meaning": "indice du milieu d'arrivée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "codage-huffman",
+    "title": "Le codage de Huffman",
+    "source": "Cormen et al., Introduction to Algorithms, Huffman codes",
+    "kind": "lecture",
+    "body": "Le codage de Huffman (Huffman coding) compresse un texte en donnant des codes binaires courts aux caractères fréquents et longs aux rares. On construit l'arbre en fusionnant, encore et encore, les deux symboles les moins fréquents.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Fréquences des lettres dans l'exemple du livre :",
+      "items": [
+        {
+          "label": "a",
+          "value": 45
+        },
+        {
+          "label": "b",
+          "value": 13
+        },
+        {
+          "label": "c",
+          "value": 12
+        },
+        {
+          "label": "d",
+          "value": 16
+        },
+        {
+          "label": "e",
+          "value": 9
+        },
+        {
+          "label": "f",
+          "value": 5
+        }
+      ],
+      "caption": "En milliers d'occurrences, exemple de Cormen et al."
+    }
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "angle-de-mach",
+    "title": "L'angle de Mach",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Mach Angle",
+    "kind": "lecture",
+    "body": "Un objet plus rapide que le son laisse derrière lui un cône d'ondes de pression, le cône de Mach (Mach cone). Plus il va vite, plus ce cône se referme : son demi-angle ne dépend que du nombre de Mach.",
+    "diagram": {
+      "type": "formule",
+      "expression": "sin μ = 1 / M",
+      "legend": [
+        {
+          "symbol": "μ",
+          "meaning": "angle de Mach, demi-angle du cône"
+        },
+        {
+          "symbol": "M",
+          "meaning": "nombre de Mach (supérieur à 1)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "reseau-recurrent",
+    "title": "Le retour de la récurrence",
+    "source": "IEEE Spectrum, « AI’s Next New Thing Could Be an Old Idea » (https://spectrum.ieee.org/recurrent-neural-network)",
+    "kind": "lecture",
+    "body": "En 2017, le transformer a remplacé la récurrence : il lit tous les mots en parallèle grâce à l'attention. Un réseau récurrent (recurrent neural network), lui, lit les données morceau par morceau en mettant à jour un état interne. Selon IEEE Spectrum, cette vieille idée revient.",
+    "diagram": {
+      "type": "formule",
+      "expression": "hₜ = f(hₜ₋₁, xₜ)",
+      "legend": [
+        {
+          "symbol": "hₜ",
+          "meaning": "état interne (mémoire) après l'étape t"
+        },
+        {
+          "symbol": "xₜ",
+          "meaning": "morceau de données lu à l'étape t"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fonction apprise par le réseau"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "regression-logistique",
+    "title": "Défi : un score nul",
+    "source": "Documentation scikit-learn, Logistic regression",
+    "kind": "defi",
+    "question": "Le score z vaut exactement 0. Quelle probabilité donne la sigmoïde ?",
+    "choices": [
+      "0",
+      "0,5",
+      "1",
+      "e"
+    ],
+    "answer": 1,
+    "explanation": "σ(0) = 1 / (1 + e⁰) = 1 / (1 + 1) = 0,5. Un score nul signifie que le modèle hésite autant entre les deux classes."
+  },
+  {
+    "id": "2026-12-23-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "angles-euler",
+    "title": "Défi : θ = 0",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 2",
+    "kind": "defi",
+    "question": "Avec les angles ZYZ, θ vaut 0. Que se passe-t-il ?",
+    "choices": [
+      "La rotation est impossible",
+      "Les deux rotations autour de z se confondent : seule φ + ψ compte",
+      "La matrice R devient nulle",
+      "Rien de particulier"
+    ],
+    "answer": 1,
+    "explanation": "Si θ = 0, la rotation centrale ne fait rien : les deux rotations autour de z s'additionnent. On ne peut plus distinguer φ de ψ, c'est une singularité de la représentation."
+  },
+  {
+    "id": "2026-12-23-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "optocoupleur",
+    "title": "Défi : un CTR de 50 %",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "Un optocoupleur a un CTR de 50 %. La LED reçoit 10 mA. Quel courant de sortie peut-on attendre ?",
+    "choices": [
+      "0,5 mA",
+      "5 mA",
+      "10 mA",
+      "20 mA"
+    ],
+    "answer": 1,
+    "explanation": "I_C = CTR × I_F = 0,5 × 10 mA = 5 mA."
+  },
+  {
+    "id": "2026-12-23-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "reflexion-totale",
+    "title": "Défi : de l'air vers l'eau",
+    "source": "HyperPhysics (Georgia State University), Total Internal Reflection",
+    "kind": "defi",
+    "question": "Un rayon passe de l'air (n = 1) vers l'eau (n ≈ 1,33). Peut-il subir une réflexion totale ?",
+    "choices": [
+      "Oui, au-delà de 49°",
+      "Oui, à tous les angles",
+      "Non, jamais dans ce sens",
+      "Seulement en lumière rouge"
+    ],
+    "answer": 2,
+    "explanation": "Il faudrait sin θc = 1,33 / 1 > 1 : impossible. La réflexion totale n'existe que vers un milieu d'indice plus faible, ici de l'eau vers l'air."
+  },
+  {
+    "id": "2026-12-23-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "codage-huffman",
+    "title": "Défi : le code le plus court",
+    "source": "Cormen et al., Introduction to Algorithms, Huffman codes",
+    "kind": "defi",
+    "question": "Dans l'exemple (a : 45, b : 13, c : 12, d : 16, e : 9, f : 5), quelle lettre reçoit le code le plus court ?",
+    "choices": [
+      "a",
+      "d",
+      "e",
+      "f"
+    ],
+    "answer": 0,
+    "explanation": "La lettre la plus fréquente, a, est fusionnée en dernier : elle reste près de la racine et reçoit un code d'un seul bit."
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "angle-de-mach",
+    "title": "Défi : à Mach 2",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Mach Angle",
+    "kind": "defi",
+    "question": "Un avion vole à Mach 2. Quel est le demi-angle de son cône de Mach ?",
+    "choices": [
+      "15°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "answer": 1,
+    "explanation": "sin μ = 1 / 2 = 0,5, donc μ = 30°."
+  },
+  {
+    "id": "2026-12-23-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "reseau-recurrent",
+    "title": "Défi : l'éolienne qui anticipe",
+    "source": "arXiv eess.SY, « A Low-Dimensional Interface for Predictive Pitch Control of Vertical-Axis Wind Turbines » (https://arxiv.org/abs/2612.31427) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Pour régler l'angle des pales d'une éolienne à axe vertical, des chercheurs prédisent la puissance à venir. Quel modèle utilisent-ils ?",
+    "choices": [
+      "Un modèle de séquence récurrent nourri d'un tour de rotor d'historique",
+      "Une simple table fixe, sans prédiction",
+      "Un capteur de vent seul, sans calcul",
+      "Un transformer entraîné sur du texte"
+    ],
+    "answer": 0,
+    "explanation": "L'étude développe un modèle de séquence récurrent qui lit l'historique sur une période de rotor, plus des données de vent, de puissance et de compensation, pour anticiper la correction des pales."
+  },
+  {
+    "id": "2026-12-23-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "arbre-de-decision",
+    "title": "L'arbre de décision",
+    "source": "Documentation scikit-learn, Decision Trees",
+    "kind": "lecture",
+    "body": "Un arbre de décision (decision tree) pose une suite de questions simples sur les données, du type « taille > 1,7 ? ». À chaque nœud, il choisit la question qui sépare le mieux les classes, mesurée par exemple par l'impureté de Gini.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Gini = 1 − Σ pₖ²",
+      "legend": [
+        {
+          "symbol": "pₖ",
+          "meaning": "proportion d'exemples de la classe k dans le nœud"
+        },
+        {
+          "symbol": "Σ",
+          "meaning": "somme sur toutes les classes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "quaternion-unitaire",
+    "title": "Le quaternion unitaire",
+    "source": "Lynch & Park, Modern Robotics, annexe B",
+    "kind": "lecture",
+    "body": "Un quaternion unitaire (unit quaternion) code une rotation d'angle θ autour d'un axe unitaire ω̂ avec quatre nombres. Contrairement aux angles d'Euler, il n'a pas de singularité, ce qui le rend pratique pour interpoler des orientations.",
+    "diagram": {
+      "type": "formule",
+      "expression": "q = ( cos(θ/2), ω̂ · sin(θ/2) )",
+      "legend": [
+        {
+          "symbol": "θ",
+          "meaning": "angle de la rotation"
+        },
+        {
+          "symbol": "ω̂",
+          "meaning": "axe de rotation, vecteur unitaire à 3 composantes"
+        },
+        {
+          "symbol": "q",
+          "meaning": "quaternion de norme 1 (4 nombres)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "memoires-arduino",
+    "title": "Les trois mémoires de l'Uno",
+    "source": "Documentation Arduino, Memory Guide",
+    "kind": "lecture",
+    "body": "Le microcontrôleur ATmega328P de l'Arduino Uno a trois mémoires. La Flash garde le programme, la SRAM contient les variables et s'efface à la coupure, l'EEPROM conserve de petites données même hors tension.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Taille de chaque mémoire :",
+      "items": [
+        {
+          "label": "Flash",
+          "value": 32
+        },
+        {
+          "label": "SRAM",
+          "value": 2
+        },
+        {
+          "label": "EEPROM",
+          "value": 1
+        }
+      ],
+      "caption": "En kilo-octets (Ko), ATmega328P"
+    }
+  },
+  {
+    "id": "2026-12-23-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "chaleur-latente",
+    "title": "La chaleur latente",
+    "source": "HyperPhysics (Georgia State University), Latent Heat",
+    "kind": "lecture",
+    "body": "Pendant un changement d'état, la température reste fixe : l'énergie fournie sert à défaire les liaisons, pas à chauffer. C'est la chaleur latente (latent heat). Pour fondre, la glace à 0 °C demande environ 334 kJ par kilogramme.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Q = m · L",
+      "legend": [
+        {
+          "symbol": "Q",
+          "meaning": "énergie nécessaire (J)"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse qui change d'état (kg)"
+        },
+        {
+          "symbol": "L",
+          "meaning": "chaleur latente (J/kg), ≈ 334 kJ/kg pour la fusion de la glace"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "chiffrement-cle-publique",
+    "title": "Le chiffrement à clé publique",
+    "source": "Cormen et al., Introduction to Algorithms, The RSA public-key cryptosystem",
+    "kind": "lecture",
+    "body": "Dans un chiffrement à clé publique (public-key cryptography) comme RSA, chacun a deux clés. La clé publique, diffusée à tous, sert à chiffrer ; seule la clé privée permet de déchiffrer. La sécurité de RSA repose sur la difficulté de factoriser de grands nombres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "C = Mᵉ mod n",
+      "legend": [
+        {
+          "symbol": "M",
+          "meaning": "message, vu comme un nombre"
+        },
+        {
+          "symbol": "(e, n)",
+          "meaning": "clé publique"
+        },
+        {
+          "symbol": "C",
+          "meaning": "message chiffré"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "charge-alaire",
+    "title": "La charge alaire",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "La charge alaire (wing loading) est le poids de l'avion divisé par la surface de ses ailes. Une forte charge alaire impose de voler plus vite pour produire assez de portance : la vitesse de décrochage augmente.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Charge alaire = W / S",
+      "legend": [
+        {
+          "symbol": "W",
+          "meaning": "poids de l'avion"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface alaire"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "q-learning",
+    "title": "Le réseau cible, vraiment utile ?",
+    "source": "arXiv cs.LG, « Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN) » (https://arxiv.org/abs/2612.31470) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "En apprentissage par renforcement profond (deep Q-learning), un réseau estime la valeur Q de chaque action et on lui ajoute souvent un réseau cible (target network). Une analyse mathématique conclut qu'il n'aide qu'à la stabilité numérique, pas à trouver la meilleure politique.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Q(s, a)",
+      "legend": [
+        {
+          "symbol": "s",
+          "meaning": "état dans lequel se trouve l'agent"
+        },
+        {
+          "symbol": "a",
+          "meaning": "action envisagée"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "valeur estimée de l'action a dans l'état s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "arbre-de-decision",
+    "title": "Défi : un nœud pur",
+    "source": "Documentation scikit-learn, Decision Trees",
+    "kind": "defi",
+    "question": "Tous les exemples d'un nœud sont de la même classe. Que vaut son impureté de Gini ?",
+    "choices": [
+      "0",
+      "0,5",
+      "1",
+      "Elle dépend du nombre d'exemples"
+    ],
+    "answer": 0,
+    "explanation": "Une seule classe a pₖ = 1 et les autres 0 : Gini = 1 − 1² = 0. Le nœud est pur, il n'y a plus rien à séparer."
+  },
+  {
+    "id": "2026-12-23-0312-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "quaternion-unitaire",
+    "title": "Défi : un demi-tour",
+    "source": "Lynch & Park, Modern Robotics, annexe B",
+    "kind": "defi",
+    "question": "Une rotation de 180° autour d'un axe ω̂ : que vaut la première composante du quaternion ?",
+    "choices": [
+      "1",
+      "0",
+      "−1",
+      "0,5"
+    ],
+    "answer": 1,
+    "explanation": "La première composante vaut cos(θ/2) = cos(90°) = 0. Le quaternion se réduit à (0, ω̂)."
+  },
+  {
+    "id": "2026-12-23-0312-electronique-4",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "memoires-arduino",
+    "title": "Défi : garder un réglage",
+    "source": "Documentation Arduino, Memory Guide",
+    "kind": "defi",
+    "question": "Ton programme doit retenir un réglage choisi par l'utilisateur, même après avoir débranché la carte. Où le ranger ?",
+    "choices": [
+      "Dans une variable en SRAM",
+      "Dans l'EEPROM",
+      "Dans un registre",
+      "Nulle part, c'est impossible"
+    ],
+    "answer": 1,
+    "explanation": "La SRAM s'efface à la coupure. L'EEPROM garde ses données hors tension : c'est elle qui sert à conserver des réglages."
+  },
+  {
+    "id": "2026-12-23-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "chaleur-latente",
+    "title": "Défi : 2 kg de glace",
+    "source": "HyperPhysics (Georgia State University), Latent Heat",
+    "kind": "defi",
+    "question": "Combien d'énergie faut-il pour faire fondre 2 kg de glace déjà à 0 °C ?",
+    "choices": [
+      "167 kJ",
+      "334 kJ",
+      "668 kJ",
+      "Rien, elle est déjà à 0 °C"
+    ],
+    "answer": 2,
+    "explanation": "Q = m · L = 2 × 334 kJ = 668 kJ. Être à 0 °C ne suffit pas : il faut encore cette énergie pour passer de solide à liquide."
+  },
+  {
+    "id": "2026-12-23-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "chiffrement-cle-publique",
+    "title": "Défi : ce qu'on peut publier",
+    "source": "Cormen et al., Introduction to Algorithms, The RSA public-key cryptosystem",
+    "kind": "defi",
+    "question": "Alice veut recevoir des messages chiffrés en RSA. Que peut-elle publier sans risque ?",
+    "choices": [
+      "Sa clé privée",
+      "Sa clé publique (e, n)",
+      "Les deux clés",
+      "Aucune clé"
+    ],
+    "answer": 1,
+    "explanation": "La clé publique ne sert qu'à chiffrer : la diffuser ne permet pas de lire les messages. La clé privée, elle, doit rester secrète."
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "charge-alaire",
+    "title": "Défi : une aile deux fois plus grande",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "Même poids, mais une surface alaire doublée. Que devient la charge alaire ?",
+    "choices": [
+      "Elle double",
+      "Elle ne change pas",
+      "Elle est divisée par deux",
+      "Elle est divisée par quatre"
+    ],
+    "answer": 2,
+    "explanation": "W / S avec S doublée donne une charge alaire divisée par deux : l'avion peut voler plus lentement sans décrocher."
+  },
+  {
+    "id": "2026-12-23-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "politique-robot",
+    "title": "Défi : une politique pour tous les robots",
+    "source": "arXiv cs.RO, « Scaling Embodiments for Robot Manipulation » (https://arxiv.org/abs/2612.31577) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Comment la politique CORES sait-elle quel robot elle commande parmi des milliers de corps différents ?",
+    "choices": [
+      "Un programme séparé par robot",
+      "Chaque corps de robot est codé par un token qui conditionne la politique",
+      "Elle ne commande qu'un seul modèle de bras",
+      "Un humain lui décrit le robot à chaque fois"
+    ],
+    "answer": 1,
+    "explanation": "Chaque corps (embodiment) est codé par un token donné à la politique. Entraînée sur 1,4 million de démonstrations et 86 000 corps simulés, elle commande même des robots absents de l'entraînement."
+  },
+  {
+    "id": "2026-12-23-0312-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "foret-aleatoire",
+    "title": "La forêt aléatoire",
+    "source": "Documentation scikit-learn, Ensembles: Random forests",
+    "kind": "lecture",
+    "body": "Une forêt aléatoire (random forest) entraîne de nombreux arbres, chacun sur un tirage aléatoire des exemples et des variables. Pour classer, les arbres votent. Un arbre seul colle vite à ses données ; la moyenne de beaucoup d'arbres variés est plus stable.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Vote de 10 arbres pour une image :",
+      "items": [
+        {
+          "label": "chat",
+          "value": 70
+        },
+        {
+          "label": "chien",
+          "value": 30
+        }
+      ],
+      "caption": "Chiffres d'illustration : la forêt répond « chat »."
+    }
+  },
+  {
+    "id": "2026-12-23-0312-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "moteur-courant-continu",
+    "title": "La force contre-électromotrice",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 5",
+    "kind": "lecture",
+    "body": "Un moteur à courant continu (DC motor) qui tourne se comporte aussi en générateur : il produit une force contre-électromotrice (back EMF) proportionnelle à sa vitesse. Elle s'oppose à la tension appliquée, donc le courant baisse quand le moteur accélère.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U = R · i + k · ω",
+      "legend": [
+        {
+          "symbol": "U",
+          "meaning": "tension appliquée (V)"
+        },
+        {
+          "symbol": "R · i",
+          "meaning": "chute de tension dans l'induit"
+        },
+        {
+          "symbol": "k · ω",
+          "meaning": "force contre-électromotrice, ω la vitesse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-electronique-5",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "capacite-batterie",
+    "title": "Les mAh d'une batterie",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "La capacité d'une batterie se donne en milliampères-heures (mAh) : la charge qu'elle peut fournir. En divisant par le courant consommé, on estime l'autonomie. C'est une valeur idéale : en pratique, la batterie livre un peu moins.",
+    "diagram": {
+      "type": "formule",
+      "expression": "t = Q / I",
+      "legend": [
+        {
+          "symbol": "t",
+          "meaning": "autonomie estimée (h)"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "capacité de la batterie (mAh)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant moyen consommé (mA)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "lentille-mince",
+    "title": "La lentille mince",
+    "source": "HyperPhysics (Georgia State University), Thin Lens Equation",
+    "kind": "lecture",
+    "body": "Une lentille convergente forme l'image d'un objet à une distance qui dépend de sa focale. La relation de conjugaison des lentilles minces (thin lens equation) relie la position de l'objet, celle de l'image et la distance focale.",
+    "diagram": {
+      "type": "formule",
+      "expression": "1/f = 1/dₒ + 1/dᵢ",
+      "legend": [
+        {
+          "symbol": "f",
+          "meaning": "distance focale de la lentille"
+        },
+        {
+          "symbol": "dₒ",
+          "meaning": "distance objet – lentille"
+        },
+        {
+          "symbol": "dᵢ",
+          "meaning": "distance lentille – image"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-par-base",
+    "title": "Le tri par base",
+    "source": "Cormen et al., Introduction to Algorithms, Radix sort",
+    "kind": "lecture",
+    "body": "Le tri par base (radix sort) trie des nombres chiffre par chiffre, en commençant par le moins significatif. Chaque passe utilise un tri stable, comme le tri par comptage. Pour d chiffres pouvant prendre k valeurs, le coût est linéaire en n.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(n) = Θ(d · (n + k))",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments à trier"
+        },
+        {
+          "symbol": "d",
+          "meaning": "nombre de chiffres par élément"
+        },
+        {
+          "symbol": "k",
+          "meaning": "valeurs possibles d'un chiffre (10 en décimal)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "spoilers",
+    "title": "Les spoilers",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, Flight Controls",
+    "kind": "lecture",
+    "body": "Les spoilers sont des panneaux qui se lèvent sur le dessus de l'aile. Ils perturbent l'écoulement : la portance baisse et la traînée augmente. On s'en sert pour descendre ou ralentir, et à l'atterrissage pour plaquer l'avion au sol.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Effet de la sortie des spoilers :",
+      "items": [
+        {
+          "label": "Portance, rentrés",
+          "value": 80
+        },
+        {
+          "label": "Portance, sortis",
+          "value": 50
+        },
+        {
+          "label": "Traînée, rentrés",
+          "value": 30
+        },
+        {
+          "label": "Traînée, sortis",
+          "value": 60
+        }
+      ],
+      "caption": "Chiffres d'illustration : seul le sens des variations compte."
+    }
+  },
+  {
+    "id": "2026-12-23-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "grille-occupation",
+    "title": "Une grille qui sait où rouler",
+    "source": "arXiv cs.RO, « Evidential- and Particle-Based Drivable Dynamic Occupancy Grid » (https://arxiv.org/abs/2612.31585) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Une voiture autonome découpe ses alentours en cases : c'est la grille d'occupation (occupancy grid). Des chercheurs proposent une grille qui estime d'un coup quatre informations par case, grâce à un filtrage dans le temps et un filtre à particules (particle filter).",
+    "diagram": {
+      "type": "formule",
+      "expression": "case → (occupée ?, dynamique, classe, roulable ?)",
+      "legend": [
+        {
+          "symbol": "occupée ?",
+          "meaning": "état d'occupation : libre, occupée ou inconnue"
+        },
+        {
+          "symbol": "dynamique",
+          "meaning": "mouvement de l'obstacle"
+        },
+        {
+          "symbol": "classe",
+          "meaning": "type d'obstacle"
+        },
+        {
+          "symbol": "roulable ?",
+          "meaning": "espace où la voiture peut rouler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-0312-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "foret-aleatoire",
+    "title": "Défi : pourquoi tant d'arbres ?",
+    "source": "Documentation scikit-learn, Ensembles: Random forests",
+    "kind": "defi",
+    "question": "Quel est le principal intérêt de faire voter de nombreux arbres plutôt qu'un seul ?",
+    "choices": [
+      "Chaque arbre devient plus profond",
+      "Réduire la variance, donc le surapprentissage",
+      "Ne plus avoir besoin de données d'entraînement",
+      "Rendre le modèle plus facile à lire"
+    ],
+    "answer": 1,
+    "explanation": "Des arbres entraînés sur des tirages différents font des erreurs différentes : leur vote moyen les compense et le modèle surapprend moins qu'un arbre seul."
+  },
+  {
+    "id": "2026-12-23-0312-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "moteur-courant-continu",
+    "title": "Défi : moteur bloqué",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 5",
+    "kind": "defi",
+    "question": "L'arbre du moteur est bloqué (ω = 0) sous tension. Que devient le courant ?",
+    "choices": [
+      "Il s'annule",
+      "Il est maximal : i = U / R",
+      "Il change de sens",
+      "Il vaut k · ω"
+    ],
+    "answer": 1,
+    "explanation": "Sans rotation, plus de force contre-électromotrice : toute la tension tombe dans R, et i = U / R. C'est le courant de démarrage, le plus élevé."
+  },
+  {
+    "id": "2026-12-23-0312-electronique-6",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "capacite-batterie",
+    "title": "Défi : 1 000 mAh à 50 mA",
+    "source": "All About Circuits",
+    "kind": "defi",
+    "question": "Un montage consomme 50 mA sur une batterie de 1 000 mAh. Quelle autonomie idéale ?",
+    "choices": [
+      "2 h",
+      "5 h",
+      "20 h",
+      "50 h"
+    ],
+    "answer": 2,
+    "explanation": "t = Q / I = 1 000 mAh / 50 mA = 20 h, en théorie. La vraie autonomie sera un peu plus courte."
+  },
+  {
+    "id": "2026-12-23-0312-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "lentille-mince",
+    "title": "Défi : l'objet au foyer",
+    "source": "HyperPhysics (Georgia State University), Thin Lens Equation",
+    "kind": "defi",
+    "question": "On place l'objet exactement à la distance focale (dₒ = f). Où se forme l'image ?",
+    "choices": [
+      "Sur la lentille",
+      "À la distance 2f",
+      "À l'infini",
+      "Au même endroit que l'objet"
+    ],
+    "answer": 2,
+    "explanation": "1/dᵢ = 1/f − 1/f = 0, donc dᵢ est infinie : les rayons ressortent parallèles. C'est le principe d'un projecteur de phare."
+  },
+  {
+    "id": "2026-12-23-0312-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "tri-par-base",
+    "title": "Défi : pourquoi un tri stable ?",
+    "source": "Cormen et al., Introduction to Algorithms, Radix sort",
+    "kind": "defi",
+    "question": "Pourquoi chaque passe du tri par base doit-elle utiliser un tri stable ?",
+    "choices": [
+      "Pour aller plus vite",
+      "Pour garder l'ordre obtenu sur les chiffres déjà triés",
+      "Pour économiser de la mémoire",
+      "Ce n'est pas nécessaire"
+    ],
+    "answer": 1,
+    "explanation": "À égalité sur le chiffre courant, un tri stable garde l'ordre des passes précédentes. Sans cela, le travail fait sur les chiffres de poids faible serait perdu."
+  },
+  {
+    "id": "2026-12-23-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "spoilers",
+    "title": "Défi : spoilers au toucher",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, Flight Controls",
+    "kind": "defi",
+    "question": "Pourquoi sortir les spoilers juste après le toucher des roues ?",
+    "choices": [
+      "Pour reprendre de la vitesse",
+      "Pour réduire la portance et charger les roues, ce qui rend le freinage efficace",
+      "Pour refroidir les freins",
+      "Pour augmenter la portance"
+    ],
+    "answer": 1,
+    "explanation": "En détruisant la portance, les spoilers transfèrent le poids sur les roues : les freins accrochent mieux, et la traînée ajoutée ralentit aussi l'avion."
+  },
+  {
+    "id": "2026-12-23-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-maths",
+    "title": "Défi : apprendre les maths par lemmes",
+    "source": "arXiv cs.LG, « Is Human Mathematics Learnable Because It Is Compressible? » (https://arxiv.org/abs/2612.31380) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Après avoir entraîné environ 12 000 réseaux, surtout de petits transformers, que suggèrent les auteurs pour aider les modèles à apprendre les maths ?",
+    "choices": [
+      "Supprimer les définitions des données",
+      "Écrire dans les données les résultats intermédiaires réutilisables",
+      "Ne montrer que les théorèmes finaux",
+      "Entraîner un seul très grand réseau"
+    ],
+    "answer": 1,
+    "explanation": "Comme les lemmes en mathématiques humaines, énoncer les résultats intermédiaires réutilisables dans les données d'entraînement pourrait aider les modèles à apprendre."
+  }
+]
