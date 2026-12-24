@@ -102,7 +102,13 @@
       "L'arbre de décision",
       "Défi : un nœud pur",
       "La forêt aléatoire",
-      "Défi : pourquoi tant d'arbres ?"
+      "Défi : pourquoi tant d'arbres ?",
+      "Les k-moyennes",
+      "Défi : relancer les k-moyennes",
+      "L'analyse en composantes principales",
+      "Défi : garder deux composantes",
+      "La machine à vecteurs de support",
+      "Défi : un point loin de la frontière"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -206,7 +212,13 @@
       "Le quaternion unitaire",
       "Défi : un demi-tour",
       "La force contre-électromotrice",
-      "Défi : moteur bloqué"
+      "Défi : moteur bloqué",
+      "La carte de routes probabiliste",
+      "Défi : un nouveau trajet",
+      "Les paramètres d'un nœud ROS",
+      "Défi : changer un réglage en marche",
+      "Le fichier de lancement",
+      "Défi : cinq nœuds à démarrer"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -309,7 +321,13 @@
       "Les trois mémoires de l'Uno",
       "Défi : garder un réglage",
       "Les mAh d'une batterie",
-      "Défi : 1 000 mAh à 50 mA"
+      "Défi : 1 000 mAh à 50 mA",
+      "Les portes logiques",
+      "Défi : une porte ET à 3 entrées",
+      "La bascule D",
+      "Défi : D change entre deux fronts",
+      "Le registre à décalage",
+      "Défi : deux 74HC595 en chaîne"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -413,7 +431,13 @@
       "La chaleur latente",
       "Défi : 2 kg de glace",
       "La lentille mince",
-      "Défi : l'objet au foyer"
+      "Défi : l'objet au foyer",
+      "L'énergie de rotation",
+      "Défi : un volant deux fois plus rapide",
+      "Le premier principe",
+      "Défi : un gaz qui pousse un piston",
+      "Le rendement de Carnot",
+      "Défi : entre 600 K et 300 K"
     ],
     "informatique": [
       "Bits et octets",
@@ -517,7 +541,13 @@
       "Le chiffrement à clé publique",
       "Défi : ce qu'on peut publier",
       "Le tri par base",
-      "Défi : pourquoi un tri stable ?"
+      "Défi : pourquoi un tri stable ?",
+      "L'arbre B",
+      "Défi : des nœuds bien remplis",
+      "La plus longue sous-séquence commune",
+      "Défi : ABCB et BDCAB",
+      "La mémoire virtuelle",
+      "Défi : des pages de 4 096 octets"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -621,7 +651,13 @@
       "La charge alaire",
       "Défi : une aile deux fois plus grande",
       "Les spoilers",
-      "Défi : spoilers au toucher"
+      "Défi : spoilers au toucher",
+      "La couche limite",
+      "Défi : contre la paroi",
+      "L'horizon artificiel",
+      "Défi : un rotor rapide",
+      "Le variomètre",
+      "Défi : prise statique bouchée"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -723,7 +759,13 @@
       "Le réseau cible, vraiment utile ?",
       "Défi : une politique pour tous les robots",
       "Une grille qui sait où rouler",
-      "Défi : apprendre les maths par lemmes"
+      "Défi : apprendre les maths par lemmes",
+      "Un robot de champ au centimètre",
+      "Défi : freiner avant l'obstacle",
+      "Un capteur d'effort qui dérive",
+      "Défi : une vitesse dont on peut s'arrêter",
+      "Un CubeSat seul dans l'espace lointain",
+      "Défi : un modèle du monde dix fois plus petit"
     ]
   },
   "liens": [
@@ -826,6 +868,12 @@
     "https://arxiv.org/abs/2612.31577",
     "https://arxiv.org/abs/2612.31585",
     "https://arxiv.org/abs/2612.31427",
-    "https://spectrum.ieee.org/recurrent-neural-network"
+    "https://spectrum.ieee.org/recurrent-neural-network",
+    "https://arxiv.org/abs/2612.35533",
+    "https://arxiv.org/abs/2612.35640",
+    "https://arxiv.org/abs/2612.35689",
+    "https://arxiv.org/abs/2612.35759",
+    "https://arxiv.org/abs/2612.35732",
+    "https://spectrum.ieee.org/guarding-from-solar-storms"
   ]
 }

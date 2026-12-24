@@ -1,0 +1,969 @@
+[
+  {
+    "id": "2026-12-24-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "k-moyennes",
+    "title": "Les k-moyennes",
+    "source": "Documentation scikit-learn, Clustering (K-means)",
+    "kind": "lecture",
+    "body": "Les k-moyennes (k-means) regroupent des données sans étiquettes en k groupes. On place k centres, on rattache chaque point au centre le plus proche, puis on déplace chaque centre à la moyenne de ses points, et on recommence jusqu'à stabilité.",
+    "diagram": {
+      "type": "formule",
+      "expression": "inertie = Σ ‖xᵢ − μ‖²",
+      "legend": [
+        {
+          "symbol": "xᵢ",
+          "meaning": "un point de données"
+        },
+        {
+          "symbol": "μ",
+          "meaning": "centre du groupe auquel xᵢ est rattaché"
+        },
+        {
+          "symbol": "Σ",
+          "meaning": "somme sur tous les points"
+        }
+      ]
+    },
+    "analogy": "Comme placer k boîtes aux lettres dans un quartier pour que chacun ait la sienne au plus près."
+  },
+  {
+    "id": "2026-12-24-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "prm",
+    "title": "La carte de routes probabiliste",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "lecture",
+    "body": "La carte de routes probabiliste (probabilistic roadmap, PRM) tire au hasard des configurations sans collision, puis relie les voisines par des trajets droits vérifiés libres. On cherche ensuite un chemin dans ce graphe, par exemple avec A*.",
+    "diagram": {
+      "type": "formule",
+      "expression": "G = (N, E)",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "nœuds : configurations libres tirées au hasard"
+        },
+        {
+          "symbol": "E",
+          "meaning": "arêtes : trajets droits sans collision entre voisines"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "portes-logiques",
+    "title": "Les portes logiques",
+    "source": "All About Circuits, Digital Logic",
+    "kind": "lecture",
+    "body": "Une porte logique (logic gate) combine des entrées valant 0 ou 1. La porte ET (AND) ne donne 1 que si toutes ses entrées valent 1, la porte OU (OR) dès qu'une entrée vaut 1, et la porte NON (NOT) inverse son entrée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ET : S = A · B    OU : S = A + B",
+      "legend": [
+        {
+          "symbol": "A, B",
+          "meaning": "entrées, 0 ou 1"
+        },
+        {
+          "symbol": "S",
+          "meaning": "sortie"
+        },
+        {
+          "symbol": "·",
+          "meaning": "ET logique"
+        },
+        {
+          "symbol": "+",
+          "meaning": "OU logique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "energie-rotation",
+    "title": "L'énergie de rotation",
+    "source": "HyperPhysics (Georgia State University), Rotational kinetic energy",
+    "kind": "lecture",
+    "body": "Un objet qui tourne stocke de l'énergie même sans avancer. Elle dépend de son moment d'inertie et du carré de sa vitesse angulaire : c'est le principe du volant d'inertie (flywheel).",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = ½ I ω²",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie cinétique de rotation, en joules"
+        },
+        {
+          "symbol": "I",
+          "meaning": "moment d'inertie, en kg·m²"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "vitesse angulaire, en rad/s"
+        }
+      ]
+    },
+    "analogy": "Comme une toupie qui garde son élan : plus elle tourne vite, plus il faut d'énergie pour l'arrêter."
+  },
+  {
+    "id": "2026-12-24-0312-informatique-1",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "arbre-b",
+    "title": "L'arbre B",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 18",
+    "kind": "lecture",
+    "body": "Un arbre B (B-tree) range beaucoup de clés dans chaque nœud, si bien qu'il reste très peu profond. Pensé pour les disques, il réduit le nombre de lectures : bases de données et systèmes de fichiers l'utilisent.",
+    "diagram": {
+      "type": "formule",
+      "expression": "h ≤ log_t((n + 1) / 2)",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "hauteur de l'arbre"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de clés"
+        },
+        {
+          "symbol": "t",
+          "meaning": "degré minimal : chaque nœud sauf la racine a au moins t − 1 clés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "couche-limite",
+    "title": "La couche limite",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Boundary Layer",
+    "kind": "lecture",
+    "body": "Au contact d'une aile, l'air colle à la paroi : sa vitesse y est nulle, puis remonte sur une fine épaisseur, la couche limite (boundary layer). C'est là que naît la traînée de frottement.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Vitesse de l'air selon la hauteur au-dessus de l'aile :",
+      "items": [
+        {
+          "label": "À la paroi",
+          "value": 0
+        },
+        {
+          "label": "Bas de la couche",
+          "value": 40
+        },
+        {
+          "label": "Milieu",
+          "value": 75
+        },
+        {
+          "label": "Haut de la couche",
+          "value": 95
+        },
+        {
+          "label": "Hors couche",
+          "value": 100
+        }
+      ],
+      "caption": "Chiffres d'illustration : vitesse en % de l'écoulement libre"
+    }
+  },
+  {
+    "id": "2026-12-24-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "ecart-lateral",
+    "title": "Un robot de champ au centimètre",
+    "source": "arXiv cs.RO, « Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields » (https://arxiv.org/abs/2612.35759) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Pour ramasser du plastique dans les champs de coton, un véhicule autonome suit les rangs grâce au GPS RTK. Il mesure son écart latéral à la trajectoire (cross-track error) et corrige sa direction avec un retour proportionnel-dérivé. Écart médian : 1,1 à 1,2 cm.",
+    "diagram": {
+      "type": "formule",
+      "expression": "u = Kp·e + Kd·de/dt",
+      "legend": [
+        {
+          "symbol": "e",
+          "meaning": "écart latéral à la trajectoire"
+        },
+        {
+          "symbol": "Kp",
+          "meaning": "gain proportionnel"
+        },
+        {
+          "symbol": "Kd",
+          "meaning": "gain dérivé"
+        },
+        {
+          "symbol": "u",
+          "meaning": "commande de direction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "k-moyennes",
+    "title": "Défi : relancer les k-moyennes",
+    "source": "Documentation scikit-learn, Clustering (K-means)",
+    "kind": "defi",
+    "question": "Pourquoi lance-t-on souvent les k-moyennes plusieurs fois, avec des centres de départ différents ?",
+    "choices": [
+      "Pour obtenir plus de groupes",
+      "Parce que le résultat dépend des centres de départ et peut rester bloqué sur une solution moins bonne",
+      "Parce que l'algorithme ne converge jamais",
+      "Pour étiqueter les données"
+    ],
+    "answer": 1,
+    "explanation": "L'algorithme converge toujours, mais parfois vers un minimum local qui dépend de l'initialisation. On garde le passage qui donne l'inertie la plus faible."
+  },
+  {
+    "id": "2026-12-24-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "prm",
+    "title": "Défi : un nouveau trajet",
+    "source": "Lynch & Park, Modern Robotics, chap. 10",
+    "kind": "defi",
+    "question": "Une PRM a été construite pour un entrepôt dont les obstacles ne bougent pas. On veut un trajet avec un autre départ et un autre but. Que fait-on ?",
+    "choices": [
+      "On reconstruit tout le graphe",
+      "On relie le départ et le but au graphe existant, puis on y cherche un chemin",
+      "On abandonne la PRM pour une boucle ouverte",
+      "On tire un seul nouveau nœud au hasard"
+    ],
+    "answer": 1,
+    "explanation": "La PRM sert à plusieurs requêtes : tant que l'environnement est fixe, le graphe reste valable. Il suffit d'y raccorder le départ et le but."
+  },
+  {
+    "id": "2026-12-24-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "portes-logiques",
+    "title": "Défi : une porte ET à 3 entrées",
+    "source": "All About Circuits, Digital Logic",
+    "kind": "defi",
+    "question": "Combien de lignes compte la table de vérité d'une porte ET à 3 entrées, et combien donnent une sortie à 1 ?",
+    "choices": [
+      "8 lignes, 1 seule à 1",
+      "6 lignes, 3 à 1",
+      "8 lignes, 7 à 1",
+      "3 lignes, 1 à 1"
+    ],
+    "answer": 0,
+    "explanation": "3 entrées binaires donnent 2³ = 8 combinaisons. Une porte ET ne sort 1 que si les trois entrées valent 1 : une seule ligne."
+  },
+  {
+    "id": "2026-12-24-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "energie-rotation",
+    "title": "Défi : un volant deux fois plus rapide",
+    "source": "HyperPhysics (Georgia State University), Rotational kinetic energy",
+    "kind": "defi",
+    "question": "Un volant d'inertie tourne deux fois plus vite. Son énergie de rotation est multipliée par…",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "½"
+    ],
+    "answer": 1,
+    "explanation": "L'énergie dépend de ω² : doubler ω multiplie l'énergie par 2² = 4."
+  },
+  {
+    "id": "2026-12-24-0312-informatique-2",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "arbre-b",
+    "title": "Défi : des nœuds bien remplis",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 18",
+    "kind": "defi",
+    "question": "Pourquoi un arbre B met-il des centaines de clés par nœud plutôt que deux ?",
+    "choices": [
+      "Pour économiser de la mémoire vive",
+      "Pour réduire la hauteur, donc le nombre d'accès au disque",
+      "Pour pouvoir stocker des clés en double",
+      "Pour éviter de trier les clés"
+    ],
+    "answer": 1,
+    "explanation": "Plus un nœud a de fils, plus l'arbre est bas. Chaque niveau coûte une lecture sur disque : un arbre bas se parcourt en peu de lectures."
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "couche-limite",
+    "title": "Défi : contre la paroi",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Boundary Layer",
+    "kind": "defi",
+    "question": "Quelle est la vitesse de l'air juste au contact de la surface de l'aile, par rapport à l'aile ?",
+    "choices": [
+      "Nulle",
+      "Égale à la vitesse de l'avion",
+      "Supérieure à celle de l'écoulement libre",
+      "Égale à la vitesse du son"
+    ],
+    "answer": 0,
+    "explanation": "L'air adhère à la paroi : sa vitesse y est nulle, puis augmente dans la couche limite jusqu'à celle de l'écoulement libre."
+  },
+  {
+    "id": "2026-12-24-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-fermee",
+    "title": "Défi : freiner avant l'obstacle",
+    "source": "arXiv cs.RO, « Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution » (https://arxiv.org/abs/2612.35640) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un planificateur vision-langage met plusieurs secondes à prédire des paquets d'actions et ne voit pas les obstacles qui surgissent. Quel ajout testent les chercheurs ?",
+    "choices": [
+      "Un petit contrôleur qui décide à chaque pas d'exécuter, de remplacer ou d'attendre",
+      "Un planificateur encore plus gros",
+      "Exécuter les paquets d'actions sans les vérifier",
+      "Supprimer le capteur de profondeur"
+    ],
+    "answer": 0,
+    "explanation": "Le contrôleur, un réseau de 144 000 paramètres, lit la profondeur à chaque pas : 22 % de trajets sans collision, contre 6 % pour le planificateur seul, en simulation."
+  },
+  {
+    "id": "2026-12-24-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "acp",
+    "title": "L'analyse en composantes principales",
+    "source": "Documentation scikit-learn, Decomposition (PCA)",
+    "kind": "lecture",
+    "body": "L'analyse en composantes principales (principal component analysis, PCA) cherche les directions où les données varient le plus. En ne gardant que les premières, on réduit le nombre de dimensions tout en conservant l'essentiel de la variance.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Variance expliquée par chaque composante :",
+      "items": [
+        {
+          "label": "Composante 1",
+          "value": 62
+        },
+        {
+          "label": "Composante 2",
+          "value": 24
+        },
+        {
+          "label": "Composante 3",
+          "value": 9
+        },
+        {
+          "label": "Composante 4",
+          "value": 5
+        }
+      ],
+      "caption": "Chiffres d'illustration : part de la variance expliquée, en %"
+    }
+  },
+  {
+    "id": "2026-12-24-0312-robotique-3",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "parametres-ros",
+    "title": "Les paramètres d'un nœud ROS",
+    "source": "Documentation ROS, ROS 2, Parameters",
+    "kind": "lecture",
+    "body": "Un paramètre ROS (parameter) est une valeur de réglage propre à un nœud (node), par exemple une vitesse maximale. On le fixe au démarrage, puis on peut le lire ou le changer pendant que le nœud tourne, sans recompiler.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ros2 param set /nœud clé valeur",
+      "legend": [
+        {
+          "symbol": "/nœud",
+          "meaning": "nom du nœud visé"
+        },
+        {
+          "symbol": "clé",
+          "meaning": "nom du paramètre"
+        },
+        {
+          "symbol": "valeur",
+          "meaning": "nouvelle valeur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bascule-d",
+    "title": "La bascule D",
+    "source": "All About Circuits, Digital Logic, Flip-Flops",
+    "kind": "lecture",
+    "body": "Une bascule D (D flip-flop) mémorise un bit. Au front montant de l'horloge (clock), elle copie son entrée D sur sa sortie Q, puis garde cette valeur jusqu'au front suivant, même si D change entre-temps.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Q ← D au front montant",
+      "legend": [
+        {
+          "symbol": "D",
+          "meaning": "entrée de donnée"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "sortie mémorisée"
+        },
+        {
+          "symbol": "front montant",
+          "meaning": "passage de l'horloge de 0 à 1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "premier-principe",
+    "title": "Le premier principe",
+    "source": "HyperPhysics (Georgia State University), First law of thermodynamics",
+    "kind": "lecture",
+    "body": "Le premier principe de la thermodynamique (first law of thermodynamics) est un bilan d'énergie : la variation d'énergie interne d'un système égale la chaleur qu'il reçoit moins le travail qu'il fournit.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ΔU = Q − W",
+      "legend": [
+        {
+          "symbol": "ΔU",
+          "meaning": "variation d'énergie interne"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "chaleur reçue par le système"
+        },
+        {
+          "symbol": "W",
+          "meaning": "travail fourni par le système"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "plsc",
+    "title": "La plus longue sous-séquence commune",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 15",
+    "kind": "lecture",
+    "body": "La plus longue sous-séquence commune (longest common subsequence) de deux textes garde leurs lettres communes dans l'ordre, sans exiger qu'elles se suivent. La programmation dynamique la trouve en remplissant un tableau de m × n cases.",
+    "diagram": {
+      "type": "formule",
+      "expression": "c[i,j] = c[i−1,j−1] + 1 si xᵢ = yⱼ, sinon max(c[i−1,j], c[i,j−1])",
+      "legend": [
+        {
+          "symbol": "c[i,j]",
+          "meaning": "longueur pour les i premières lettres de x et les j premières de y"
+        },
+        {
+          "symbol": "xᵢ, yⱼ",
+          "meaning": "lettres comparées"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "horizon-artificiel",
+    "title": "L'horizon artificiel",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 8",
+    "kind": "lecture",
+    "body": "L'horizon artificiel (attitude indicator) montre l'assiette et l'inclinaison de l'avion. Il repose sur un gyroscope : un rotor qui tourne vite garde son orientation dans l'espace (rigidité gyroscopique) pendant que l'avion bouge autour de lui.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = I × ω",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "moment cinétique du rotor : plus il est grand, plus le rotor garde son axe"
+        },
+        {
+          "symbol": "I",
+          "meaning": "moment d'inertie du rotor"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "vitesse de rotation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "biais-capteur",
+    "title": "Un capteur d'effort qui dérive",
+    "source": "arXiv cs.RO, « Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification » (https://arxiv.org/abs/2612.35689) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Au poignet d'un bras robot, un capteur force-couple (force-torque sensor) mesure les efforts sur l'outil. Son biais, souvent traité comme constant, dérive avec la chaleur et les contraintes. Une méthode l'estime en continu, avec sa dérive et l'inertie de la charge portée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "mesure = effort réel + biais(t)",
+      "legend": [
+        {
+          "symbol": "effort réel",
+          "meaning": "force et couple vraiment appliqués"
+        },
+        {
+          "symbol": "biais(t)",
+          "meaning": "décalage du capteur, qui varie avec le temps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "acp",
+    "title": "Défi : garder deux composantes",
+    "source": "Documentation scikit-learn, Decomposition (PCA)",
+    "kind": "defi",
+    "question": "Les deux premières composantes expliquent 62 % et 24 % de la variance. Quelle part de la variance garde-t-on avec elles seules ?",
+    "choices": [
+      "24 %",
+      "62 %",
+      "86 %",
+      "100 %"
+    ],
+    "answer": 2,
+    "explanation": "Les composantes sont décorrélées : leurs parts de variance s'additionnent. 62 + 24 = 86 % de la variance totale."
+  },
+  {
+    "id": "2026-12-24-0312-robotique-4",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "parametres-ros",
+    "title": "Défi : changer un réglage en marche",
+    "source": "Documentation ROS, ROS 2, Parameters",
+    "kind": "defi",
+    "question": "Vous voulez essayer une autre vitesse maximale sur un nœud ROS 2 déjà lancé. Que faites-vous ?",
+    "choices": [
+      "Recompiler le paquet",
+      "Redémarrer l'ordinateur",
+      "Changer le paramètre avec ros2 param set",
+      "Créer un nouveau nœud"
+    ],
+    "answer": 2,
+    "explanation": "Un paramètre se modifie pendant que le nœud tourne, par exemple avec la commande ros2 param set : pas besoin de recompiler ni de relancer."
+  },
+  {
+    "id": "2026-12-24-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "bascule-d",
+    "title": "Défi : D change entre deux fronts",
+    "source": "All About Circuits, Digital Logic, Flip-Flops",
+    "kind": "defi",
+    "question": "Entre deux fronts montants d'horloge, l'entrée D d'une bascule D passe de 0 à 1. Que fait la sortie Q ?",
+    "choices": [
+      "Elle passe à 1 tout de suite",
+      "Elle garde sa valeur jusqu'au prochain front montant",
+      "Elle oscille",
+      "Elle passe à 0"
+    ],
+    "answer": 1,
+    "explanation": "La bascule ne regarde D qu'au front montant de l'horloge. Entre deux fronts, Q reste figée : c'est ce qui en fait une mémoire."
+  },
+  {
+    "id": "2026-12-24-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "premier-principe",
+    "title": "Défi : un gaz qui pousse un piston",
+    "source": "HyperPhysics (Georgia State University), First law of thermodynamics",
+    "kind": "defi",
+    "question": "Un gaz reçoit 500 J de chaleur et fournit 200 J de travail en poussant un piston. Quelle est la variation de son énergie interne ?",
+    "choices": [
+      "700 J",
+      "300 J",
+      "−300 J",
+      "200 J"
+    ],
+    "answer": 1,
+    "explanation": "ΔU = Q − W = 500 − 200 = 300 J. Le reste de la chaleur reçue est parti en travail."
+  },
+  {
+    "id": "2026-12-24-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "plsc",
+    "title": "Défi : ABCB et BDCAB",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 15",
+    "kind": "defi",
+    "question": "Quelle est la longueur de la plus longue sous-séquence commune de « ABCB » et « BDCAB » ?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "« BCB » apparaît dans l'ordre dans les deux mots. « ABCB » entier est impossible : dans BDCAB, le A n'est suivi que d'un B."
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "horizon-artificiel",
+    "title": "Défi : un rotor rapide",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 8",
+    "kind": "defi",
+    "question": "Pourquoi le rotor du gyroscope d'un horizon artificiel tourne-t-il très vite ?",
+    "choices": [
+      "Pour produire de l'électricité",
+      "Pour augmenter sa rigidité dans l'espace",
+      "Pour refroidir l'instrument",
+      "Pour mesurer la vitesse de l'avion"
+    ],
+    "answer": 1,
+    "explanation": "Plus le rotor tourne vite, plus il résiste aux changements d'orientation : il sert de référence fixe pendant que l'avion s'incline."
+  },
+  {
+    "id": "2026-12-24-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "apprentissage-par-renforcement",
+    "title": "Défi : une vitesse dont on peut s'arrêter",
+    "source": "arXiv eess.SY, « Physics-Aware Action Shaping for Safe Reinforcement Learning of Tilt-Rotor VTOL Velocity Control » (https://arxiv.org/abs/2612.35732) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un drone à rotors basculants est piloté par apprentissage par renforcement (reinforcement learning). Que fait le module ajouté entre l'agent et l'engin, à chaque pas ?",
+    "choices": [
+      "Il limite la vitesse demandée à la plus grande depuis laquelle l'engin peut encore s'arrêter",
+      "Il coupe les moteurs dès qu'une erreur survient",
+      "Il remplace l'agent par un pilote humain",
+      "Il double la vitesse demandée"
+    ],
+    "answer": 0,
+    "explanation": "Pour chaque axe, il calcule cette vitesse d'après l'inclinaison des rotors et le roulis, puis écrête la commande. Sans lui, aucun essai n'a appris lors de la première étape en simulation."
+  },
+  {
+    "id": "2026-12-24-0312-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "svm",
+    "title": "La machine à vecteurs de support",
+    "source": "Documentation scikit-learn, Support Vector Machines",
+    "kind": "lecture",
+    "body": "Une machine à vecteurs de support (support vector machine, SVM) sépare deux classes par la frontière qui laisse la plus grande marge avec les points les plus proches. Ces points, les vecteurs de support, suffisent à fixer la frontière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "marge = 2 / ‖w‖",
+      "legend": [
+        {
+          "symbol": "w",
+          "meaning": "vecteur perpendiculaire à la frontière w·x + b = 0"
+        },
+        {
+          "symbol": "‖w‖",
+          "meaning": "norme de w : plus elle est petite, plus la marge est large"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-robotique-5",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "launch-ros",
+    "title": "Le fichier de lancement",
+    "source": "Documentation ROS, ROS 2, Launch",
+    "kind": "lecture",
+    "body": "Un fichier de lancement (launch file) démarre et configure plusieurs nœuds d'un coup, avec leurs paramètres. En ROS 2, il s'écrit en Python, XML ou YAML et se lance avec une seule commande.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ros2 launch paquet fichier.launch.py",
+      "legend": [
+        {
+          "symbol": "paquet",
+          "meaning": "paquet qui contient le fichier"
+        },
+        {
+          "symbol": "fichier.launch.py",
+          "meaning": "description des nœuds à lancer et de leurs réglages"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "registre-decalage",
+    "title": "Le registre à décalage",
+    "source": "Documentation Arduino, ShiftOut",
+    "kind": "lecture",
+    "body": "Le 74HC595 est un registre à décalage (shift register) : il reçoit les bits un par un sur une broche, au rythme d'une horloge, puis les présente ensemble sur 8 sorties. Avec 3 broches, une carte Arduino pilote ainsi 8 LED.",
+    "diagram": {
+      "type": "formule",
+      "expression": "shiftOut(dataPin, clockPin, bitOrder, value)",
+      "legend": [
+        {
+          "symbol": "dataPin",
+          "meaning": "broche qui envoie les bits"
+        },
+        {
+          "symbol": "clockPin",
+          "meaning": "broche d'horloge, un front par bit"
+        },
+        {
+          "symbol": "bitOrder",
+          "meaning": "ordre d'envoi : MSBFIRST ou LSBFIRST"
+        },
+        {
+          "symbol": "value",
+          "meaning": "l'octet à envoyer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "rendement-carnot",
+    "title": "Le rendement de Carnot",
+    "source": "HyperPhysics (Georgia State University), Carnot cycle",
+    "kind": "lecture",
+    "body": "Aucun moteur thermique fonctionnant entre une source chaude et une source froide ne peut dépasser le rendement de Carnot. Il ne dépend que des deux températures, exprimées en kelvins.",
+    "diagram": {
+      "type": "formule",
+      "expression": "η = 1 − T_froide / T_chaude",
+      "legend": [
+        {
+          "symbol": "η",
+          "meaning": "rendement maximal possible"
+        },
+        {
+          "symbol": "T_froide",
+          "meaning": "température de la source froide, en K"
+        },
+        {
+          "symbol": "T_chaude",
+          "meaning": "température de la source chaude, en K"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "memoire-virtuelle",
+    "title": "La mémoire virtuelle",
+    "source": "MIT OpenCourseWare, 6.004 Computation Structures",
+    "kind": "lecture",
+    "body": "Avec la mémoire virtuelle (virtual memory), chaque programme voit son propre espace d'adresses. Le processeur traduit chaque adresse virtuelle en adresse physique, page par page, grâce à une table des pages (page table) tenue par le système.",
+    "diagram": {
+      "type": "formule",
+      "expression": "adresse virtuelle = n° de page | décalage",
+      "legend": [
+        {
+          "symbol": "n° de page",
+          "meaning": "traduit grâce à la table des pages"
+        },
+        {
+          "symbol": "décalage",
+          "meaning": "position dans la page, recopiée telle quelle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "variometre",
+    "title": "Le variomètre",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 8",
+    "kind": "lecture",
+    "body": "Le variomètre (vertical speed indicator) indique la vitesse de montée ou de descente. Il compare la pression statique du moment à celle d'un boîtier qui ne la suit qu'à travers une fuite calibrée : l'écart grandit avec la vitesse verticale.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vz ∝ P_capsule − P_boîtier",
+      "legend": [
+        {
+          "symbol": "Vz",
+          "meaning": "vitesse verticale affichée"
+        },
+        {
+          "symbol": "P_capsule",
+          "meaning": "pression statique actuelle"
+        },
+        {
+          "symbol": "P_boîtier",
+          "meaning": "pression en retard, freinée par la fuite calibrée"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "orbite",
+    "title": "Un CubeSat seul dans l'espace lointain",
+    "source": "IEEE Spectrum, « Guarding the Planet from Solar Storms » (https://spectrum.ieee.org/guarding-from-solar-storms)",
+    "kind": "lecture",
+    "body": "La mission HENON de l'ESA sera le premier CubeSat à traverser l'espace avec ses propres propulseurs, vers une orbite rétrograde lointaine autour du Soleil jamais occupée. Il doit avertir plus tôt des éjections de masse coronale (coronal mass ejections), une menace pour les réseaux électriques.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Position de HENON sur son orbite :",
+      "items": [
+        {
+          "label": "Entre le Soleil et la Terre",
+          "value": 25
+        },
+        {
+          "label": "Reste de l'année",
+          "value": 75
+        }
+      ],
+      "caption": "Environ trois mois par an, d'après l'article (en % de l'année)"
+    }
+  },
+  {
+    "id": "2026-12-24-0312-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "svm",
+    "title": "Défi : un point loin de la frontière",
+    "source": "Documentation scikit-learn, Support Vector Machines",
+    "kind": "defi",
+    "question": "On retire des données d'entraînement un point bien classé, loin de la frontière, qui n'est pas un vecteur de support. Que devient la frontière de la SVM ?",
+    "choices": [
+      "Elle ne change pas",
+      "Elle se décale vers ce point",
+      "Elle pivote de 90°",
+      "Il faut tout réentraîner et elle sera très différente"
+    ],
+    "answer": 0,
+    "explanation": "Seuls les vecteurs de support, les points sur la marge ou à l'intérieur, définissent la frontière. Les autres points n'y contribuent pas."
+  },
+  {
+    "id": "2026-12-24-0312-robotique-6",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "launch-ros",
+    "title": "Défi : cinq nœuds à démarrer",
+    "source": "Documentation ROS, ROS 2, Launch",
+    "kind": "defi",
+    "question": "Votre robot a besoin de cinq nœuds, chacun avec ses paramètres. Quelle est la façon la plus simple de tout démarrer ?",
+    "choices": [
+      "Ouvrir cinq terminaux et tout taper à la main",
+      "Écrire un fichier de lancement et le lancer avec ros2 launch",
+      "Fusionner les cinq nœuds en un seul programme",
+      "Publier un topic qui démarre les nœuds"
+    ],
+    "answer": 1,
+    "explanation": "Un fichier de lancement décrit tous les nœuds et leurs paramètres : une seule commande ros2 launch démarre l'ensemble."
+  },
+  {
+    "id": "2026-12-24-0312-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "registre-decalage",
+    "title": "Défi : deux 74HC595 en chaîne",
+    "source": "Documentation Arduino, ShiftOut",
+    "kind": "defi",
+    "question": "On chaîne deux 74HC595 (la sortie série du premier alimente le second). Combien de sorties pilote-t-on, toujours avec 3 broches ?",
+    "choices": [
+      "8",
+      "11",
+      "16",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Les bits traversent le premier registre et passent dans le second : 2 × 8 = 16 sorties, avec les mêmes broches de donnée, d'horloge et de verrou (latch)."
+  },
+  {
+    "id": "2026-12-24-0312-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "rendement-carnot",
+    "title": "Défi : entre 600 K et 300 K",
+    "source": "HyperPhysics (Georgia State University), Carnot cycle",
+    "kind": "defi",
+    "question": "Un moteur thermique travaille entre une source à 600 K et une source à 300 K. Quel rendement maximal peut-il atteindre ?",
+    "choices": [
+      "25 %",
+      "50 %",
+      "75 %",
+      "100 %"
+    ],
+    "answer": 1,
+    "explanation": "η = 1 − 300/600 = 0,5, soit 50 %. Un vrai moteur fait moins bien."
+  },
+  {
+    "id": "2026-12-24-0312-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "memoire-virtuelle",
+    "title": "Défi : des pages de 4 096 octets",
+    "source": "MIT OpenCourseWare, 6.004 Computation Structures",
+    "kind": "defi",
+    "question": "Les pages font 4 096 octets. Combien de bits de l'adresse servent au décalage dans la page ?",
+    "choices": [
+      "8",
+      "10",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "Il faut désigner 4 096 = 2¹² octets différents dans une page : 12 bits."
+  },
+  {
+    "id": "2026-12-24-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "variometre",
+    "title": "Défi : prise statique bouchée",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 8",
+    "kind": "defi",
+    "question": "La prise de pression statique se bouche en vol. Qu'affiche le variomètre ?",
+    "choices": [
+      "Une montée permanente",
+      "Zéro, même si l'avion monte ou descend",
+      "Une descente permanente",
+      "La vitesse de l'avion"
+    ],
+    "answer": 1,
+    "explanation": "Le variomètre réagit aux changements de pression statique. Prise bouchée, la pression ne change plus : l'aiguille revient à zéro."
+  },
+  {
+    "id": "2026-12-24-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "modele-du-monde",
+    "title": "Défi : un modèle du monde dix fois plus petit",
+    "source": "arXiv cs.LG, « Rethinking World Models: Turning Intermediate Results into Premises » (https://arxiv.org/abs/2612.35533) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Un nouveau modèle du monde (world model) a 1,8 million de paramètres, contre 18 millions pour LeWM. Après une seule époque (epoch) d'entraînement, que constatent les auteurs ?",
+    "choices": [
+      "Il améliore de 16,25 points le succès moyen sur quatre tâches de contrôle visuel",
+      "Il échoue sur toutes les tâches",
+      "Il lui faut dix fois plus d'époques",
+      "Il ne fonctionne qu'avec du texte"
+    ],
+    "answer": 0,
+    "explanation": "Le réseau imite une machine à états qui produit et évalue des résultats intermédiaires. Malgré dix fois moins de paramètres, il gagne 16,25 points sur les ensembles de généralisation."
+  }
+]
