@@ -108,7 +108,13 @@
       "L'analyse en composantes principales",
       "Défi : garder deux composantes",
       "La machine à vecteurs de support",
-      "Défi : un point loin de la frontière"
+      "Défi : un point loin de la frontière",
+      "L'autoencodeur",
+      "Défi : la cible de l'autoencodeur",
+      "Le réseau récurrent",
+      "Défi : des poids partagés",
+      "Le réseau antagoniste génératif",
+      "Défi : le rôle du discriminateur"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -218,7 +224,13 @@
       "Les paramètres d'un nœud ROS",
       "Défi : changer un réglage en marche",
       "Le fichier de lancement",
-      "Défi : cinq nœuds à démarrer"
+      "Défi : cinq nœuds à démarrer",
+      "La singularité d'un bras",
+      "Défi : le bras tendu",
+      "La commande hybride force-position",
+      "Défi : effacer un tableau",
+      "La trajectoire quintique",
+      "Défi : pourquoi le degré 5"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -327,7 +339,13 @@
       "La bascule D",
       "Défi : D change entre deux fronts",
       "Le registre à décalage",
-      "Défi : deux 74HC595 en chaîne"
+      "Défi : deux 74HC595 en chaîne",
+      "Le diviseur de tension",
+      "Défi : deux résistances égales",
+      "Le compteur binaire",
+      "Défi : un compteur à 4 bascules",
+      "Le multiplexeur",
+      "Défi : choisir parmi 8"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -437,7 +455,13 @@
       "Le premier principe",
       "Défi : un gaz qui pousse un piston",
       "Le rendement de Carnot",
-      "Défi : entre 600 K et 300 K"
+      "Défi : entre 600 K et 300 K",
+      "La loi de Stefan-Boltzmann",
+      "Défi : deux fois plus chaud",
+      "La loi de Wien",
+      "Défi : une étoile plus chaude",
+      "La conduction thermique",
+      "Défi : doubler l'isolant"
     ],
     "informatique": [
       "Bits et octets",
@@ -547,7 +571,13 @@
       "La plus longue sous-séquence commune",
       "Défi : ABCB et BDCAB",
       "La mémoire virtuelle",
-      "Défi : des pages de 4 096 octets"
+      "Défi : des pages de 4 096 octets",
+      "UDP, l'envoi sans accusé",
+      "Défi : TCP ou UDP",
+      "Rabin-Karp, chercher par empreinte",
+      "Défi : deux empreintes égales",
+      "Le flot maximal",
+      "Défi : la coupe la plus fine"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -657,7 +687,13 @@
       "L'horizon artificiel",
       "Défi : un rotor rapide",
       "Le variomètre",
-      "Défi : prise statique bouchée"
+      "Défi : prise statique bouchée",
+      "La distance de plané",
+      "Défi : planer depuis 1 000 m",
+      "Les couleurs du badin",
+      "Défi : l'aiguille dans le jaune",
+      "Le Mach critique",
+      "Défi : sonique avant Mach 1"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -765,7 +801,13 @@
       "Un capteur d'effort qui dérive",
       "Défi : une vitesse dont on peut s'arrêter",
       "Un CubeSat seul dans l'espace lointain",
-      "Défi : un modèle du monde dix fois plus petit"
+      "Défi : un modèle du monde dix fois plus petit",
+      "Calculer juste, mal s'en servir",
+      "Défi : une règle locale apprise",
+      "Une échographie sans gel",
+      "Défi : un LQR qui écoute les fréquences",
+      "Une étoile qui aspire une atmosphère",
+      "Défi : des humanoïdes sur roues"
     ]
   },
   "liens": [
@@ -874,6 +916,12 @@
     "https://arxiv.org/abs/2612.35689",
     "https://arxiv.org/abs/2612.35759",
     "https://arxiv.org/abs/2612.35732",
-    "https://spectrum.ieee.org/guarding-from-solar-storms"
+    "https://spectrum.ieee.org/guarding-from-solar-storms",
+    "https://arxiv.org/abs/2612.37803",
+    "https://arxiv.org/abs/2612.37874",
+    "https://arxiv.org/abs/2612.38169",
+    "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
   ]
 }

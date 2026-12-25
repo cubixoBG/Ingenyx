@@ -1,0 +1,993 @@
+[
+  {
+    "id": "2026-12-25-0312-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "autoencodeur",
+    "title": "L'autoencodeur",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 14",
+    "kind": "lecture",
+    "body": "Un autoencodeur (autoencoder) apprend à recopier son entrée en passant par un code plus petit. L'encodeur compresse, le décodeur reconstruit : pour réussir, le réseau doit garder l'essentiel des données.",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = ‖x − g(f(x))‖²",
+      "legend": [
+        {
+          "symbol": "x",
+          "meaning": "l'entrée, par exemple une image"
+        },
+        {
+          "symbol": "f",
+          "meaning": "l'encodeur, qui produit le code"
+        },
+        {
+          "symbol": "g",
+          "meaning": "le décodeur, qui reconstruit x"
+        },
+        {
+          "symbol": "L",
+          "meaning": "l'erreur de reconstruction à minimiser"
+        }
+      ]
+    },
+    "analogy": "Comme résumer un livre en une page, puis le raconter à partir de ce seul résumé."
+  },
+  {
+    "id": "2026-12-25-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "singularite",
+    "title": "La singularité d'un bras",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "lecture",
+    "body": "Dans une configuration singulière (singularity), la jacobienne perd du rang : la pince ne peut plus bouger instantanément dans au moins une direction, quelles que soient les vitesses des articulations.",
+    "diagram": {
+      "type": "formule",
+      "expression": "det J(θ) = 0",
+      "legend": [
+        {
+          "symbol": "J(θ)",
+          "meaning": "jacobienne carrée, des vitesses articulaires vers la vitesse de la pince"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angles des articulations"
+        },
+        {
+          "symbol": "det",
+          "meaning": "déterminant : nul quand J perd du rang"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "diviseur-tension",
+    "title": "Le diviseur de tension",
+    "source": "All About Circuits, Voltage Divider Circuits",
+    "kind": "lecture",
+    "body": "Deux résistances en série se partagent la tension. Celle prise aux bornes de R2 vaut une fraction de l'entrée, fixée par le rapport des résistances. C'est le montage le plus simple pour abaisser une tension faiblement chargée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vs = Ve × R2 / (R1 + R2)",
+      "legend": [
+        {
+          "symbol": "Ve",
+          "meaning": "tension d'entrée, en volts"
+        },
+        {
+          "symbol": "Vs",
+          "meaning": "tension de sortie, aux bornes de R2"
+        },
+        {
+          "symbol": "R1, R2",
+          "meaning": "les deux résistances en série, en ohms"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-physique-1",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "stefan-boltzmann",
+    "title": "La loi de Stefan-Boltzmann",
+    "source": "HyperPhysics (Georgia State University), Stefan-Boltzmann Law",
+    "kind": "lecture",
+    "body": "Tout corps chaud rayonne de l'énergie. La puissance émise croît comme la puissance quatrième de sa température absolue : un petit échauffement change beaucoup le rayonnement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = ε σ A T⁴",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "puissance rayonnée, en watts"
+        },
+        {
+          "symbol": "ε",
+          "meaning": "émissivité, entre 0 et 1 (1 pour un corps noir)"
+        },
+        {
+          "symbol": "σ",
+          "meaning": "constante de Stefan-Boltzmann ≈ 5,67 × 10⁻⁸ W·m⁻²·K⁻⁴"
+        },
+        {
+          "symbol": "A",
+          "meaning": "surface, en m²"
+        },
+        {
+          "symbol": "T",
+          "meaning": "température, en kelvins"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "udp",
+    "title": "UDP, l'envoi sans accusé",
+    "source": "MDN Web Docs, Glossaire « UDP »",
+    "kind": "lecture",
+    "body": "UDP (User Datagram Protocol) envoie des paquets sans établir de connexion ni garantir leur arrivée ou leur ordre. Plus léger que TCP, il convient aux échanges pressés : vidéo en direct, jeux, requêtes DNS.",
+    "diagram": {
+      "type": "formule",
+      "expression": "en-tête UDP = 8 octets",
+      "legend": [
+        {
+          "symbol": "port source",
+          "meaning": "2 octets : programme qui envoie"
+        },
+        {
+          "symbol": "port destination",
+          "meaning": "2 octets : programme qui reçoit"
+        },
+        {
+          "symbol": "longueur",
+          "meaning": "2 octets : taille du datagramme"
+        },
+        {
+          "symbol": "somme de contrôle",
+          "meaning": "2 octets : détecte les erreurs (checksum)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "distance-plane",
+    "title": "La distance de plané",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Glide Angle",
+    "kind": "lecture",
+    "body": "Moteur coupé, un avion plane : il descend en avançant. La distance parcourue dépend de sa hauteur et de sa finesse (lift-to-drag ratio). Avec une finesse de 10, chaque mètre perdu donne 10 mètres d'avancée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "distance = hauteur × L / D",
+      "legend": [
+        {
+          "symbol": "L / D",
+          "meaning": "finesse : portance divisée par traînée"
+        },
+        {
+          "symbol": "hauteur",
+          "meaning": "altitude au-dessus du sol"
+        },
+        {
+          "symbol": "distance",
+          "meaning": "distance horizontale parcourue sans moteur (air calme)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "composition",
+    "title": "Calculer juste, mal s'en servir",
+    "source": "arXiv cs.LG, « When Decodable Grid States Fail to Compose » (https://arxiv.org/abs/2612.37803) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un transformer enchaîne deux opérations sur des grilles. Il trouve la bonne grille intermédiaire dans 98,2 % des essais, mais la réponse finale n'est juste qu'à 43,5 %. En réinjectant sa prédiction intermédiaire par l'encodeur d'entrée, on monte à 81,9 %.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Paires d'opérations jamais vues ensemble :",
+      "items": [
+        {
+          "label": "Grille intermédiaire juste",
+          "value": 98.2
+        },
+        {
+          "label": "Réponse finale",
+          "value": 43.5
+        },
+        {
+          "label": "Finale, intermédiaire réinjecté",
+          "value": 81.9
+        }
+      ],
+      "caption": "En % des essais, d'après le résumé de l'article"
+    }
+  },
+  {
+    "id": "2026-12-25-0312-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "autoencodeur",
+    "title": "Défi : la cible de l'autoencodeur",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 14",
+    "kind": "defi",
+    "question": "Pendant l'entraînement d'un autoencodeur, quelle sortie cherche-t-on à obtenir ?",
+    "choices": [
+      "Une étiquette donnée par un humain",
+      "L'entrée elle-même, reconstruite",
+      "Le mot suivant d'une phrase",
+      "Une valeur aléatoire"
+    ],
+    "answer": 1,
+    "explanation": "L'autoencodeur n'a pas besoin d'étiquettes : il compare sa reconstruction g(f(x)) à l'entrée x et réduit l'écart."
+  },
+  {
+    "id": "2026-12-25-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "singularite",
+    "title": "Défi : le bras tendu",
+    "source": "Lynch & Park, Modern Robotics, chapitre 5",
+    "kind": "defi",
+    "question": "Un bras plan à deux articulations est complètement tendu. Pourquoi est-ce une singularité ?",
+    "choices": [
+      "Les moteurs n'ont plus de couple",
+      "La pince ne peut plus bouger instantanément dans l'axe du bras",
+      "Le bras devient redondant",
+      "Les encodeurs ne mesurent plus rien"
+    ],
+    "answer": 1,
+    "explanation": "Bras tendu, toute rotation des articulations déplace d'abord la pince perpendiculairement au bras : la direction le long du bras est perdue."
+  },
+  {
+    "id": "2026-12-25-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "diviseur-tension",
+    "title": "Défi : deux résistances égales",
+    "source": "All About Circuits, Voltage Divider Circuits",
+    "kind": "defi",
+    "question": "Un diviseur de tension reçoit 9 V avec R1 = R2 = 10 kΩ. Quelle tension obtient-on aux bornes de R2 (sans charge) ?",
+    "choices": [
+      "9 V",
+      "4,5 V",
+      "3 V",
+      "18 V"
+    ],
+    "answer": 1,
+    "explanation": "Vs = 9 × 10 / (10 + 10) = 4,5 V : deux résistances égales se partagent la tension en deux moitiés."
+  },
+  {
+    "id": "2026-12-25-0312-physique-2",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "stefan-boltzmann",
+    "title": "Défi : deux fois plus chaud",
+    "source": "HyperPhysics (Georgia State University), Stefan-Boltzmann Law",
+    "kind": "defi",
+    "question": "La température absolue d'un corps double. Par combien est multipliée la puissance qu'il rayonne ?",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "P dépend de T⁴ : doubler T multiplie la puissance par 2⁴ = 16."
+  },
+  {
+    "id": "2026-12-25-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "udp",
+    "title": "Défi : TCP ou UDP",
+    "source": "MDN Web Docs, Glossaire « UDP »",
+    "kind": "defi",
+    "question": "Pour un appel vidéo en direct, pourquoi préfère-t-on souvent UDP à TCP ?",
+    "choices": [
+      "UDP chiffre les données automatiquement",
+      "UDP n'attend pas de renvoyer les paquets perdus : mieux vaut une image manquée qu'un retard",
+      "UDP garantit que tous les paquets arrivent",
+      "TCP ne fonctionne pas sur Internet"
+    ],
+    "answer": 1,
+    "explanation": "TCP renvoie les paquets perdus et remet tout dans l'ordre, ce qui ajoute du délai. En direct, un paquet en retard ne sert plus à rien."
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "distance-plane",
+    "title": "Défi : planer depuis 1 000 m",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Glide Angle",
+    "kind": "defi",
+    "question": "Un planeur de finesse 30 est à 1 000 m au-dessus du sol, sans vent. Quelle distance peut-il parcourir au maximum ?",
+    "choices": [
+      "3 km",
+      "30 km",
+      "300 km",
+      "1 km"
+    ],
+    "answer": 1,
+    "explanation": "Distance = hauteur × finesse = 1 000 m × 30 = 30 000 m, soit 30 km en air calme."
+  },
+  {
+    "id": "2026-12-25-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "optimisation-combinatoire",
+    "title": "Défi : une règle locale apprise",
+    "source": "arXiv cs.LG, « Neural Cellular Automata for Combinatorial Optimization » (https://arxiv.org/abs/2612.37874) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Une nouvelle méthode (NCA-CO) attaque des problèmes d'optimisation sur des graphes. Comment chaque variable change-t-elle d'état ?",
+    "choices": [
+      "Selon l'état de ses voisins, via un petit réseau de neurones partagé par tout le graphe",
+      "Au hasard, sans regarder les autres",
+      "Sur ordre d'un solveur central qui voit tout le graphe",
+      "Selon une règle écrite à la main"
+    ],
+    "answer": 0,
+    "explanation": "Comme un automate cellulaire, la règle est locale et la même partout, mais apprise. Elle obtient le meilleur résultat, ou ex æquo, dans 20 comparaisons sur 21 à temps égal."
+  },
+  {
+    "id": "2026-12-25-0312-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "reseau-recurrent",
+    "title": "Le réseau récurrent",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 10",
+    "kind": "lecture",
+    "body": "Un réseau récurrent (recurrent neural network, RNN) lit une séquence pas à pas. À chaque pas, il combine l'entrée du moment avec son état caché précédent, en réutilisant les mêmes poids.",
+    "diagram": {
+      "type": "formule",
+      "expression": "hₜ = tanh(W·hₜ₋₁ + U·xₜ + b)",
+      "legend": [
+        {
+          "symbol": "hₜ",
+          "meaning": "état caché au pas t, la « mémoire »"
+        },
+        {
+          "symbol": "xₜ",
+          "meaning": "entrée au pas t"
+        },
+        {
+          "symbol": "W, U",
+          "meaning": "matrices de poids, les mêmes à chaque pas"
+        },
+        {
+          "symbol": "b",
+          "meaning": "biais"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "commande-hybride",
+    "title": "La commande hybride force-position",
+    "source": "Lynch & Park, Modern Robotics, chapitre 11",
+    "kind": "lecture",
+    "body": "Pour laver une vitre, un robot doit appuyer et glisser à la fois. La commande hybride (hybrid motion-force control) règle la force dans certaines directions et la position dans les autres : jamais les deux dans la même direction.",
+    "diagram": {
+      "type": "formule",
+      "expression": "6 = k (en force) + (6 − k) (en mouvement)",
+      "legend": [
+        {
+          "symbol": "6",
+          "meaning": "directions possibles d'un solide : 3 translations, 3 rotations"
+        },
+        {
+          "symbol": "k",
+          "meaning": "directions où l'environnement bloque le mouvement : on y règle la force"
+        },
+        {
+          "symbol": "6 − k",
+          "meaning": "directions libres : on y règle la position"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "compteur-binaire",
+    "title": "Le compteur binaire",
+    "source": "All About Circuits, Digital Circuits, Counters",
+    "kind": "lecture",
+    "body": "En chaînant des bascules (flip-flops), chacune change d'état deux fois moins souvent que la précédente. Leurs sorties lues ensemble forment un nombre binaire qui augmente à chaque impulsion d'horloge.",
+    "diagram": {
+      "type": "formule",
+      "expression": "états = 2ⁿ",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre de bascules"
+        },
+        {
+          "symbol": "états",
+          "meaning": "valeurs distinctes comptées, de 0 à 2ⁿ − 1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-physique-3",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "loi-wien",
+    "title": "La loi de Wien",
+    "source": "HyperPhysics (Georgia State University), Wien's Displacement Law",
+    "kind": "lecture",
+    "body": "Le rayonnement d'un corps chaud a un pic à une longueur d'onde précise. Plus le corps est chaud, plus ce pic se décale vers les courtes longueurs d'onde : le fer chauffé passe du rouge au blanc.",
+    "diagram": {
+      "type": "formule",
+      "expression": "λmax = b / T",
+      "legend": [
+        {
+          "symbol": "λmax",
+          "meaning": "longueur d'onde du pic d'émission"
+        },
+        {
+          "symbol": "b",
+          "meaning": "constante de Wien ≈ 2,898 × 10⁻³ m·K"
+        },
+        {
+          "symbol": "T",
+          "meaning": "température, en kelvins"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "rabin-karp",
+    "title": "Rabin-Karp, chercher par empreinte",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 32",
+    "kind": "lecture",
+    "body": "Pour trouver un motif dans un texte, Rabin-Karp compare des empreintes (hash) plutôt que des lettres. L'empreinte de la fenêtre suivante se calcule à partir de la précédente en temps constant ; on ne compare les lettres que si les empreintes sont égales.",
+    "diagram": {
+      "type": "formule",
+      "expression": "h(fenêtre suivante) = f(h(fenêtre), lettre sortante, lettre entrante)",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "empreinte numérique d'une fenêtre du texte"
+        },
+        {
+          "symbol": "f",
+          "meaning": "mise à jour glissante (rolling hash), en temps constant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "arcs-badin",
+    "title": "Les couleurs du badin",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "lecture",
+    "body": "L'anémomètre (airspeed indicator) porte des arcs colorés : blanc pour la plage d'utilisation des volets, vert pour l'utilisation normale, jaune pour la prudence en air calme seulement, et un trait rouge à ne jamais dépasser.",
+    "diagram": {
+      "type": "formule",
+      "expression": "blanc : VS0–VFE · vert : VS1–VNO · jaune : VNO–VNE",
+      "legend": [
+        {
+          "symbol": "VS0",
+          "meaning": "décrochage, volets et train sortis"
+        },
+        {
+          "symbol": "VFE",
+          "meaning": "vitesse max volets sortis"
+        },
+        {
+          "symbol": "VS1",
+          "meaning": "décrochage en configuration donnée"
+        },
+        {
+          "symbol": "VNO",
+          "meaning": "vitesse max en air agité"
+        },
+        {
+          "symbol": "VNE",
+          "meaning": "vitesse à ne jamais dépasser (trait rouge)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "impedance-acoustique",
+    "title": "Une échographie sans gel",
+    "source": "Physics World, « No gel required: dry and stretchy material enables long-lasting wearable ultrasound » (https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/)",
+    "kind": "lecture",
+    "body": "Un élastomère sans liquide, souple et étirable, garde un bon couplage des ultrasons avec la peau, même après un long séchage et pendant un effort intense. De quoi porter une sonde longtemps, sans gel. Le couplage compte : l'air entre sonde et peau renverrait les ondes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "R = ((Z₂ − Z₁) / (Z₂ + Z₁))²",
+      "legend": [
+        {
+          "symbol": "R",
+          "meaning": "part de l'énergie ultrasonore réfléchie à la frontière"
+        },
+        {
+          "symbol": "Z₁, Z₂",
+          "meaning": "impédances acoustiques des deux milieux"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "reseau-recurrent",
+    "title": "Défi : des poids partagés",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 10",
+    "kind": "defi",
+    "question": "Un RNN utilise les mêmes poids à chaque pas de temps. Qu'est-ce que cela lui permet ?",
+    "choices": [
+      "Traiter des séquences de longueurs différentes avec le même modèle",
+      "Se passer totalement d'entraînement",
+      "Lire toute la séquence en une seule opération",
+      "Supprimer l'état caché"
+    ],
+    "answer": 0,
+    "explanation": "Le nombre de paramètres ne dépend pas de la longueur de la séquence : on applique la même règle autant de fois qu'il y a de pas."
+  },
+  {
+    "id": "2026-12-25-0312-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "commande-hybride",
+    "title": "Défi : effacer un tableau",
+    "source": "Lynch & Park, Modern Robotics, chapitre 11",
+    "kind": "defi",
+    "question": "Un robot efface un tableau en commande hybride. Que règle-t-il dans la direction perpendiculaire au tableau ?",
+    "choices": [
+      "La position de la brosse",
+      "La force d'appui",
+      "La force et la position en même temps",
+      "Rien du tout"
+    ],
+    "answer": 1,
+    "explanation": "Le tableau bloque le mouvement dans cette direction : on y règle la force d'appui, et la position le long du tableau."
+  },
+  {
+    "id": "2026-12-25-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "compteur-binaire",
+    "title": "Défi : un compteur à 4 bascules",
+    "source": "All About Circuits, Digital Circuits, Counters",
+    "kind": "defi",
+    "question": "Un compteur binaire a 4 bascules et part de 0. Quelle est la plus grande valeur qu'il affiche avant de revenir à 0 ?",
+    "choices": [
+      "4",
+      "8",
+      "15",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "4 bascules donnent 2⁴ = 16 états, de 0 à 15. À l'impulsion suivante, le compteur repasse à 0."
+  },
+  {
+    "id": "2026-12-25-0312-physique-4",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "loi-wien",
+    "title": "Défi : une étoile plus chaude",
+    "source": "HyperPhysics (Georgia State University), Wien's Displacement Law",
+    "kind": "defi",
+    "question": "Une étoile A est plus chaude qu'une étoile B. Où se trouve le pic de rayonnement de A ?",
+    "choices": [
+      "À une longueur d'onde plus courte que celui de B",
+      "À une longueur d'onde plus longue que celui de B",
+      "Au même endroit",
+      "A n'a pas de pic"
+    ],
+    "answer": 0,
+    "explanation": "λmax = b / T : quand T augmente, λmax diminue. Les étoiles les plus chaudes paraissent bleutées."
+  },
+  {
+    "id": "2026-12-25-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "rabin-karp",
+    "title": "Défi : deux empreintes égales",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 32",
+    "kind": "defi",
+    "question": "Dans Rabin-Karp, l'empreinte d'une fenêtre égale celle du motif. Pourquoi vérifier quand même lettre par lettre ?",
+    "choices": [
+      "Pour mettre à jour l'empreinte",
+      "Parce que deux textes différents peuvent avoir la même empreinte (collision)",
+      "Parce que l'empreinte change à chaque lecture",
+      "Ce n'est jamais nécessaire"
+    ],
+    "answer": 1,
+    "explanation": "L'empreinte est un nombre réduit modulo une valeur : deux chaînes différentes peuvent tomber sur le même. La vérification écarte ces fausses alertes."
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "arcs-badin",
+    "title": "Défi : l'aiguille dans le jaune",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre 8",
+    "kind": "defi",
+    "question": "L'aiguille du badin entre dans l'arc jaune. Que faut-il retenir ?",
+    "choices": [
+      "Les volets doivent être sortis",
+      "Cette plage n'est permise qu'en air calme, avec prudence",
+      "L'avion va décrocher",
+      "C'est la plage normale de croisière en turbulence"
+    ],
+    "answer": 1,
+    "explanation": "L'arc jaune va de VNO à VNE : une rafale à ces vitesses pourrait surcharger la structure, d'où l'usage en air calme seulement."
+  },
+  {
+    "id": "2026-12-25-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "lqr",
+    "title": "Défi : un LQR qui écoute les fréquences",
+    "source": "arXiv eess.SY, « Transcending Classical LQR Design with Frequency-Aware Cost Functionals Under Model-Free Control Using Reinforcement Learning » (https://arxiv.org/abs/2612.38169) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Le régulateur LQR (linear quadratic regulator) classique ne sait pas viser directement des objectifs en fréquence, comme rejeter une perturbation. Quelle astuce propose cet article ?",
+    "choices": [
+      "Ajouter au système des dynamiques de pondération qui dépendent de la fréquence",
+      "Remplacer le LQR par un simple correcteur proportionnel",
+      "Supprimer la fonction de coût",
+      "Mesurer le système deux fois plus souvent"
+    ],
+    "answer": 0,
+    "explanation": "Le système augmenté se ramène à un coût quadratique standard, appris sans modèle par apprentissage par renforcement (reinforcement learning). En simulation, les algorithmes convergent vers l'optimum calculé avec le modèle."
+  },
+  {
+    "id": "2026-12-25-0312-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "gan",
+    "title": "Le réseau antagoniste génératif",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 20",
+    "kind": "lecture",
+    "body": "Un réseau antagoniste génératif (generative adversarial network, GAN) oppose deux réseaux. Le générateur fabrique des exemples, le discriminateur tente de les distinguer des vrais. Chacun progresse en luttant contre l'autre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "min_G max_D V(D, G)",
+      "legend": [
+        {
+          "symbol": "G",
+          "meaning": "générateur, qui crée des exemples à partir de bruit"
+        },
+        {
+          "symbol": "D",
+          "meaning": "discriminateur, qui juge vrai ou généré"
+        },
+        {
+          "symbol": "V",
+          "meaning": "score du jeu : D veut l'augmenter, G le réduire"
+        }
+      ]
+    },
+    "analogy": "Comme un faussaire et un expert en tableaux qui s'améliorent l'un contre l'autre."
+  },
+  {
+    "id": "2026-12-25-0312-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "trajectoire-quintique",
+    "title": "La trajectoire quintique",
+    "source": "Lynch & Park, Modern Robotics, chapitre 9",
+    "kind": "lecture",
+    "body": "Un polynôme de degré 5 a six coefficients : on peut imposer position, vitesse et accélération au départ et à l'arrivée. Avec des accélérations nulles aux extrémités, le mouvement démarre et s'arrête sans à-coup.",
+    "diagram": {
+      "type": "formule",
+      "expression": "s(t) = a₀ + a₁t + a₂t² + a₃t³ + a₄t⁴ + a₅t⁵",
+      "legend": [
+        {
+          "symbol": "s(t)",
+          "meaning": "avancement sur le chemin à l'instant t"
+        },
+        {
+          "symbol": "a₀ … a₅",
+          "meaning": "six coefficients, fixés par six conditions"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "multiplexeur",
+    "title": "Le multiplexeur",
+    "source": "All About Circuits, Digital Circuits, Multiplexers",
+    "kind": "lecture",
+    "body": "Un multiplexeur (multiplexer) est un aiguillage numérique : parmi plusieurs entrées, il en relie une seule à la sortie. Le choix se fait par des lignes de sélection qui forment un nombre binaire.",
+    "diagram": {
+      "type": "formule",
+      "expression": "entrées = 2ⁿ",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre de lignes de sélection"
+        },
+        {
+          "symbol": "entrées",
+          "meaning": "nombre d'entrées que l'on peut choisir"
+        }
+      ]
+    },
+    "analogy": "Comme un sélecteur de source sur une chaîne hi-fi : plusieurs appareils branchés, un seul écouté."
+  },
+  {
+    "id": "2026-12-25-0312-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "conduction-thermique",
+    "title": "La conduction thermique",
+    "source": "HyperPhysics (Georgia State University), Heat Conduction",
+    "kind": "lecture",
+    "body": "La chaleur traverse une paroi du côté chaud vers le côté froid. Le flux augmente avec l'écart de température et la surface, et diminue quand la paroi s'épaissit : c'est le principe de l'isolation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = k A ΔT / e",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "puissance thermique transmise, en watts"
+        },
+        {
+          "symbol": "k",
+          "meaning": "conductivité thermique du matériau, en W·m⁻¹·K⁻¹"
+        },
+        {
+          "symbol": "A",
+          "meaning": "surface de la paroi, en m²"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "écart de température entre les deux faces"
+        },
+        {
+          "symbol": "e",
+          "meaning": "épaisseur de la paroi, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-informatique-5",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "flot-maximal",
+    "title": "Le flot maximal",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 26",
+    "kind": "lecture",
+    "body": "Dans un réseau de tuyaux aux capacités limitées, combien peut-on faire passer de la source au puits ? Le théorème flot max / coupe min (max-flow min-cut) répond : autant que la plus petite capacité totale d'une coupe qui sépare les deux.",
+    "diagram": {
+      "type": "formule",
+      "expression": "flot max = capacité de la coupe min",
+      "legend": [
+        {
+          "symbol": "flot max",
+          "meaning": "plus grand débit possible de la source au puits"
+        },
+        {
+          "symbol": "coupe",
+          "meaning": "ensemble d'arcs dont la suppression sépare source et puits"
+        }
+      ]
+    },
+    "analogy": "Le débit d'une autoroute est limité par son passage le plus étroit."
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "mach-critique",
+    "title": "Le Mach critique",
+    "source": "Anderson, Introduction to Flight, chapitre 5",
+    "kind": "lecture",
+    "body": "L'air accélère en contournant l'extrados d'une aile. Le nombre de Mach critique (critical Mach number) est le Mach de vol pour lequel l'écoulement atteint pour la première fois Mach 1 quelque part sur le profil : il est donc inférieur à 1.",
+    "diagram": {
+      "type": "formule",
+      "expression": "M∞ = M_cr  ⇔  M_local max = 1",
+      "legend": [
+        {
+          "symbol": "M∞",
+          "meaning": "nombre de Mach de l'avion (écoulement loin du profil)"
+        },
+        {
+          "symbol": "M_cr",
+          "meaning": "nombre de Mach critique du profil"
+        },
+        {
+          "symbol": "M_local max",
+          "meaning": "plus grand Mach local sur le profil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "force-magnetique",
+    "title": "Une étoile qui aspire une atmosphère",
+    "source": "NASA, « NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere » (https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)",
+    "kind": "lecture",
+    "body": "Avec le télescope Hubble, des astronomes ont trouvé une planète dont l'atmosphère est arrachée, puis canalisée vers son étoile par le champ magnétique de celle-ci. Rappel : un champ magnétique exerce une force sur toute charge en mouvement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F = q v B sin θ",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force magnétique, en newtons"
+        },
+        {
+          "symbol": "q",
+          "meaning": "charge de la particule, en coulombs"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de la particule"
+        },
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique, en teslas"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angle entre la vitesse et le champ"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-0312-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "gan",
+    "title": "Défi : le rôle du discriminateur",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chapitre 20",
+    "kind": "defi",
+    "question": "Dans un GAN, qu'apprend le discriminateur ?",
+    "choices": [
+      "À générer des images de plus en plus nettes",
+      "À distinguer les exemples réels de ceux du générateur",
+      "À compresser les données",
+      "À choisir le taux d'apprentissage"
+    ],
+    "answer": 1,
+    "explanation": "Le discriminateur classe chaque exemple comme réel ou généré. Le générateur, lui, apprend à le tromper."
+  },
+  {
+    "id": "2026-12-25-0312-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "trajectoire-quintique",
+    "title": "Défi : pourquoi le degré 5",
+    "source": "Lynch & Park, Modern Robotics, chapitre 9",
+    "kind": "defi",
+    "question": "Par rapport à une trajectoire cubique, que permet en plus une trajectoire quintique ?",
+    "choices": [
+      "Imposer aussi l'accélération au départ et à l'arrivée",
+      "Aller plus loin que la cible",
+      "Se passer de la vitesse finale",
+      "Supprimer le temps de trajet"
+    ],
+    "answer": 0,
+    "explanation": "La cubique (4 coefficients) fixe positions et vitesses aux deux bouts ; la quintique (6 coefficients) ajoute les accélérations."
+  },
+  {
+    "id": "2026-12-25-0312-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "multiplexeur",
+    "title": "Défi : choisir parmi 8",
+    "source": "All About Circuits, Digital Circuits, Multiplexers",
+    "kind": "defi",
+    "question": "Combien de lignes de sélection faut-il à un multiplexeur à 8 entrées ?",
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "3 lignes de sélection forment 2³ = 8 combinaisons, une par entrée."
+  },
+  {
+    "id": "2026-12-25-0312-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "conduction-thermique",
+    "title": "Défi : doubler l'isolant",
+    "source": "HyperPhysics (Georgia State University), Heat Conduction",
+    "kind": "defi",
+    "question": "On double l'épaisseur d'un isolant, sans rien changer d'autre. Que devient la puissance thermique qui le traverse ?",
+    "choices": [
+      "Elle double",
+      "Elle est divisée par 2",
+      "Elle est divisée par 4",
+      "Elle ne change pas"
+    ],
+    "answer": 1,
+    "explanation": "P = k A ΔT / e : l'épaisseur est au dénominateur, donc la doubler divise le flux par 2."
+  },
+  {
+    "id": "2026-12-25-0312-informatique-6",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "flot-maximal",
+    "title": "Défi : la coupe la plus fine",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 26",
+    "kind": "defi",
+    "question": "Dans un réseau, la coupe de plus petite capacité totale vaut 12 unités. Quel est le flot maximal de la source au puits ?",
+    "choices": [
+      "Moins de 12, à cause des pertes",
+      "Exactement 12",
+      "La somme de toutes les capacités",
+      "On ne peut pas le savoir"
+    ],
+    "answer": 1,
+    "explanation": "D'après le théorème flot max / coupe min, le flot maximal égale la capacité de la coupe minimale : 12."
+  },
+  {
+    "id": "2026-12-25-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "mach-critique",
+    "title": "Défi : sonique avant Mach 1",
+    "source": "Anderson, Introduction to Flight, chapitre 5",
+    "kind": "defi",
+    "question": "Pourquoi le nombre de Mach critique d'une aile est-il inférieur à 1 ?",
+    "choices": [
+      "Parce que le son est plus rapide en altitude",
+      "Parce que l'air accélère sur l'extrados et y atteint Mach 1 avant l'avion",
+      "Parce que les moteurs perdent de la poussée",
+      "Parce que la traînée induite disparaît"
+    ],
+    "answer": 1,
+    "explanation": "L'écoulement va plus vite que l'avion au-dessus de l'aile : il devient sonique localement alors que l'avion vole encore sous Mach 1."
+  },
+  {
+    "id": "2026-12-25-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "stabilite-robot",
+    "title": "Défi : des humanoïdes sur roues",
+    "source": "IEEE Spectrum, « Humanoid Robots Take a Step Back From Legs » (https://spectrum.ieee.org/wheeled-humanoid-robot)",
+    "kind": "defi",
+    "question": "Certaines entreprises posent un buste humanoïde sur une base à roues plutôt que sur des jambes. Quelle raison cite IEEE Spectrum ?",
+    "choices": [
+      "Un robot à jambes doit sans cesse garder l'équilibre et risque de tomber sur des humains",
+      "Les roues passent mieux les escaliers",
+      "Les jambes sont interdites dans les usines",
+      "Les roues rendent le robot plus humain"
+    ],
+    "answer": 0,
+    "explanation": "Ce risque de chute inquiète les clients. Les roues conviennent aux usines et entrepôts, plus prévisibles, mais moins aux maisons pleines d'escaliers et de portes étroites."
+  }
+]
