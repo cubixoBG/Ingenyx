@@ -114,7 +114,13 @@
       "Le réseau récurrent",
       "Défi : des poids partagés",
       "Le réseau antagoniste génératif",
-      "Défi : le rôle du discriminateur"
+      "Défi : le rôle du discriminateur",
+      "Le préchauffage du taux d'apprentissage",
+      "Défi : pendant le préchauffage",
+      "Le lissage des étiquettes",
+      "Défi : l'effet du lissage",
+      "La similarité cosinus",
+      "Défi : deux vecteurs perpendiculaires"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -230,7 +236,13 @@
       "La commande hybride force-position",
       "Défi : effacer un tableau",
       "La trajectoire quintique",
-      "Défi : pourquoi le degré 5"
+      "Défi : pourquoi le degré 5",
+      "Le lagrangien d'un robot",
+      "Défi : que vaut L ?",
+      "La pseudo-inverse de la jacobienne",
+      "Défi : quelle solution ?",
+      "Se localiser avec des particules",
+      "Défi : une particule"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -345,7 +357,12 @@
       "Le compteur binaire",
       "Défi : un compteur à 4 bascules",
       "Le multiplexeur",
-      "Défi : choisir parmi 8"
+      "Défi : choisir parmi 8",
+      "La réactance d'une bobine",
+      "Le CNA à réseau R-2R",
+      "Défi : le pas d'un CNA",
+      "Le CAN à approximations successives",
+      "Défi : combien d'essais ?"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -461,7 +478,12 @@
       "La loi de Wien",
       "Défi : une étoile plus chaude",
       "La conduction thermique",
-      "Défi : doubler l'isolant"
+      "Défi : doubler l'isolant",
+      "La masse au bout d'un ressort",
+      "La pression sous l'eau",
+      "Défi : à 20 mètres",
+      "L'entropie",
+      "Défi : calculer ΔS"
     ],
     "informatique": [
       "Bits et octets",
@@ -577,7 +599,13 @@
       "Rabin-Karp, chercher par empreinte",
       "Défi : deux empreintes égales",
       "Le flot maximal",
-      "Défi : la coupe la plus fine"
+      "Défi : la coupe la plus fine",
+      "L'adressage ouvert",
+      "Défi : une table pleine",
+      "La multiplication de Strassen",
+      "Défi : avec 8 multiplications",
+      "CORS, lire un autre site",
+      "Défi : qui autorise ?"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -693,7 +721,13 @@
       "Les couleurs du badin",
       "Défi : l'aiguille dans le jaune",
       "Le Mach critique",
-      "Défi : sonique avant Mach 1"
+      "Défi : sonique avant Mach 1",
+      "L'allongement d'une aile",
+      "Défi : calculer l'allongement",
+      "Le cycle de Brayton",
+      "Défi : où chauffe-t-on ?",
+      "La tuyère convergente-divergente",
+      "Défi : la partie divergente"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -807,7 +841,13 @@
       "Une échographie sans gel",
       "Défi : un LQR qui écoute les fréquences",
       "Une étoile qui aspire une atmosphère",
-      "Défi : des humanoïdes sur roues"
+      "Défi : des humanoïdes sur roues",
+      "L'attention linéaire sait tout calculer",
+      "Défi : apprendre avec des trous",
+      "Des actions de robot plus rapides",
+      "Défi : le démarrage à chaud",
+      "Défi : des bactéries recycleuses",
+      "Un SLAM qui tient quand la caméra tourne"
     ]
   },
   "liens": [
@@ -922,6 +962,12 @@
     "https://arxiv.org/abs/2612.38169",
     "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/",
-    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "https://arxiv.org/abs/2612.39772",
+    "https://arxiv.org/abs/2612.39885",
+    "https://arxiv.org/abs/2612.39860",
+    "https://arxiv.org/abs/2612.39884",
+    "https://arxiv.org/abs/2612.40082",
+    "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   ]
 }

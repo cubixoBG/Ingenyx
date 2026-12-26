@@ -1,0 +1,983 @@
+[
+  {
+    "id": "2026-12-26-0312-ia-1",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "warmup",
+    "title": "Le préchauffage du taux d'apprentissage",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 5.3",
+    "kind": "lecture",
+    "body": "Au départ, les poids sont aléatoires et de grands pas risquent de déstabiliser l'entraînement. Le transformer d'origine fait donc monter le taux d'apprentissage (learning rate) pendant 4 000 pas de préchauffage (warmup), puis le fait décroître.",
+    "diagram": {
+      "type": "formule",
+      "expression": "lrate = d^−0,5 · min(s^−0,5 ; s · w^−1,5)",
+      "legend": [
+        {
+          "symbol": "d",
+          "meaning": "taille des vecteurs du modèle (512 dans le modèle de base)"
+        },
+        {
+          "symbol": "s",
+          "meaning": "numéro du pas d'entraînement"
+        },
+        {
+          "symbol": "w",
+          "meaning": "nombre de pas de préchauffage (4 000)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "lagrangien",
+    "title": "Le lagrangien d'un robot",
+    "source": "Lynch & Park, Modern Robotics, chapitre 8",
+    "kind": "lecture",
+    "body": "Pour trouver la dynamique d'un bras, on peut partir de son énergie. Le lagrangien est l'énergie cinétique moins l'énergie potentielle ; en le dérivant, on obtient le couple à fournir à chaque articulation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = d/dt (∂L/∂θ̇) − ∂L/∂θ",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "lagrangien : K − P (énergie cinétique moins potentielle)"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angles des articulations"
+        },
+        {
+          "symbol": "θ̇",
+          "meaning": "vitesses des articulations"
+        },
+        {
+          "symbol": "τ",
+          "meaning": "couples des moteurs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "reactance-bobine",
+    "title": "La réactance d'une bobine",
+    "source": "All About Circuits, Inductive Reactance",
+    "kind": "lecture",
+    "body": "Une bobine (inductor) s'oppose aux variations du courant. En alternatif, cette opposition, la réactance, grandit avec la fréquence : la bobine laisse passer le continu et freine les hautes fréquences.",
+    "diagram": {
+      "type": "formule",
+      "expression": "X_L = 2π f L",
+      "legend": [
+        {
+          "symbol": "X_L",
+          "meaning": "réactance, en ohms"
+        },
+        {
+          "symbol": "f",
+          "meaning": "fréquence, en hertz"
+        },
+        {
+          "symbol": "L",
+          "meaning": "inductance, en henrys"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "masse-ressort",
+    "title": "La masse au bout d'un ressort",
+    "source": "HyperPhysics (Georgia State University), Simple Harmonic Motion",
+    "kind": "lecture",
+    "body": "Une masse accrochée à un ressort oscille autour de sa position d'équilibre. Sa période ne dépend pas de l'amplitude, seulement de la masse et de la raideur du ressort.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T = 2π √(m / k)",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "période, en secondes"
+        },
+        {
+          "symbol": "m",
+          "meaning": "masse, en kg"
+        },
+        {
+          "symbol": "k",
+          "meaning": "raideur du ressort, en N/m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "adressage-ouvert",
+    "title": "L'adressage ouvert",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 11",
+    "kind": "lecture",
+    "body": "Dans une table de hachage à adressage ouvert (open addressing), tous les éléments sont rangés dans le tableau lui-même. En cas de collision, on sonde d'autres cases dans un ordre fixé, par exemple la suivante : c'est le sondage linéaire (linear probing).",
+    "diagram": {
+      "type": "formule",
+      "expression": "h(k, i) = (h'(k) + i) mod m",
+      "legend": [
+        {
+          "symbol": "k",
+          "meaning": "clé à ranger"
+        },
+        {
+          "symbol": "i",
+          "meaning": "numéro de l'essai : 0, 1, 2…"
+        },
+        {
+          "symbol": "h'",
+          "meaning": "fonction de hachage de base"
+        },
+        {
+          "symbol": "m",
+          "meaning": "nombre de cases"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "allongement",
+    "title": "L'allongement d'une aile",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Aspect Ratio",
+    "kind": "lecture",
+    "body": "L'allongement (aspect ratio) compare l'envergure à la surface de l'aile. Une aile longue et fine, comme celle d'un planeur, a un grand allongement et produit moins de traînée induite.",
+    "diagram": {
+      "type": "formule",
+      "expression": "AR = b² / S",
+      "legend": [
+        {
+          "symbol": "AR",
+          "meaning": "allongement, sans unité"
+        },
+        {
+          "symbol": "b",
+          "meaning": "envergure, en m"
+        },
+        {
+          "symbol": "S",
+          "meaning": "surface de l'aile, en m²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "attention-lineaire",
+    "title": "L'attention linéaire sait tout calculer",
+    "source": "arXiv cs.LG, « Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4 » (https://arxiv.org/abs/2612.39772) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "L'attention linéaire remplace le softmax par un simple produit scalaire : tout le passé tient dans une matrice d'état de taille fixe. Une preuve vérifiée par machine (Lean 4) montre qu'un tel transformer à une couche peut réaliser n'importe quel calcul, si la précision des nombres peut grandir.",
+    "diagram": {
+      "type": "formule",
+      "expression": "softmax(q · k) → q · k",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "vecteur requête (query)"
+        },
+        {
+          "symbol": "k",
+          "meaning": "vecteur clé (key)"
+        },
+        {
+          "symbol": "q · k",
+          "meaning": "produit scalaire : ressemblance entre requête et clé"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-ia-2",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "warmup",
+    "title": "Défi : pendant le préchauffage",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 5.3",
+    "kind": "defi",
+    "question": "Avec la formule du transformer d'origine, comment évolue le taux d'apprentissage pendant les w premiers pas ?",
+    "choices": [
+      "Il augmente proportionnellement au numéro du pas",
+      "Il diminue comme 1/√s",
+      "Il reste constant",
+      "Il varie au hasard"
+    ],
+    "answer": 0,
+    "explanation": "Tant que s < w, le minimum retient s · w^−1,5, qui croît avec s. Après le préchauffage, c'est s^−0,5 qui l'emporte et le taux décroît."
+  },
+  {
+    "id": "2026-12-26-0312-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "lagrangien",
+    "title": "Défi : que vaut L ?",
+    "source": "Lynch & Park, Modern Robotics, chapitre 8",
+    "kind": "defi",
+    "question": "Quel est le lagrangien L d'un robot, avec K son énergie cinétique et P son énergie potentielle ?",
+    "choices": [
+      "K − P",
+      "K + P",
+      "K × P",
+      "P − K"
+    ],
+    "answer": 0,
+    "explanation": "Le lagrangien est la différence K − P. La somme K + P est l'énergie totale, une autre grandeur."
+  },
+  {
+    "id": "2026-12-26-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "reactance-bobine",
+    "title": "Défi : fréquence doublée",
+    "source": "All About Circuits, Inductive Reactance",
+    "kind": "defi",
+    "question": "La fréquence du signal double. Que devient la réactance de la bobine ?",
+    "choices": [
+      "Elle double",
+      "Elle est divisée par 2",
+      "Elle ne change pas",
+      "Elle est multipliée par 4"
+    ],
+    "answer": 0,
+    "explanation": "X_L = 2π f L est proportionnelle à f : doubler la fréquence double la réactance."
+  },
+  {
+    "id": "2026-12-26-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "masse-ressort",
+    "title": "Défi : quatre fois plus lourd",
+    "source": "HyperPhysics (Georgia State University), Simple Harmonic Motion",
+    "kind": "defi",
+    "question": "On accroche au ressort une masse quatre fois plus grande. Que devient la période ?",
+    "choices": [
+      "Elle double",
+      "Elle est multipliée par 4",
+      "Elle est divisée par 2",
+      "Elle ne change pas"
+    ],
+    "answer": 0,
+    "explanation": "T dépend de √m : multiplier m par 4 multiplie T par √4 = 2."
+  },
+  {
+    "id": "2026-12-26-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "adressage-ouvert",
+    "title": "Défi : une table pleine",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 11",
+    "kind": "defi",
+    "question": "Avec l'adressage ouvert, combien d'éléments au plus une table de m cases peut-elle contenir ?",
+    "choices": [
+      "m",
+      "2m",
+      "Autant qu'on veut",
+      "m / 2"
+    ],
+    "answer": 0,
+    "explanation": "Chaque élément occupe une case du tableau : le facteur de charge ne peut pas dépasser 1. Avec le chaînage, au contraire, une case peut contenir une liste."
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "allongement",
+    "title": "Défi : calculer l'allongement",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Aspect Ratio",
+    "kind": "defi",
+    "question": "Une aile a 10 m d'envergure et 20 m² de surface. Quel est son allongement ?",
+    "choices": [
+      "5",
+      "2",
+      "0,5",
+      "200"
+    ],
+    "answer": 0,
+    "explanation": "AR = b² / S = 10² / 20 = 100 / 20 = 5."
+  },
+  {
+    "id": "2026-12-26-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "apprentissage-effacements",
+    "title": "Défi : apprendre avec des trous",
+    "source": "arXiv cs.LG, « Learning with Erasures » (https://arxiv.org/abs/2612.39885) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "Chaque exemple d'entraînement ne montre qu'une partie de ses coordonnées, tirée au hasard. Selon ce travail théorique, qu'est-ce qui supprime le coût exponentiel en nombre d'exemples ?",
+    "choices": [
+      "Disposer aussi d'exemples non étiquetés complets, de la même distribution",
+      "Utiliser un réseau plus profond",
+      "Effacer encore plus de coordonnées",
+      "Rien : le coût reste exponentiel"
+    ],
+    "answer": 0,
+    "explanation": "Sans aide, le nombre d'exemples nécessaires croît exponentiellement pour des séparateurs linéaires à marge (halfspaces). Avec autant d'exemples complets non étiquetés que d'exemples effacés, ce coût disparaît."
+  },
+  {
+    "id": "2026-12-26-0312-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "lissage-etiquettes",
+    "title": "Le lissage des étiquettes",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 5.4",
+    "kind": "lecture",
+    "body": "Au lieu de viser 100 % sur la bonne réponse, on laisse un peu de probabilité aux autres classes : c'est le lissage des étiquettes (label smoothing). Le transformer d'origine utilise ε = 0,1 : le modèle devient moins sûr de lui.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Cible d'entraînement pour 5 classes, avec ε = 0,1 :",
+      "items": [
+        {
+          "label": "Bonne classe",
+          "value": 92
+        },
+        {
+          "label": "Chacune des 4 autres",
+          "value": 2
+        }
+      ],
+      "caption": "Exemple illustratif, ε réparti sur les 5 classes"
+    }
+  },
+  {
+    "id": "2026-12-26-0312-robotique-3",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "pseudo-inverse",
+    "title": "La pseudo-inverse de la jacobienne",
+    "source": "Lynch & Park, Modern Robotics, chapitre 6",
+    "kind": "lecture",
+    "body": "Un robot redondant a plus d'articulations que nécessaire : une infinité de vitesses articulaires donnent la même vitesse de l'outil. La pseudo-inverse (pseudoinverse) choisit celle de plus petite norme, sans mouvement superflu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "θ̇ = J† V, avec J† = Jᵀ (J Jᵀ)⁻¹",
+      "legend": [
+        {
+          "symbol": "θ̇",
+          "meaning": "vitesses des articulations"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse voulue de l'outil"
+        },
+        {
+          "symbol": "J",
+          "meaning": "jacobienne, plus large que haute"
+        },
+        {
+          "symbol": "J†",
+          "meaning": "pseudo-inverse de J"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "cna-r2r",
+    "title": "Le CNA à réseau R-2R",
+    "source": "All About Circuits, The R/2R DAC",
+    "kind": "lecture",
+    "body": "Un convertisseur numérique-analogique (DAC) transforme un nombre en tension. Le réseau R-2R n'utilise que deux valeurs de résistance, R et 2R, et chaque bit pèse deux fois plus que le suivant.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vs = Vréf × N / 2ⁿ",
+      "legend": [
+        {
+          "symbol": "Vs",
+          "meaning": "tension de sortie"
+        },
+        {
+          "symbol": "Vréf",
+          "meaning": "tension de référence"
+        },
+        {
+          "symbol": "N",
+          "meaning": "nombre codé en entrée"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de bits"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "pression-hydrostatique",
+    "title": "La pression sous l'eau",
+    "source": "HyperPhysics (Georgia State University), Fluid Pressure",
+    "kind": "lecture",
+    "body": "Plus on descend dans un liquide, plus le poids du liquide au-dessus est grand. La pression augmente avec la profondeur : dans l'eau, d'environ une atmosphère tous les 10 mètres.",
+    "diagram": {
+      "type": "formule",
+      "expression": "P = P₀ + ρ g h",
+      "legend": [
+        {
+          "symbol": "P",
+          "meaning": "pression à la profondeur h, en pascals"
+        },
+        {
+          "symbol": "P₀",
+          "meaning": "pression à la surface"
+        },
+        {
+          "symbol": "ρ",
+          "meaning": "masse volumique du liquide, en kg/m³"
+        },
+        {
+          "symbol": "g",
+          "meaning": "pesanteur, ≈ 9,81 m/s²"
+        },
+        {
+          "symbol": "h",
+          "meaning": "profondeur, en m"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-informatique-3",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "strassen",
+    "title": "La multiplication de Strassen",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 4",
+    "kind": "lecture",
+    "body": "Multiplier deux matrices n × n de façon naïve coûte de l'ordre de n³ opérations. Strassen découpe en blocs et fait 7 multiplications de sous-matrices au lieu de 8, d'où un coût en n^(log₂ 7) ≈ n^2,81.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T(n) = 7 T(n/2) + Θ(n²)",
+      "legend": [
+        {
+          "symbol": "T(n)",
+          "meaning": "temps pour des matrices n × n"
+        },
+        {
+          "symbol": "7",
+          "meaning": "multiplications de blocs n/2 × n/2"
+        },
+        {
+          "symbol": "Θ(n²)",
+          "meaning": "additions et soustractions de blocs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "cycle-brayton",
+    "title": "Le cycle de Brayton",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Brayton Cycle",
+    "kind": "lecture",
+    "body": "Un turboréacteur suit le cycle de Brayton : l'air est comprimé, chauffé à pression constante dans la chambre de combustion, puis détendu dans la turbine et la tuyère. Plus le compresseur comprime, meilleur est le rendement théorique.",
+    "diagram": {
+      "type": "formule",
+      "expression": "η = 1 − (1/r)^((γ−1)/γ)",
+      "legend": [
+        {
+          "symbol": "η",
+          "meaning": "rendement thermique du cycle idéal"
+        },
+        {
+          "symbol": "r",
+          "meaning": "rapport de pression du compresseur"
+        },
+        {
+          "symbol": "γ",
+          "meaning": "rapport des chaleurs spécifiques, ≈ 1,4 pour l'air"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "latence-commande",
+    "title": "Des actions de robot plus rapides",
+    "source": "arXiv cs.RO, « SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining » (https://arxiv.org/abs/2612.39884) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "SwiftRTC accélère de 1,71 à 2,40 fois la génération d'actions par morceaux en temps réel (real-time chunking) de modèles de robots existants, sans les réentraîner. Sur un robot à deux bras commandé à 30 Hz, la saisie d'objets sur un convoyeur réussit bien plus souvent.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Saisie sur convoyeur, même modèle :",
+      "items": [
+        {
+          "label": "SwiftRTC",
+          "value": 86.7
+        },
+        {
+          "label": "Asynchrone naïf",
+          "value": 53.3
+        },
+        {
+          "label": "RTC à l'inférence",
+          "value": 13.3
+        }
+      ],
+      "caption": "Taux de réussite en %, d'après le résumé de l'article"
+    }
+  },
+  {
+    "id": "2026-12-26-0312-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "lissage-etiquettes",
+    "title": "Défi : l'effet du lissage",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 5.4",
+    "kind": "defi",
+    "question": "Qu'observent Vaswani et al. en ajoutant le lissage des étiquettes (ε = 0,1) ?",
+    "choices": [
+      "La perplexité se dégrade, mais la justesse et le score BLEU s'améliorent",
+      "Tout s'améliore, perplexité comprise",
+      "Tout se dégrade",
+      "L'entraînement devient deux fois plus rapide"
+    ],
+    "answer": 0,
+    "explanation": "Le modèle apprend à être moins sûr de lui, ce qui pénalise la perplexité, mais il traduit mieux : la justesse et le score BLEU augmentent."
+  },
+  {
+    "id": "2026-12-26-0312-robotique-4",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "pseudo-inverse",
+    "title": "Défi : quelle solution ?",
+    "source": "Lynch & Park, Modern Robotics, chapitre 6",
+    "kind": "defi",
+    "question": "Pour un robot redondant, parmi toutes les vitesses articulaires possibles, laquelle donne θ̇ = J† V ?",
+    "choices": [
+      "Celle de plus petite norme",
+      "La plus rapide",
+      "Une solution tirée au hasard",
+      "Celle qui bloque une articulation"
+    ],
+    "answer": 0,
+    "explanation": "Quand J a plus de colonnes que de lignes, J† V est, parmi les solutions exactes, celle qui minimise ‖θ̇‖."
+  },
+  {
+    "id": "2026-12-26-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "cna-r2r",
+    "title": "Défi : le pas d'un CNA",
+    "source": "All About Circuits, The R/2R DAC",
+    "kind": "defi",
+    "question": "Un CNA 8 bits a une référence de 5 V. Quel écart de tension sépare deux codes successifs ?",
+    "choices": [
+      "Environ 19,5 mV",
+      "625 mV",
+      "5 V",
+      "Environ 0,6 mV"
+    ],
+    "answer": 0,
+    "explanation": "Un pas vaut Vréf / 2ⁿ = 5 V / 256 ≈ 19,5 mV."
+  },
+  {
+    "id": "2026-12-26-0312-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "pression-hydrostatique",
+    "title": "Défi : à 20 mètres",
+    "source": "HyperPhysics (Georgia State University), Fluid Pressure",
+    "kind": "defi",
+    "question": "Un plongeur est à 20 m sous la surface. Quelle pression totale subit-il, environ ?",
+    "choices": [
+      "3 atmosphères",
+      "2 atmosphères",
+      "20 atmosphères",
+      "1 atmosphère"
+    ],
+    "answer": 0,
+    "explanation": "L'eau ajoute environ 1 atm tous les 10 m, soit 2 atm, plus 1 atm d'air à la surface : environ 3 atm."
+  },
+  {
+    "id": "2026-12-26-0312-informatique-4",
+    "theme": "informatique",
+    "level": "avance",
+    "notion": "strassen",
+    "title": "Défi : avec 8 multiplications",
+    "source": "Cormen et al., Introduction to Algorithms, chapitre 4",
+    "kind": "defi",
+    "question": "Si l'on gardait 8 multiplications de blocs, la récurrence serait T(n) = 8 T(n/2) + Θ(n²). Quelle complexité obtiendrait-on ?",
+    "choices": [
+      "Θ(n³)",
+      "Θ(n^2,81)",
+      "Θ(n²)",
+      "Θ(n log n)"
+    ],
+    "answer": 0,
+    "explanation": "D'après le théorème maître, n^(log₂ 8) = n³ domine Θ(n²). Gagner une seule multiplication par niveau suffit à descendre à n^2,81."
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "cycle-brayton",
+    "title": "Défi : où chauffe-t-on ?",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Brayton Cycle",
+    "kind": "defi",
+    "question": "Dans le cycle de Brayton idéal d'un turboréacteur, où et comment l'air est-il chauffé ?",
+    "choices": [
+      "Dans la chambre de combustion, à pression constante",
+      "Dans le compresseur, à volume constant",
+      "Dans la tuyère, à température constante",
+      "Dans l'entrée d'air, sans changement de pression ni de volume"
+    ],
+    "answer": 0,
+    "explanation": "Le compresseur élève la pression, puis la combustion ajoute la chaleur à pression constante avant la détente dans la turbine et la tuyère."
+  },
+  {
+    "id": "2026-12-26-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "boucle-fermee",
+    "title": "Défi : le démarrage à chaud",
+    "source": "arXiv eess.SY, « A Hidden Path: Stabilising MPPI via Warm Starts » (https://arxiv.org/abs/2612.40082) · prépublication non relue par des pairs",
+    "kind": "defi",
+    "question": "En commande prédictive par intégrale de chemin (MPPI), le démarrage à chaud (warm start) fixe le point de départ du tirage suivant. Que montre cet article ?",
+    "choices": [
+      "Bien régler son gain suffit à stabiliser la boucle fermée, même quand cinq stratégies classiques échouent",
+      "Il faut allonger l'horizon de prédiction",
+      "Il faut faire tendre la température vers zéro",
+      "Le démarrage à chaud rend toujours la boucle instable"
+    ],
+    "answer": 0,
+    "explanation": "Le démarrage à chaud forme une boucle de rétroaction cachée. En concevant son gain, sans toucher à l'horizon, à la covariance ni à la température, les auteurs stabilisent la boucle dans deux exemples numériques."
+  },
+  {
+    "id": "2026-12-26-0312-ia-5",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "similarite-cosinus",
+    "title": "La similarité cosinus",
+    "source": "Dive into Deep Learning (d2l.ai), plongements de mots (word2vec)",
+    "kind": "lecture",
+    "body": "Pour comparer deux plongements (embeddings), on regarde l'angle entre leurs vecteurs plutôt que leur longueur. La similarité cosinus vaut 1 s'ils pointent dans la même direction, 0 s'ils sont perpendiculaires, −1 s'ils sont opposés.",
+    "diagram": {
+      "type": "formule",
+      "expression": "cos θ = (a · b) / (‖a‖ ‖b‖)",
+      "legend": [
+        {
+          "symbol": "a, b",
+          "meaning": "les deux vecteurs comparés"
+        },
+        {
+          "symbol": "a · b",
+          "meaning": "produit scalaire"
+        },
+        {
+          "symbol": "‖a‖",
+          "meaning": "longueur (norme) du vecteur a"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-robotique-5",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "filtre-particules",
+    "title": "Se localiser avec des particules",
+    "source": "Documentation ROS, Nav2 AMCL",
+    "kind": "lecture",
+    "body": "Pour savoir où il est sur une carte, le robot garde un nuage d'hypothèses de position, les particules. Chaque mesure du lidar favorise celles qui collent à la carte : c'est la localisation Monte-Carlo adaptative (AMCL) de ROS.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Poids des particules après une mesure du lidar :",
+      "items": [
+        {
+          "label": "Hypothèse A",
+          "value": 70
+        },
+        {
+          "label": "Hypothèse B",
+          "value": 20
+        },
+        {
+          "label": "Hypothèse C",
+          "value": 10
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-26-0312-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "can-approximations",
+    "title": "Le CAN à approximations successives",
+    "source": "All About Circuits, Successive Approximation ADC",
+    "kind": "lecture",
+    "body": "Ce convertisseur analogique-numérique (ADC) devine la tension comme on devine un nombre : il teste d'abord le bit de poids fort, le garde ou le rejette, puis passe au suivant. Avec n bits, il conclut en n comparaisons.",
+    "diagram": {
+      "type": "formule",
+      "expression": "q = Vréf / 2ⁿ",
+      "legend": [
+        {
+          "symbol": "q",
+          "meaning": "plus petit écart de tension distingué"
+        },
+        {
+          "symbol": "Vréf",
+          "meaning": "tension de référence"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de bits, donc de comparaisons"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "entropie",
+    "title": "L'entropie",
+    "source": "HyperPhysics (Georgia State University), Entropy",
+    "kind": "lecture",
+    "body": "L'entropie (entropy) mesure le désordre d'un système. Quand on lui apporte de la chaleur de façon réversible, son entropie augmente, et d'autant plus que sa température est basse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ΔS = Q / T",
+      "legend": [
+        {
+          "symbol": "ΔS",
+          "meaning": "variation d'entropie, en J/K"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "chaleur reçue de façon réversible, en joules"
+        },
+        {
+          "symbol": "T",
+          "meaning": "température absolue, en kelvins"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cors",
+    "title": "CORS, lire un autre site",
+    "source": "MDN Web Docs, CORS",
+    "kind": "lecture",
+    "body": "Par défaut, un script ne peut pas lire la réponse d'une autre origine. Avec le partage de ressources entre origines (CORS), le serveur l'autorise par un en-tête de réponse HTTP.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Access-Control-Allow-Origin: https://a.example",
+      "legend": [
+        {
+          "symbol": "Access-Control-Allow-Origin",
+          "meaning": "en-tête envoyé par le serveur"
+        },
+        {
+          "symbol": "https://a.example",
+          "meaning": "origine autorisée à lire la réponse (* pour toutes)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "tuyere",
+    "title": "La tuyère convergente-divergente",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Nozzle Design",
+    "kind": "lecture",
+    "body": "Pour éjecter les gaz plus vite que le son, la tuyère se rétrécit puis s'élargit. Le flux subsonique accélère dans la partie convergente, atteint Mach 1 au col, puis continue d'accélérer dans la partie divergente.",
+    "diagram": {
+      "type": "formule",
+      "expression": "dA / A = (M² − 1) dV / V",
+      "legend": [
+        {
+          "symbol": "A",
+          "meaning": "section de la tuyère"
+        },
+        {
+          "symbol": "V",
+          "meaning": "vitesse du gaz"
+        },
+        {
+          "symbol": "M",
+          "meaning": "nombre de Mach du gaz"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "biologie-synthetique",
+    "title": "Défi : des bactéries recycleuses",
+    "source": "MIT News, « MIT engineers turn plastic waste into food ingredients » (https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224)",
+    "kind": "defi",
+    "question": "Des ingénieurs du MIT ont conçu des bactéries modifiées. Que produisent-elles à partir de composés issus de déchets plastiques ?",
+    "choices": [
+      "De la riboflavine, du bêta-carotène et de la protéine bovine",
+      "Du plastique neuf",
+      "De l'électricité",
+      "Du carburant pour avion"
+    ],
+    "answer": 0,
+    "explanation": "Ces bactéries convertissent des composés tirés des déchets plastiques en ingrédients alimentaires : riboflavine, bêta-carotène et protéine bovine."
+  },
+  {
+    "id": "2026-12-26-0312-ia-6",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "similarite-cosinus",
+    "title": "Défi : deux vecteurs perpendiculaires",
+    "source": "Dive into Deep Learning (d2l.ai), plongements de mots (word2vec)",
+    "kind": "defi",
+    "question": "Quelle est la similarité cosinus entre a = (1, 0) et b = (0, 3) ?",
+    "choices": [
+      "0",
+      "1",
+      "3",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "Le produit scalaire vaut 1 × 0 + 0 × 3 = 0 : les vecteurs sont perpendiculaires. La longueur de b (3) ne change rien."
+  },
+  {
+    "id": "2026-12-26-0312-robotique-6",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "filtre-particules",
+    "title": "Défi : une particule",
+    "source": "Documentation ROS, Nav2 AMCL",
+    "kind": "defi",
+    "question": "Dans AMCL, que représente une particule ?",
+    "choices": [
+      "Une hypothèse de position du robot",
+      "Un point mesuré par le lidar",
+      "Un obstacle de la carte",
+      "Une roue du robot"
+    ],
+    "answer": 0,
+    "explanation": "Le nuage de particules représente toutes les positions possibles. Il est « adaptatif » car son nombre de particules varie entre deux bornes (min_particles et max_particles)."
+  },
+  {
+    "id": "2026-12-26-0312-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "can-approximations",
+    "title": "Défi : combien d'essais ?",
+    "source": "All About Circuits, Successive Approximation ADC",
+    "kind": "defi",
+    "question": "Combien de comparaisons fait un CAN à approximations successives de 10 bits pour une conversion ?",
+    "choices": [
+      "10",
+      "1 024",
+      "512",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "Une comparaison par bit, du poids fort au poids faible : c'est une recherche dichotomique sur 1 024 valeurs possibles."
+  },
+  {
+    "id": "2026-12-26-0312-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "entropie",
+    "title": "Défi : calculer ΔS",
+    "source": "HyperPhysics (Georgia State University), Entropy",
+    "kind": "defi",
+    "question": "Un corps maintenu à 300 K reçoit réversiblement 600 J de chaleur. Quelle est sa variation d'entropie ?",
+    "choices": [
+      "2 J/K",
+      "0,5 J/K",
+      "180 000 J/K",
+      "900 J/K"
+    ],
+    "answer": 0,
+    "explanation": "ΔS = Q / T = 600 J / 300 K = 2 J/K."
+  },
+  {
+    "id": "2026-12-26-0312-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "cors",
+    "title": "Défi : qui autorise ?",
+    "source": "MDN Web Docs, CORS",
+    "kind": "defi",
+    "question": "Avec CORS, qui déclare qu'une autre origine a le droit de lire une réponse ?",
+    "choices": [
+      "Le serveur qui envoie la réponse, par ses en-têtes",
+      "Le script qui fait la requête",
+      "L'utilisateur, dans une fenêtre",
+      "Le serveur DNS"
+    ],
+    "answer": 0,
+    "explanation": "Le serveur déclare les origines permises, le navigateur fait respecter la règle. Pour certaines requêtes, le navigateur demande d'abord la permission par une requête OPTIONS de pré-vérification (preflight)."
+  },
+  {
+    "id": "2026-12-26-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "tuyere",
+    "title": "Défi : la partie divergente",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Nozzle Design",
+    "kind": "defi",
+    "question": "Le flux est supersonique dans la partie divergente d'une tuyère, où la section augmente. Que fait le gaz ?",
+    "choices": [
+      "Il accélère",
+      "Il ralentit",
+      "Il reste exactement à Mach 1",
+      "Il s'arrête"
+    ],
+    "answer": 0,
+    "explanation": "Pour M > 1, le terme M² − 1 est positif : dA et dV ont le même signe, donc une section qui grandit fait accélérer le gaz."
+  },
+  {
+    "id": "2026-12-26-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "contrainte-epipolaire",
+    "title": "Un SLAM qui tient quand la caméra tourne",
+    "source": "arXiv cs.RO, « A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency » (https://arxiv.org/abs/2612.39860) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Pour repérer les objets qui bougent, des SLAM visuels testent si chaque point respecte la contrainte épipolaire. Elle échoue si la caméra tourne sur place ou avance longtemps en ligne droite. Un nouveau système ajoute un détecteur d'objets léger et un critère bayésien sur plusieurs images, sans centrale inertielle.",
+    "diagram": {
+      "type": "formule",
+      "expression": "x₂ᵀ F x₁ = 0",
+      "legend": [
+        {
+          "symbol": "x₁, x₂",
+          "meaning": "position d'un même point fixe dans deux images"
+        },
+        {
+          "symbol": "F",
+          "meaning": "matrice fondamentale, liée au mouvement de la caméra"
+        }
+      ]
+    }
+  }
+]
