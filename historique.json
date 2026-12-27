@@ -120,7 +120,13 @@
       "Le lissage des étiquettes",
       "Défi : l'effet du lissage",
       "La similarité cosinus",
-      "Défi : deux vecteurs perpendiculaires"
+      "Défi : deux vecteurs perpendiculaires",
+      "La matrice de confusion",
+      "Défi : 40, 45, 5 et 10",
+      "L'attention croisée",
+      "Défi : d'où viennent les valeurs ?",
+      "La courbe ROC",
+      "Défi : une AUC de 0,5"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -242,7 +248,13 @@
       "La pseudo-inverse de la jacobienne",
       "Défi : quelle solution ?",
       "Se localiser avec des particules",
-      "Défi : une particule"
+      "Défi : une particule",
+      "La matrice de masse",
+      "Défi : une inertie qui change",
+      "Enregistrer avec ros2 bag",
+      "Défi : sans le robot",
+      "La fiabilité des messages ROS 2",
+      "Défi : aucun message reçu"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -362,7 +374,13 @@
       "Le CNA à réseau R-2R",
       "Défi : le pas d'un CNA",
       "Le CAN à approximations successives",
-      "Défi : combien d'essais ?"
+      "Défi : combien d'essais ?",
+      "Condensateurs en série et en parallèle",
+      "Défi : deux 10 µF en série",
+      "millis() plutôt que delay()",
+      "Défi : LED et bouton",
+      "Le pont redresseur",
+      "Défi : une crête de 12 V"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -483,7 +501,13 @@
       "La pression sous l'eau",
       "Défi : à 20 mètres",
       "L'entropie",
-      "Défi : calculer ΔS"
+      "Défi : calculer ΔS",
+      "Le champ d'un solénoïde",
+      "Défi : deux fois plus de spires",
+      "Le niveau sonore en décibels",
+      "Défi : cent fois plus intense",
+      "La dilatation du temps",
+      "Défi : à 0,6 c"
     ],
     "informatique": [
       "Bits et octets",
@@ -605,7 +629,13 @@
       "La multiplication de Strassen",
       "Défi : avec 8 multiplications",
       "CORS, lire un autre site",
-      "Défi : qui autorise ?"
+      "Défi : qui autorise ?",
+      "L'algorithme d'Euclide",
+      "Défi : pgcd(48, 18)",
+      "La promesse en JavaScript",
+      "Défi : tenue puis rompue ?",
+      "L'empreinte cryptographique",
+      "Défi : un fichier de 1 Go"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -727,7 +757,13 @@
       "Le cycle de Brayton",
       "Défi : où chauffe-t-on ?",
       "La tuyère convergente-divergente",
-      "Défi : la partie divergente"
+      "Défi : la partie divergente",
+      "Le roulis hollandais",
+      "Défi : deux mouvements mêlés",
+      "Les codes du transpondeur",
+      "Défi : la radio est muette",
+      "L'onde de choc normale",
+      "Défi : derrière le choc"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",

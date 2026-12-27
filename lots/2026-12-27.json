@@ -1,0 +1,835 @@
+[
+  {
+    "id": "2026-12-27-0311-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "matrice-confusion",
+    "title": "La matrice de confusion",
+    "source": "Documentation scikit-learn, confusion_matrix",
+    "kind": "lecture",
+    "body": "Pour un classifieur à deux classes, on range les prédictions dans un tableau 2 × 2 : vrais positifs, faux positifs, faux négatifs et vrais négatifs. L'exactitude (accuracy) est la part des prédictions justes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "exactitude = (VP + VN) / (VP + VN + FP + FN)",
+      "legend": [
+        {
+          "symbol": "VP",
+          "meaning": "vrais positifs : positifs bien détectés"
+        },
+        {
+          "symbol": "VN",
+          "meaning": "vrais négatifs : négatifs bien reconnus"
+        },
+        {
+          "symbol": "FP",
+          "meaning": "faux positifs : fausses alertes"
+        },
+        {
+          "symbol": "FN",
+          "meaning": "faux négatifs : positifs manqués"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-robotique-1",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "matrice-masse",
+    "title": "La matrice de masse",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "lecture",
+    "body": "Dans l'équation du mouvement d'un bras, la matrice de masse M(θ) relie les accélérations des articulations aux couples. Elle est symétrique, définie positive, et change avec la configuration : un bras replié ou tendu n'oppose pas la même inertie.",
+    "diagram": {
+      "type": "formule",
+      "expression": "K = ½ θ̇ᵀ M(θ) θ̇",
+      "legend": [
+        {
+          "symbol": "K",
+          "meaning": "énergie cinétique du bras"
+        },
+        {
+          "symbol": "θ",
+          "meaning": "angles des articulations"
+        },
+        {
+          "symbol": "θ̇",
+          "meaning": "vitesses des articulations"
+        },
+        {
+          "symbol": "M(θ)",
+          "meaning": "matrice de masse, qui dépend de θ"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "condensateurs-association",
+    "title": "Condensateurs en série et en parallèle",
+    "source": "All About Circuits, Capacitors",
+    "kind": "lecture",
+    "body": "Les condensateurs s'associent à l'inverse des résistances. En parallèle, les capacités s'additionnent. En série, ce sont leurs inverses qui s'additionnent : la capacité totale est plus petite que la plus petite des deux.",
+    "diagram": {
+      "type": "formule",
+      "expression": "série : 1/C = 1/C₁ + 1/C₂",
+      "legend": [
+        {
+          "symbol": "C",
+          "meaning": "capacité équivalente, en farads (F)"
+        },
+        {
+          "symbol": "C₁, C₂",
+          "meaning": "capacités des deux condensateurs"
+        },
+        {
+          "symbol": "parallèle",
+          "meaning": "C = C₁ + C₂"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "solenoide",
+    "title": "Le champ d'un solénoïde",
+    "source": "HyperPhysics (Georgia State University), Solenoid",
+    "kind": "lecture",
+    "body": "Un fil enroulé en longue bobine (solénoïde) crée à l'intérieur un champ magnétique presque uniforme. Il ne dépend que du courant et du nombre de spires par mètre, pas du diamètre de la bobine.",
+    "diagram": {
+      "type": "formule",
+      "expression": "B = μ₀ n I",
+      "legend": [
+        {
+          "symbol": "B",
+          "meaning": "champ magnétique, en teslas (T)"
+        },
+        {
+          "symbol": "μ₀",
+          "meaning": "perméabilité du vide, 4π × 10⁻⁷ T·m/A"
+        },
+        {
+          "symbol": "n",
+          "meaning": "nombre de spires par mètre"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant, en ampères (A)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "algorithme-euclide",
+    "title": "L'algorithme d'Euclide",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 31",
+    "kind": "lecture",
+    "body": "Pour trouver le plus grand commun diviseur (PGCD) de deux entiers, on remplace le couple (a, b) par (b, reste de a par b), jusqu'à obtenir un reste nul. Le dernier diviseur est le PGCD.",
+    "diagram": {
+      "type": "formule",
+      "expression": "pgcd(a, b) = pgcd(b, a mod b)",
+      "legend": [
+        {
+          "symbol": "a, b",
+          "meaning": "deux entiers positifs"
+        },
+        {
+          "symbol": "a mod b",
+          "meaning": "reste de la division de a par b"
+        },
+        {
+          "symbol": "pgcd(a, 0)",
+          "meaning": "vaut a : on s'arrête"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "roulis-hollandais",
+    "title": "Le roulis hollandais",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "lecture",
+    "body": "Le roulis hollandais (Dutch roll) est une oscillation couplée : l'avion s'incline (roulis) pendant que son nez balaie à gauche et à droite (lacet), d'un côté puis de l'autre. Il apparaît quand l'effet de dièdre est fort par rapport à la stabilité de route.",
+    "diagram": {
+      "type": "formule",
+      "expression": "effet de dièdre ≫ stabilité de route",
+      "legend": [
+        {
+          "symbol": "effet de dièdre",
+          "meaning": "tendance à remettre les ailes à plat"
+        },
+        {
+          "symbol": "stabilité de route",
+          "meaning": "tendance du nez à revenir face au vent relatif"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "matrice-confusion",
+    "title": "Défi : 40, 45, 5 et 10",
+    "source": "Documentation scikit-learn, confusion_matrix",
+    "kind": "defi",
+    "question": "Sur 100 cas, un modèle obtient VP = 40, VN = 45, FP = 5 et FN = 10. Quelle est son exactitude ?",
+    "choices": [
+      "80 %",
+      "85 %",
+      "40 %",
+      "90 %"
+    ],
+    "answer": 1,
+    "explanation": "Les prédictions justes sont les vrais positifs et les vrais négatifs : (40 + 45) / 100 = 85 %."
+  },
+  {
+    "id": "2026-12-27-0311-robotique-2",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "matrice-masse",
+    "title": "Défi : une inertie qui change",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "defi",
+    "question": "Pourquoi la matrice de masse M(θ) d'un bras dépend-elle des angles θ ?",
+    "choices": [
+      "Parce que les moteurs chauffent",
+      "Parce que la gravité change avec l'altitude",
+      "Parce que la répartition des masses autour de chaque articulation change avec la pose",
+      "Elle n'en dépend pas : elle est constante"
+    ],
+    "answer": 2,
+    "explanation": "Bras tendu, les segments sont loin de l'épaule : l'inertie vue par l'épaule est plus grande que bras replié. M doit donc varier avec θ."
+  },
+  {
+    "id": "2026-12-27-0311-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "condensateurs-association",
+    "title": "Défi : deux 10 µF en série",
+    "source": "All About Circuits, Capacitors",
+    "kind": "defi",
+    "question": "On branche en série deux condensateurs de 10 µF. Quelle est la capacité équivalente ?",
+    "choices": [
+      "10 µF",
+      "20 µF",
+      "100 µF",
+      "5 µF"
+    ],
+    "answer": 3,
+    "explanation": "1/C = 1/10 + 1/10 = 2/10, donc C = 5 µF. En parallèle, on aurait obtenu 20 µF."
+  },
+  {
+    "id": "2026-12-27-0311-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "solenoide",
+    "title": "Défi : deux fois plus de spires",
+    "source": "HyperPhysics (Georgia State University), Solenoid",
+    "kind": "defi",
+    "question": "Sur la même longueur, on enroule deux fois plus de spires et on garde le même courant. Que devient le champ à l'intérieur ?",
+    "choices": [
+      "Il reste le même",
+      "Il est divisé par deux",
+      "Il double",
+      "Il est multiplié par quatre"
+    ],
+    "answer": 2,
+    "explanation": "B = μ₀ n I : à longueur égale, deux fois plus de spires donne un n deux fois plus grand, donc un champ deux fois plus fort."
+  },
+  {
+    "id": "2026-12-27-0311-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "algorithme-euclide",
+    "title": "Défi : pgcd(48, 18)",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 31",
+    "kind": "defi",
+    "question": "Avec l'algorithme d'Euclide, que vaut pgcd(48, 18) ?",
+    "choices": [
+      "3",
+      "6",
+      "12",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "48 mod 18 = 12, puis 18 mod 12 = 6, puis 12 mod 6 = 0. Le dernier diviseur non nul est 6."
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "roulis-hollandais",
+    "title": "Défi : deux mouvements mêlés",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "defi",
+    "question": "Quels mouvements se combinent dans le roulis hollandais ?",
+    "choices": [
+      "Le tangage et le roulis",
+      "Le tangage seul",
+      "Le roulis et le lacet",
+      "La montée et la descente"
+    ],
+    "answer": 2,
+    "explanation": "C'est une oscillation latérale et directionnelle couplée : l'avion s'incline (roulis) et son nez balaie à gauche et à droite (lacet)."
+  },
+  {
+    "id": "2026-12-27-0311-ia-3",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-croisee",
+    "title": "L'attention croisée",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 3.2.3",
+    "kind": "lecture",
+    "body": "Dans le transformer d'origine, le décodeur a une couche d'attention de plus. Ses requêtes (queries) viennent du décodeur, mais les clés (keys) et les valeurs (values) viennent de la sortie de l'encodeur : chaque mot produit peut ainsi regarder toute la phrase d'entrée.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Attention(Q, K, V) = softmax(QKᵀ / √dₖ) V",
+      "legend": [
+        {
+          "symbol": "Q",
+          "meaning": "requêtes, issues du décodeur"
+        },
+        {
+          "symbol": "K",
+          "meaning": "clés, issues de l'encodeur"
+        },
+        {
+          "symbol": "V",
+          "meaning": "valeurs, issues de l'encodeur"
+        },
+        {
+          "symbol": "dₖ",
+          "meaning": "dimension des clés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "ros2-bag",
+    "title": "Enregistrer avec ros2 bag",
+    "source": "Documentation ROS, ROS 2, Recording and playing back data",
+    "kind": "lecture",
+    "body": "La commande ros2 bag record enregistre dans un fichier les messages publiés sur des topics. ros2 bag play les republie ensuite avec leur rythme d'origine : on peut retravailler un algorithme sur des données réelles sans relancer le robot.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ros2 bag record /scan /odom",
+      "legend": [
+        {
+          "symbol": "record",
+          "meaning": "enregistre les messages dans un fichier (bag)"
+        },
+        {
+          "symbol": "/scan, /odom",
+          "meaning": "topics choisis"
+        },
+        {
+          "symbol": "play",
+          "meaning": "republie plus tard les messages enregistrés"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "millis",
+    "title": "millis() plutôt que delay()",
+    "source": "Documentation Arduino, millis() et Blink Without Delay",
+    "kind": "lecture",
+    "body": "delay() arrête le programme : pendant l'attente, l'Arduino ne lit plus rien. millis() renvoie le nombre de millisecondes depuis le démarrage ; en comparant ce compteur à un instant mémorisé, on agit au bon moment sans bloquer le reste. Le compteur repasse à zéro au bout d'environ 50 jours.",
+    "diagram": {
+      "type": "formule",
+      "expression": "if (millis() - debut >= 500)",
+      "legend": [
+        {
+          "symbol": "millis()",
+          "meaning": "millisecondes écoulées depuis le démarrage"
+        },
+        {
+          "symbol": "debut",
+          "meaning": "instant mémorisé de la dernière action"
+        },
+        {
+          "symbol": "500",
+          "meaning": "intervalle voulu, en millisecondes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "decibel-son",
+    "title": "Le niveau sonore en décibels",
+    "source": "HyperPhysics (Georgia State University), Sound Intensity",
+    "kind": "lecture",
+    "body": "L'oreille perçoit des intensités sonores sur une plage immense. On utilise donc une échelle logarithmique : chaque fois que l'intensité est multipliée par 10, le niveau sonore gagne 10 décibels (dB).",
+    "diagram": {
+      "type": "formule",
+      "expression": "L = 10 log₁₀(I / I₀)",
+      "legend": [
+        {
+          "symbol": "L",
+          "meaning": "niveau sonore, en décibels (dB)"
+        },
+        {
+          "symbol": "I",
+          "meaning": "intensité du son, en W/m²"
+        },
+        {
+          "symbol": "I₀",
+          "meaning": "seuil d'audition, 10⁻¹² W/m²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "promesse-js",
+    "title": "La promesse en JavaScript",
+    "source": "MDN Web Docs, Promise",
+    "kind": "lecture",
+    "body": "Une promesse (Promise) représente un résultat qui arrivera plus tard. Elle est d'abord en attente (pending), puis tenue (fulfilled) ou rompue (rejected). Dans une fonction async, await attend ce résultat sans bloquer le reste de la page.",
+    "diagram": {
+      "type": "formule",
+      "expression": "const rep = await fetch(url)",
+      "legend": [
+        {
+          "symbol": "fetch(url)",
+          "meaning": "renvoie une promesse de réponse"
+        },
+        {
+          "symbol": "await",
+          "meaning": "attend que la promesse soit réglée"
+        },
+        {
+          "symbol": "rep",
+          "meaning": "la réponse, une fois la promesse tenue"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "transpondeur",
+    "title": "Les codes du transpondeur",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 15",
+    "kind": "lecture",
+    "body": "Le transpondeur renvoie au radar un code à quatre chiffres choisi par le pilote. Trois codes signalent une situation particulière au contrôle aérien : intervention illicite, panne radio et urgence.",
+    "diagram": {
+      "type": "formule",
+      "expression": "7500 · 7600 · 7700",
+      "legend": [
+        {
+          "symbol": "7500",
+          "meaning": "intervention illicite (détournement)"
+        },
+        {
+          "symbol": "7600",
+          "meaning": "panne de radio"
+        },
+        {
+          "symbol": "7700",
+          "meaning": "urgence"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-ia-4",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "attention-croisee",
+    "title": "Défi : d'où viennent les valeurs ?",
+    "source": "Vaswani et al., « Attention Is All You Need », 2017, section 3.2.3",
+    "kind": "defi",
+    "question": "Dans l'attention croisée (encodeur-décodeur) du transformer, d'où viennent les valeurs V ?",
+    "choices": [
+      "De la couche précédente du décodeur",
+      "Des tokens futurs de la phrase produite",
+      "De poids fixés une fois pour toutes",
+      "De la sortie de l'encodeur"
+    ],
+    "answer": 3,
+    "explanation": "Seules les requêtes viennent du décodeur. Les clés et les valeurs viennent de la sortie de l'encodeur, ce qui relie la sortie à la phrase d'entrée."
+  },
+  {
+    "id": "2026-12-27-0311-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "ros2-bag",
+    "title": "Défi : sans le robot",
+    "source": "Documentation ROS, ROS 2, Recording and playing back data",
+    "kind": "defi",
+    "question": "Vous voulez régler votre algorithme de localisation chez vous, sans le robot. Que faire ?",
+    "choices": [
+      "Lancer un service qui attend le robot",
+      "Recopier les messages à la main dans le code",
+      "Rejouer un bag enregistré sur le robot",
+      "Ce n'est pas possible avec ROS"
+    ],
+    "answer": 2,
+    "explanation": "Un bag garde les messages des topics enregistrés. ros2 bag play les republie : votre nœud les reçoit comme si le robot tournait."
+  },
+  {
+    "id": "2026-12-27-0311-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "millis",
+    "title": "Défi : LED et bouton",
+    "source": "Documentation Arduino, millis() et Blink Without Delay",
+    "kind": "defi",
+    "question": "Une LED clignote avec delay(1000) et le programme rate souvent l'appui sur un bouton. Pourquoi ?",
+    "choices": [
+      "delay() bloque le programme, qui ne lit pas le bouton pendant l'attente",
+      "La LED consomme trop de courant",
+      "Le bouton a besoin de millis() pour être alimenté",
+      "delay() compte en microsecondes"
+    ],
+    "answer": 0,
+    "explanation": "Pendant delay(), rien d'autre ne s'exécute. Avec millis(), la boucle tourne sans arrêt et lit le bouton à chaque passage."
+  },
+  {
+    "id": "2026-12-27-0311-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "decibel-son",
+    "title": "Défi : cent fois plus intense",
+    "source": "HyperPhysics (Georgia State University), Sound Intensity",
+    "kind": "defi",
+    "question": "L'intensité d'un son est multipliée par 100. De combien augmente son niveau sonore ?",
+    "choices": [
+      "20 dB",
+      "100 dB",
+      "10 dB",
+      "2 dB"
+    ],
+    "answer": 0,
+    "explanation": "10 log₁₀(100) = 10 × 2 = 20 dB : chaque facteur 10 ajoute 10 dB."
+  },
+  {
+    "id": "2026-12-27-0311-informatique-4",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "promesse-js",
+    "title": "Défi : tenue puis rompue ?",
+    "source": "MDN Web Docs, Promise",
+    "kind": "defi",
+    "question": "Une promesse vient d'être tenue (fulfilled). Peut-elle ensuite passer à l'état rompue (rejected) ?",
+    "choices": [
+      "Oui, si une erreur survient plus tard",
+      "Oui, au bout d'un délai",
+      "Seulement si on rappelle await",
+      "Non : une promesse réglée ne change plus d'état"
+    ],
+    "answer": 3,
+    "explanation": "Une promesse ne se règle qu'une fois. Tenue ou rompue, elle garde cet état et cette valeur pour toujours."
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "transpondeur",
+    "title": "Défi : la radio est muette",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 15",
+    "kind": "defi",
+    "question": "Un pilote perd toute communication radio. Quel code affiche-t-il au transpondeur ?",
+    "choices": [
+      "7700",
+      "7500",
+      "7600",
+      "1200"
+    ],
+    "answer": 2,
+    "explanation": "7600 signale la panne de radio. 7700 sert aux urgences en général et 7500 à une intervention illicite."
+  },
+  {
+    "id": "2026-12-27-0311-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "courbe-roc",
+    "title": "La courbe ROC",
+    "source": "Documentation scikit-learn, roc_curve et roc_auc_score",
+    "kind": "lecture",
+    "body": "En faisant varier le seuil de décision, on trace le taux de vrais positifs contre le taux de faux positifs : c'est la courbe ROC. L'aire sous cette courbe (AUC) vaut 1 pour un classement parfait et 0,5 pour un classement au hasard.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Aire sous la courbe ROC (× 100) :",
+      "items": [
+        {
+          "label": "Parfait",
+          "value": 100
+        },
+        {
+          "label": "Bon modèle",
+          "value": 85
+        },
+        {
+          "label": "Hasard",
+          "value": 50
+        }
+      ],
+      "caption": "La valeur du « bon modèle » est un exemple d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-27-0311-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "qos-fiabilite",
+    "title": "La fiabilité des messages ROS 2",
+    "source": "Documentation ROS, ROS 2, Quality of Service settings",
+    "kind": "lecture",
+    "body": "En ROS 2, la qualité de service (QoS) règle la livraison. En mode fiable (reliable), les messages perdus sont renvoyés ; en mode au mieux (best effort), on peut en perdre, ce qui convient aux capteurs rapides. Un abonné fiable n'écoute pas un éditeur au mieux.",
+    "diagram": {
+      "type": "formule",
+      "expression": "éditeur best effort + abonné reliable = incompatibles",
+      "legend": [
+        {
+          "symbol": "reliable",
+          "meaning": "livraison garantie, avec renvois"
+        },
+        {
+          "symbol": "best effort",
+          "meaning": "pas de renvoi, des messages peuvent se perdre"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-redresseur",
+    "title": "Le pont redresseur",
+    "source": "All About Circuits, Rectifier Circuits",
+    "kind": "lecture",
+    "body": "Un pont de quatre diodes (redresseur double alternance) renvoie les deux alternances d'une tension alternative dans le même sens. À chaque instant, le courant traverse deux diodes : avec des diodes au silicium, on perd environ 2 × 0,7 V.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U_sortie ≈ U_crête − 2 × 0,7 V",
+      "legend": [
+        {
+          "symbol": "U_crête",
+          "meaning": "tension de crête en entrée"
+        },
+        {
+          "symbol": "0,7 V",
+          "meaning": "chute de tension d'une diode au silicium passante"
+        },
+        {
+          "symbol": "2",
+          "meaning": "deux diodes conduisent à la fois"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "dilatation-temps",
+    "title": "La dilatation du temps",
+    "source": "The Feynman Lectures on Physics, vol. I, chap. 15",
+    "kind": "lecture",
+    "body": "Une horloge qui se déplace par rapport à nous bat plus lentement, vue de chez nous. L'écart, donné par le facteur γ, est minuscule aux vitesses courantes et devient énorme près de la vitesse de la lumière.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Δt = γ Δt₀,  γ = 1 / √(1 − v²/c²)",
+      "legend": [
+        {
+          "symbol": "Δt₀",
+          "meaning": "durée mesurée par l'horloge en mouvement"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "même durée vue par l'observateur"
+        },
+        {
+          "symbol": "v",
+          "meaning": "vitesse de l'horloge"
+        },
+        {
+          "symbol": "c",
+          "meaning": "vitesse de la lumière"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "hachage-cryptographique",
+    "title": "L'empreinte cryptographique",
+    "source": "MDN Web Docs, SubtleCrypto.digest()",
+    "kind": "lecture",
+    "body": "Une fonction de hachage cryptographique comme SHA-256 transforme un message de n'importe quelle taille en une empreinte (digest) de taille fixe : 256 bits. Changer un seul caractère du message change complètement l'empreinte.",
+    "diagram": {
+      "type": "formule",
+      "expression": "SHA-256(message) → 256 bits",
+      "legend": [
+        {
+          "symbol": "message",
+          "meaning": "données de taille quelconque"
+        },
+        {
+          "symbol": "256 bits",
+          "meaning": "taille fixe de l'empreinte, soit 32 octets"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "onde-choc-normale",
+    "title": "L'onde de choc normale",
+    "source": "Anderson, Introduction to Flight",
+    "kind": "lecture",
+    "body": "Devant une onde de choc normale, perpendiculaire à l'écoulement, l'air est supersonique ; derrière, il est subsonique. En la traversant, la pression, la température et la masse volumique augmentent brusquement.",
+    "diagram": {
+      "type": "formule",
+      "expression": "M₁ > 1  →  M₂ < 1",
+      "legend": [
+        {
+          "symbol": "M₁",
+          "meaning": "nombre de Mach avant le choc"
+        },
+        {
+          "symbol": "M₂",
+          "meaning": "nombre de Mach après le choc"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-0311-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "courbe-roc",
+    "title": "Défi : une AUC de 0,5",
+    "source": "Documentation scikit-learn, roc_curve et roc_auc_score",
+    "kind": "defi",
+    "question": "Un classifieur obtient une aire sous la courbe ROC (AUC) de 0,5. Qu'en conclure ?",
+    "choices": [
+      "Il ne classe pas mieux que le hasard",
+      "Il se trompe une fois sur deux mais reste excellent",
+      "Il est parfait",
+      "Son seuil est mal réglé, mais il sépare parfaitement les classes"
+    ],
+    "answer": 0,
+    "explanation": "Une AUC de 0,5 correspond à la diagonale de la courbe ROC : le modèle range les positifs et les négatifs comme un tirage au hasard. Le classement parfait donne 1."
+  },
+  {
+    "id": "2026-12-27-0311-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "qos-fiabilite",
+    "title": "Défi : aucun message reçu",
+    "source": "Documentation ROS, ROS 2, Quality of Service settings",
+    "kind": "defi",
+    "question": "Un lidar publie en best effort. Votre nœud s'abonne en reliable et ne reçoit rien. Pourquoi ?",
+    "choices": [
+      "Le lidar est trop rapide pour ROS 2",
+      "Les deux réglages de fiabilité sont incompatibles",
+      "Un abonné reliable ne lit qu'un message sur deux",
+      "Il faut d'abord appeler un service"
+    ],
+    "answer": 1,
+    "explanation": "Un abonné qui exige la livraison garantie ne peut pas se connecter à un éditeur qui ne la promet pas. Passer l'abonné en best effort règle le problème."
+  },
+  {
+    "id": "2026-12-27-0311-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "pont-redresseur",
+    "title": "Défi : une crête de 12 V",
+    "source": "All About Circuits, Rectifier Circuits",
+    "kind": "defi",
+    "question": "Un pont de diodes au silicium reçoit une tension de crête de 12 V. Quelle crête obtient-on en sortie, environ ?",
+    "choices": [
+      "11,3 V",
+      "10,6 V",
+      "12 V",
+      "24 V"
+    ],
+    "answer": 1,
+    "explanation": "Le courant traverse deux diodes à la fois : 12 − 2 × 0,7 = 10,6 V. 11,3 V serait la perte d'une seule diode."
+  },
+  {
+    "id": "2026-12-27-0311-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "dilatation-temps",
+    "title": "Défi : à 0,6 c",
+    "source": "The Feynman Lectures on Physics, vol. I, chap. 15",
+    "kind": "defi",
+    "question": "Une horloge file à 0,6 fois la vitesse de la lumière et mesure 1 heure. Quelle durée mesure un observateur immobile ?",
+    "choices": [
+      "0,8 heure",
+      "1 heure",
+      "1,6 heure",
+      "1,25 heure"
+    ],
+    "answer": 3,
+    "explanation": "γ = 1 / √(1 − 0,36) = 1 / 0,8 = 1,25. L'observateur mesure donc 1,25 × 1 h = 1,25 heure."
+  },
+  {
+    "id": "2026-12-27-0311-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "hachage-cryptographique",
+    "title": "Défi : un fichier de 1 Go",
+    "source": "MDN Web Docs, SubtleCrypto.digest()",
+    "kind": "defi",
+    "question": "Quelle est la taille de l'empreinte SHA-256 d'un fichier de 1 Go ?",
+    "choices": [
+      "32 octets",
+      "1 Go",
+      "256 octets",
+      "Elle dépend du contenu du fichier"
+    ],
+    "answer": 0,
+    "explanation": "L'empreinte SHA-256 fait toujours 256 bits, soit 256 / 8 = 32 octets, quelle que soit la taille du message."
+  },
+  {
+    "id": "2026-12-27-0311-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "avance",
+    "notion": "onde-choc-normale",
+    "title": "Défi : derrière le choc",
+    "source": "Anderson, Introduction to Flight",
+    "kind": "defi",
+    "question": "De l'air à Mach 2 traverse une onde de choc normale. Que devient l'écoulement juste derrière ?",
+    "choices": [
+      "Toujours à Mach 2",
+      "Subsonique, plus comprimé et plus chaud",
+      "Plus rapide, à plus de Mach 2",
+      "Supersonique, mais plus froid"
+    ],
+    "answer": 1,
+    "explanation": "Une onde de choc normale fait toujours passer l'écoulement de supersonique à subsonique, avec une hausse brusque de pression, de température et de masse volumique."
+  }
+]
