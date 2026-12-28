@@ -126,7 +126,13 @@
       "L'attention croisée",
       "Défi : d'où viennent les valeurs ?",
       "La courbe ROC",
-      "Défi : une AUC de 0,5"
+      "Défi : une AUC de 0,5",
+      "Le compromis biais-variance",
+      "Défi : bon à l'entraînement, mauvais en test",
+      "Le boosting de gradient",
+      "Défi : boosting ou forêt ?",
+      "L'astuce du noyau",
+      "Défi : un point avec lui-même"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -254,7 +260,13 @@
       "Enregistrer avec ros2 bag",
       "Défi : sans le robot",
       "La fiabilité des messages ROS 2",
-      "Défi : aucun message reçu"
+      "Défi : aucun message reçu",
+      "Les paramètres de Denavit-Hartenberg",
+      "Défi : l'articulation qui tourne",
+      "PD et compensation de gravité",
+      "Défi : on oublie g(q)",
+      "L'asservissement visuel",
+      "Défi : l'erreur dans l'image"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -380,7 +392,12 @@
       "millis() plutôt que delay()",
       "Défi : LED et bouton",
       "Le pont redresseur",
-      "Défi : une crête de 12 V"
+      "Défi : une crête de 12 V",
+      "La résistance interne d'une pile",
+      "Défi : une pile qui débite",
+      "L'intégrateur à ampli-op",
+      "Défi : la pente de la rampe",
+      "Le produit gain-bande"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -507,7 +524,13 @@
       "Le niveau sonore en décibels",
       "Défi : cent fois plus intense",
       "La dilatation du temps",
-      "Défi : à 0,6 c"
+      "Défi : à 0,6 c",
+      "Le principe de Pascal",
+      "Défi : un piston dix fois plus grand",
+      "La troisième loi de Kepler",
+      "Défi : une orbite quatre fois plus grande",
+      "Le principe d'incertitude",
+      "Défi : mieux localiser l'électron"
     ],
     "informatique": [
       "Bits et octets",
@@ -635,7 +658,13 @@
       "La promesse en JavaScript",
       "Défi : tenue puis rompue ?",
       "L'empreinte cryptographique",
-      "Défi : un fichier de 1 Go"
+      "Défi : un fichier de 1 Go",
+      "Le parcours infixe",
+      "Défi : un arbre qui donne 1, 3, 5",
+      "La poignée de main TCP",
+      "Défi : le deuxième message",
+      "La boucle d'événements",
+      "Défi : setTimeout à 0"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -763,7 +792,13 @@
       "Les codes du transpondeur",
       "Défi : la radio est muette",
       "L'onde de choc normale",
-      "Défi : derrière le choc"
+      "Défi : derrière le choc",
+      "Le facteur P",
+      "Défi : le palonnier en montée",
+      "Les catégories d'avions et les g",
+      "Défi : une manœuvre à +5 g",
+      "Estimer la base des nuages",
+      "Défi : 80 °F et 58 °F"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -883,7 +918,8 @@
       "Des actions de robot plus rapides",
       "Défi : le démarrage à chaud",
       "Défi : des bactéries recycleuses",
-      "Un SLAM qui tient quand la caméra tourne"
+      "Un SLAM qui tient quand la caméra tourne",
+      "Calculer dans la mémoire, en analogique"
     ]
   },
   "liens": [
@@ -1004,6 +1040,7 @@
     "https://arxiv.org/abs/2612.39860",
     "https://arxiv.org/abs/2612.39884",
     "https://arxiv.org/abs/2612.40082",
-    "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+    "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+    "https://spectrum.ieee.org/analog-ai-chips"
   ]
 }

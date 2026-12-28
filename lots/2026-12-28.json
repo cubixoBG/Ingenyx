@@ -1,0 +1,876 @@
+[
+  {
+    "id": "2026-12-28-0311-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "biais-variance",
+    "title": "Le compromis biais-variance",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 5.4",
+    "kind": "lecture",
+    "body": "Un modèle trop simple se trompe toujours dans le même sens : c'est le biais (bias). Un modèle trop souple change beaucoup selon les données d'entraînement : c'est la variance. L'erreur de test additionne les deux, plus un bruit qu'aucun modèle ne supprime.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Erreur = Biais² + Variance + Bruit",
+      "legend": [
+        {
+          "symbol": "Biais",
+          "meaning": "écart moyen entre la prédiction et la vraie valeur"
+        },
+        {
+          "symbol": "Variance",
+          "meaning": "sensibilité du modèle au jeu d'entraînement"
+        },
+        {
+          "symbol": "Bruit",
+          "meaning": "part aléatoire des données, irréductible"
+        }
+      ]
+    },
+    "analogy": "Un archer qui vise toujours à côté a un biais ; un archer dont les flèches s'éparpillent a de la variance."
+  },
+  {
+    "id": "2026-12-28-0311-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "denavit-hartenberg",
+    "title": "Les paramètres de Denavit-Hartenberg",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 2",
+    "kind": "lecture",
+    "body": "La convention de Denavit-Hartenberg décrit le passage d'un segment du bras au suivant avec seulement quatre nombres. Trois sont fixés par la construction du bras ; le dernier est la variable de l'articulation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Aᵢ = Rot(z, θᵢ) · Trans(z, dᵢ) · Trans(x, aᵢ) · Rot(x, αᵢ)",
+      "legend": [
+        {
+          "symbol": "θᵢ",
+          "meaning": "angle autour de l'axe z"
+        },
+        {
+          "symbol": "dᵢ",
+          "meaning": "décalage le long de z"
+        },
+        {
+          "symbol": "aᵢ",
+          "meaning": "longueur du segment, le long de x"
+        },
+        {
+          "symbol": "αᵢ",
+          "meaning": "torsion entre deux axes z successifs"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistance-interne",
+    "title": "La résistance interne d'une pile",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une pile réelle se comporte comme une source idéale en série avec une petite résistance interne (internal resistance). Plus elle débite de courant, plus la tension à ses bornes baisse.",
+    "diagram": {
+      "type": "formule",
+      "expression": "U = E − r × I",
+      "legend": [
+        {
+          "symbol": "U",
+          "meaning": "tension aux bornes, en volts"
+        },
+        {
+          "symbol": "E",
+          "meaning": "tension à vide de la source"
+        },
+        {
+          "symbol": "r",
+          "meaning": "résistance interne, en ohms"
+        },
+        {
+          "symbol": "I",
+          "meaning": "courant débité, en ampères"
+        }
+      ]
+    },
+    "analogy": "Comme un tuyau d'arrivée un peu étroit : plus on tire d'eau, plus la pression chute au robinet."
+  },
+  {
+    "id": "2026-12-28-0311-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "principe-pascal",
+    "title": "Le principe de Pascal",
+    "source": "HyperPhysics (Georgia State University), Pascal's Principle",
+    "kind": "lecture",
+    "body": "Dans un liquide enfermé, une pression appliquée en un point se transmet partout. Une presse hydraulique en profite : une petite force sur un petit piston crée la même pression sous un grand piston, qui pousse donc plus fort.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F₁ / S₁ = F₂ / S₂",
+      "legend": [
+        {
+          "symbol": "F₁, S₁",
+          "meaning": "force et surface du petit piston"
+        },
+        {
+          "symbol": "F₂, S₂",
+          "meaning": "force et surface du grand piston"
+        }
+      ]
+    },
+    "analogy": "C'est le principe du cric hydraulique de garage : on pompe d'une main, la voiture se soulève."
+  },
+  {
+    "id": "2026-12-28-0311-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-infixe",
+    "title": "Le parcours infixe",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 12",
+    "kind": "lecture",
+    "body": "Parcourir un arbre binaire en ordre infixe (inorder), c'est visiter le sous-arbre gauche, puis le nœud, puis le sous-arbre droit, récursivement. Sur un arbre binaire de recherche, on obtient ainsi toutes les clés dans l'ordre croissant, en temps linéaire.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Trois ordres de parcours, chacun visite tous les nœuds une fois :",
+      "items": [
+        {
+          "label": "Préfixe : nœud, gauche, droite",
+          "value": 33
+        },
+        {
+          "label": "Infixe : gauche, nœud, droite",
+          "value": 33
+        },
+        {
+          "label": "Suffixe : gauche, droite, nœud",
+          "value": 33
+        }
+      ],
+      "caption": "Barres égales : chaque parcours coûte un passage par nœud"
+    }
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "facteur-p",
+    "title": "Le facteur P",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "lecture",
+    "body": "À forte incidence, par exemple en montée, la pale d'hélice qui descend attaque l'air sous un angle plus grand que celle qui monte. Elle tire donc plus. Sur une hélice qui tourne dans le sens horaire vu du poste, l'avion part en lacet vers la gauche : c'est le facteur P (P-factor).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Poussée de chaque côté du disque de l'hélice, à forte incidence :",
+      "items": [
+        {
+          "label": "Pale descendante (côté droit)",
+          "value": 70
+        },
+        {
+          "label": "Pale montante (côté gauche)",
+          "value": 45
+        }
+      ],
+      "caption": "Chiffres d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-28-0311-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "calcul-en-memoire",
+    "title": "Calculer dans la mémoire, en analogique",
+    "source": "IEEE Spectrum, « Power-Hungry Data Centers Welcome Analog Chips in 2027 » (https://spectrum.ieee.org/analog-ai-chips)",
+    "kind": "lecture",
+    "body": "Le calcul analogique se fait directement dans la mémoire : plus d'attente pendant que les données font la navette entre mémoire et puces de logique. Longtemps jugé trop peu précis pour les grands modèles de langage (LLM), il attire des fabricants comme Mythic, qui annonce sa puce Vanguard pour 2027.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Coût = calcul + transfert mémoire ↔ logique",
+      "legend": [
+        {
+          "symbol": "calcul",
+          "meaning": "les opérations elles-mêmes"
+        },
+        {
+          "symbol": "transfert",
+          "meaning": "le trajet des données entre mémoire et logique, coûteux en temps et en énergie"
+        },
+        {
+          "symbol": "goulot de von Neumann",
+          "meaning": "nom de ce coût, dû à la séparation mémoire / logique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "biais-variance",
+    "title": "Défi : bon à l'entraînement, mauvais en test",
+    "source": "Goodfellow, Bengio, Courville, Deep Learning, chap. 5.4",
+    "kind": "defi",
+    "question": "Un modèle très complexe a une erreur quasi nulle sur l'entraînement mais forte en test. Quel terme domine son erreur ?",
+    "choices": [
+      "Le biais",
+      "La variance",
+      "Le bruit",
+      "Aucun, l'erreur vient du test"
+    ],
+    "answer": 1,
+    "explanation": "Le modèle colle aux données d'entraînement et change beaucoup si elles changent : c'est une variance élevée, la signature du surapprentissage."
+  },
+  {
+    "id": "2026-12-28-0311-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "denavit-hartenberg",
+    "title": "Défi : l'articulation qui tourne",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 2",
+    "kind": "defi",
+    "question": "Dans la convention de Denavit-Hartenberg, quel paramètre varie quand une articulation rotoïde (revolute joint) bouge ?",
+    "choices": [
+      "aᵢ",
+      "αᵢ",
+      "dᵢ",
+      "θᵢ"
+    ],
+    "answer": 3,
+    "explanation": "Une articulation rotoïde tourne autour de son axe z : c'est θᵢ qui change. Pour une articulation prismatique, ce serait dᵢ."
+  },
+  {
+    "id": "2026-12-28-0311-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "resistance-interne",
+    "title": "Défi : une pile qui débite",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Une pile a une tension à vide de 9 V et une résistance interne de 2 Ω. Elle débite 0,5 A. Quelle tension mesure-t-on à ses bornes ?",
+    "choices": [
+      "9 V",
+      "8 V",
+      "7 V",
+      "4,5 V"
+    ],
+    "answer": 1,
+    "explanation": "U = E − r × I = 9 − 2 × 0,5 = 8 V. Le volt manquant est perdu dans la résistance interne."
+  },
+  {
+    "id": "2026-12-28-0311-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "principe-pascal",
+    "title": "Défi : un piston dix fois plus grand",
+    "source": "HyperPhysics (Georgia State University), Pascal's Principle",
+    "kind": "defi",
+    "question": "Dans une presse hydraulique, le grand piston a une surface 10 fois plus grande que le petit. On pousse le petit avec 50 N. Quelle force exerce le grand ?",
+    "choices": [
+      "5 N",
+      "50 N",
+      "500 N",
+      "5 000 N"
+    ],
+    "answer": 2,
+    "explanation": "La pression est la même des deux côtés : F₂ = F₁ × S₂ / S₁ = 50 × 10 = 500 N. En échange, le grand piston se déplace 10 fois moins."
+  },
+  {
+    "id": "2026-12-28-0311-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "parcours-infixe",
+    "title": "Défi : un arbre qui donne 1, 3, 5",
+    "source": "Cormen et al., Introduction to Algorithms, chap. 12",
+    "kind": "defi",
+    "question": "Un arbre binaire de recherche contient les clés 5, 3 et 1. Dans quel ordre le parcours infixe les affiche-t-il ?",
+    "choices": [
+      "5, 3, 1",
+      "1, 3, 5",
+      "3, 1, 5",
+      "Cela dépend de l'ordre d'insertion"
+    ],
+    "answer": 1,
+    "explanation": "Dans un arbre binaire de recherche, tout ce qui est à gauche est plus petit et tout ce qui est à droite plus grand : le parcours infixe sort toujours les clés triées, quelle que soit la forme de l'arbre."
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "facteur-p",
+    "title": "Défi : le palonnier en montée",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "defi",
+    "question": "En montée à forte incidence, avec une hélice qui tourne dans le sens horaire vu du poste, de quel côté le facteur P pousse-t-il le nez ?",
+    "choices": [
+      "À droite",
+      "À gauche",
+      "Vers le haut",
+      "Il n'a aucun effet en montée"
+    ],
+    "answer": 1,
+    "explanation": "La pale descendante, à droite, a plus d'incidence et tire plus que la pale montante : le nez part à gauche, et le pilote corrige au palonnier droit."
+  },
+  {
+    "id": "2026-12-28-0311-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "boosting-gradient",
+    "title": "Le boosting de gradient",
+    "source": "Documentation scikit-learn, Gradient Boosting",
+    "kind": "lecture",
+    "body": "Le boosting de gradient (gradient boosting) ajoute de petits arbres l'un après l'autre. Chaque nouvel arbre est ajusté sur le gradient négatif de la perte du modèle déjà construit, c'est-à-dire sur ce qu'il reste à corriger. Un taux d'apprentissage (learning rate) réduit la part de chaque arbre.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Fₘ(x) = Fₘ₋₁(x) + ν · hₘ(x)",
+      "legend": [
+        {
+          "symbol": "Fₘ",
+          "meaning": "modèle après m arbres"
+        },
+        {
+          "symbol": "hₘ",
+          "meaning": "nouvel arbre, ajusté sur le gradient négatif de la perte"
+        },
+        {
+          "symbol": "ν",
+          "meaning": "taux d'apprentissage (learning_rate dans scikit-learn)"
+        }
+      ]
+    },
+    "analogy": "Comme un peintre qui retouche son tableau par petites touches, chacune corrigeant ce qui cloche encore."
+  },
+  {
+    "id": "2026-12-28-0311-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "pd-gravite",
+    "title": "PD et compensation de gravité",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 8",
+    "kind": "lecture",
+    "body": "Pour amener un bras à une pose fixe, on peut combiner un correcteur PD sur chaque articulation et un terme qui compense exactement le poids du bras. Sans ce terme, la gravité laisse une erreur que le PD seul ne rattrape pas.",
+    "diagram": {
+      "type": "formule",
+      "expression": "τ = Kp·(q_d − q) − Kd·q̇ + g(q)",
+      "legend": [
+        {
+          "symbol": "τ",
+          "meaning": "couples envoyés aux moteurs"
+        },
+        {
+          "symbol": "q_d − q",
+          "meaning": "erreur de position des articulations"
+        },
+        {
+          "symbol": "Kd·q̇",
+          "meaning": "amortissement par la vitesse"
+        },
+        {
+          "symbol": "g(q)",
+          "meaning": "couples dus à la gravité dans la pose q"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "integrateur",
+    "title": "L'intégrateur à ampli-op",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "lecture",
+    "body": "Remplacez la résistance de contre-réaction d'un montage inverseur par un condensateur : vous obtenez un intégrateur (integrator). La sortie accumule l'entrée au fil du temps ; une entrée constante donne une rampe.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Vs = −(1 / RC) ∫ Ve dt",
+      "legend": [
+        {
+          "symbol": "Vs",
+          "meaning": "tension de sortie"
+        },
+        {
+          "symbol": "Ve",
+          "meaning": "tension d'entrée"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance d'entrée"
+        },
+        {
+          "symbol": "C",
+          "meaning": "condensateur de contre-réaction"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-physique-3",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "troisieme-loi-kepler",
+    "title": "La troisième loi de Kepler",
+    "source": "HyperPhysics (Georgia State University), Kepler's Laws",
+    "kind": "lecture",
+    "body": "Plus une planète ou un satellite orbite loin, plus son tour est long. Kepler a trouvé la règle : le carré de la période est proportionnel au cube du demi-grand axe de l'orbite. Newton l'a ensuite expliquée par la gravitation.",
+    "diagram": {
+      "type": "formule",
+      "expression": "T² ∝ a³",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "période de révolution"
+        },
+        {
+          "symbol": "a",
+          "meaning": "demi-grand axe de l'orbite (le rayon, pour un cercle)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "poignee-main-tcp",
+    "title": "La poignée de main TCP",
+    "source": "MDN Web Docs, TCP handshake",
+    "kind": "lecture",
+    "body": "Avant d'échanger des données, deux machines ouvrent une connexion TCP en trois messages : le client envoie SYN, le serveur répond SYN-ACK, le client confirme par ACK. C'est la poignée de main en trois temps (three-way handshake).",
+    "diagram": {
+      "type": "barres",
+      "intro": "Les trois étapes, dans l'ordre :",
+      "items": [
+        {
+          "label": "1. SYN : client → serveur",
+          "value": 33
+        },
+        {
+          "label": "2. SYN-ACK : serveur → client",
+          "value": 66
+        },
+        {
+          "label": "3. ACK : client → serveur",
+          "value": 100
+        }
+      ],
+      "caption": "Barres : progression de l'ouverture de la connexion, pas une mesure"
+    },
+    "analogy": "Comme au téléphone : « Allô ? » — « Oui, je t'entends, et toi ? » — « Je t'entends aussi. »"
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "categories-facteur-charge",
+    "title": "Les catégories d'avions et les g",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "lecture",
+    "body": "Chaque avion léger est certifié pour un facteur de charge limite. Un avion de catégorie normale encaisse +3,8 g, un avion utilitaire +4,4 g et un avion acrobatique +6,0 g. Au-delà, la structure risque une déformation permanente.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Facteur de charge limite positif par catégorie :",
+      "items": [
+        {
+          "label": "Normale : +3,8 g",
+          "value": 38
+        },
+        {
+          "label": "Utilitaire : +4,4 g",
+          "value": 44
+        },
+        {
+          "label": "Acrobatique : +6,0 g",
+          "value": 60
+        }
+      ],
+      "caption": "Barres proportionnelles au facteur de charge"
+    }
+  },
+  {
+    "id": "2026-12-28-0311-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "boosting-gradient",
+    "title": "Défi : boosting ou forêt ?",
+    "source": "Documentation scikit-learn, Gradient Boosting",
+    "kind": "defi",
+    "question": "Qu'est-ce qui distingue le boosting de gradient d'une forêt aléatoire ?",
+    "choices": [
+      "Ses arbres sont construits les uns après les autres, chacun corrigeant les précédents",
+      "Ses arbres sont indépendants et on fait la moyenne de leurs votes",
+      "Il n'utilise qu'un seul arbre très profond",
+      "Il n'a pas besoin de données étiquetées"
+    ],
+    "answer": 0,
+    "explanation": "La forêt aléatoire entraîne ses arbres indépendamment puis les moyenne. Le boosting les construit en série : chaque arbre vise l'erreur laissée par les précédents."
+  },
+  {
+    "id": "2026-12-28-0311-robotique-4",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "pd-gravite",
+    "title": "Défi : on oublie g(q)",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 8",
+    "kind": "defi",
+    "question": "On retire le terme g(q) d'un correcteur PD qui maintient un bras à l'horizontale. Que se passe-t-il ?",
+    "choices": [
+      "Rien, le PD compense tout seul",
+      "Le bras se stabilise un peu en dessous de la pose voulue",
+      "Le bras oscille sans fin",
+      "Le bras monte au-dessus de la pose voulue"
+    ],
+    "answer": 1,
+    "explanation": "À l'arrêt, seul le terme Kp·erreur peut tenir le poids : il faut donc une erreur non nulle. Le bras s'affaisse jusqu'à ce que Kp·erreur égale le couple de gravité."
+  },
+  {
+    "id": "2026-12-28-0311-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "integrateur",
+    "title": "Défi : la pente de la rampe",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "defi",
+    "question": "Un intégrateur a R = 10 kΩ et C = 1 µF. On applique 1 V constant à l'entrée. À quelle vitesse varie la sortie ?",
+    "choices": [
+      "−1 V/s",
+      "−100 V/s",
+      "−10 000 V/s",
+      "Elle ne varie pas"
+    ],
+    "answer": 1,
+    "explanation": "RC = 10 000 × 0,000001 = 0,01 s. La pente vaut −Ve / RC = −1 / 0,01 = −100 V/s, jusqu'à ce que la sortie sature à l'alimentation."
+  },
+  {
+    "id": "2026-12-28-0311-physique-4",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "troisieme-loi-kepler",
+    "title": "Défi : une orbite quatre fois plus grande",
+    "source": "HyperPhysics (Georgia State University), Kepler's Laws",
+    "kind": "defi",
+    "question": "Un satellite passe sur une orbite circulaire de rayon 4 fois plus grand autour de la même planète. Que devient sa période ?",
+    "choices": [
+      "Multipliée par 4",
+      "Multipliée par 8",
+      "Multipliée par 16",
+      "Multipliée par 64"
+    ],
+    "answer": 1,
+    "explanation": "T² ∝ a³ : a × 4 donne a³ × 64, donc T² × 64 et T × √64 = 8."
+  },
+  {
+    "id": "2026-12-28-0311-informatique-4",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "poignee-main-tcp",
+    "title": "Défi : le deuxième message",
+    "source": "MDN Web Docs, TCP handshake",
+    "kind": "defi",
+    "question": "Pendant l'ouverture d'une connexion TCP, que renvoie le serveur après avoir reçu le SYN du client ?",
+    "choices": [
+      "FIN",
+      "ACK seul",
+      "SYN-ACK",
+      "Directement la page demandée"
+    ],
+    "answer": 2,
+    "explanation": "Le serveur accuse réception du SYN du client (ACK) et envoie son propre SYN, dans un seul message SYN-ACK. Le client termine par un ACK."
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "categories-facteur-charge",
+    "title": "Défi : une manœuvre à +5 g",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "kind": "defi",
+    "question": "Une manœuvre fait monter le facteur de charge à +5 g. Pour quelle catégorie d'avion reste-t-on sous la limite ?",
+    "choices": [
+      "Normale",
+      "Utilitaire",
+      "Acrobatique",
+      "Aucune des trois"
+    ],
+    "answer": 2,
+    "explanation": "+5 g dépasse les limites des catégories normale (+3,8 g) et utilitaire (+4,4 g). Seule la catégorie acrobatique (+6,0 g) l'accepte."
+  },
+  {
+    "id": "2026-12-28-0311-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "astuce-noyau",
+    "title": "L'astuce du noyau",
+    "source": "Documentation scikit-learn, Support Vector Machines",
+    "kind": "lecture",
+    "body": "Une SVM n'a besoin que de produits scalaires entre exemples. L'astuce du noyau (kernel trick) les remplace par une fonction K qui calcule ce produit comme si les données étaient projetées dans un espace plus grand, sans jamais faire la projection. Une frontière droite là-bas devient courbe ici.",
+    "diagram": {
+      "type": "formule",
+      "expression": "K(x, x′) = exp(−γ ‖x − x′‖²)",
+      "legend": [
+        {
+          "symbol": "K",
+          "meaning": "noyau RBF : similarité entre deux exemples"
+        },
+        {
+          "symbol": "x, x′",
+          "meaning": "deux exemples"
+        },
+        {
+          "symbol": "‖x − x′‖",
+          "meaning": "distance entre eux"
+        },
+        {
+          "symbol": "γ",
+          "meaning": "gamma : portée de l'influence d'un exemple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "asservissement-visuel",
+    "title": "L'asservissement visuel",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 10",
+    "kind": "lecture",
+    "body": "L'asservissement visuel (visual servoing) commande le robot à partir de ce que voit la caméra : l'erreur est l'écart entre des points repérés dans l'image et leur position voulue. La matrice d'interaction relie la vitesse de la caméra au déplacement de ces points.",
+    "diagram": {
+      "type": "formule",
+      "expression": "v = −λ · L⁺ · e",
+      "legend": [
+        {
+          "symbol": "v",
+          "meaning": "vitesse commandée de la caméra"
+        },
+        {
+          "symbol": "e",
+          "meaning": "erreur dans l'image : s − s*"
+        },
+        {
+          "symbol": "L⁺",
+          "meaning": "pseudo-inverse de la matrice d'interaction"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "gain positif"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-electronique-5",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "produit-gain-bande",
+    "title": "Le produit gain-bande",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "lecture",
+    "body": "Le gain d'un ampli-op chute quand la fréquence monte. Pour un ampli-op compensé, le gain multiplié par la bande passante reste à peu près constant : c'est le produit gain-bande (gain-bandwidth product). Plus on demande de gain, moins on garde de bande.",
+    "diagram": {
+      "type": "formule",
+      "expression": "G × f_c ≈ GBW",
+      "legend": [
+        {
+          "symbol": "G",
+          "meaning": "gain du montage"
+        },
+        {
+          "symbol": "f_c",
+          "meaning": "fréquence de coupure du montage"
+        },
+        {
+          "symbol": "GBW",
+          "meaning": "produit gain-bande, donné par la fiche technique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-physique-5",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "incertitude-heisenberg",
+    "title": "Le principe d'incertitude",
+    "source": "HyperPhysics (Georgia State University), Uncertainty Principle",
+    "kind": "lecture",
+    "body": "On ne peut pas connaître à la fois la position et la quantité de mouvement d'une particule avec une précision parfaite. Ce n'est pas un défaut des instruments : le produit des deux incertitudes a une limite basse fixée par la constante de Planck.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Δx · Δp ≥ ħ / 2",
+      "legend": [
+        {
+          "symbol": "Δx",
+          "meaning": "incertitude sur la position"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "incertitude sur la quantité de mouvement"
+        },
+        {
+          "symbol": "ħ",
+          "meaning": "constante de Planck réduite, h / 2π"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-informatique-5",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "boucle-evenements",
+    "title": "La boucle d'événements",
+    "source": "MDN Web Docs, JavaScript execution model",
+    "kind": "lecture",
+    "body": "JavaScript n'exécute qu'une seule chose à la fois. Les tâches à faire plus tard (un minuteur, un clic) attendent dans une file. La boucle d'événements (event loop) n'en prend une que lorsque le code en cours est entièrement terminé.",
+    "diagram": {
+      "type": "barres",
+      "intro": "La boucle vide d'abord la pile, puis prend la tâche suivante :",
+      "items": [
+        {
+          "label": "Code en cours (pile d'appels)",
+          "value": 100
+        },
+        {
+          "label": "File des tâches en attente",
+          "value": 40
+        }
+      ],
+      "caption": "Hauteurs d'illustration"
+    }
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "base-nuages",
+    "title": "Estimer la base des nuages",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 12",
+    "kind": "lecture",
+    "body": "En montant, l'air se refroidit et rattrape son point de rosée (dew point) : la vapeur se condense, le nuage commence. On estime la base des cumulus à partir de l'écart entre température et point de rosée au sol.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Base (ft) ≈ (T − Td) / 4,4 × 1 000",
+      "legend": [
+        {
+          "symbol": "T",
+          "meaning": "température au sol, en °F"
+        },
+        {
+          "symbol": "Td",
+          "meaning": "point de rosée au sol, en °F"
+        },
+        {
+          "symbol": "T − Td",
+          "meaning": "écart, qui fixe la hauteur de condensation"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-0311-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "astuce-noyau",
+    "title": "Défi : un point avec lui-même",
+    "source": "Documentation scikit-learn, Support Vector Machines",
+    "kind": "defi",
+    "question": "Avec le noyau RBF K(x, x′) = exp(−γ ‖x − x′‖²), que vaut K(x, x) ?",
+    "choices": [
+      "0",
+      "1",
+      "γ",
+      "Il tend vers l'infini"
+    ],
+    "answer": 1,
+    "explanation": "La distance d'un point à lui-même est nulle, donc K = exp(0) = 1 : c'est la similarité maximale. Plus deux points s'éloignent, plus K tend vers 0."
+  },
+  {
+    "id": "2026-12-28-0311-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "asservissement-visuel",
+    "title": "Défi : l'erreur dans l'image",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 10",
+    "kind": "defi",
+    "question": "Avec la commande v = −λ · L⁺ · e et un modèle parfait, comment l'erreur e évolue-t-elle ?",
+    "choices": [
+      "Elle décroît de façon exponentielle",
+      "Elle reste constante",
+      "Elle oscille autour de zéro",
+      "Elle croît jusqu'à saturation"
+    ],
+    "answer": 0,
+    "explanation": "Cette loi impose ė = −λ·e : l'erreur diminue exponentiellement vers zéro, d'autant plus vite que λ est grand."
+  },
+  {
+    "id": "2026-12-28-0311-electronique-6",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "produit-gain-bande",
+    "title": "Défi : un gain de 10",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 4",
+    "kind": "defi",
+    "question": "Un ampli-op a un produit gain-bande de 1 MHz. On le monte en non inverseur avec un gain de 10. Quelle bande passante environ ?",
+    "choices": [
+      "10 MHz",
+      "1 MHz",
+      "100 kHz",
+      "10 kHz"
+    ],
+    "answer": 2,
+    "explanation": "f_c ≈ GBW / G = 1 MHz / 10 = 100 kHz. Avec un gain de 100, il ne resterait qu'environ 10 kHz."
+  },
+  {
+    "id": "2026-12-28-0311-physique-6",
+    "theme": "physique",
+    "level": "avance",
+    "notion": "incertitude-heisenberg",
+    "title": "Défi : mieux localiser l'électron",
+    "source": "HyperPhysics (Georgia State University), Uncertainty Principle",
+    "kind": "defi",
+    "question": "On divise par 10 l'incertitude sur la position d'un électron. Que devient l'incertitude minimale sur sa quantité de mouvement ?",
+    "choices": [
+      "Elle est divisée par 10",
+      "Elle ne change pas",
+      "Elle est multipliée par 10",
+      "Elle devient nulle"
+    ],
+    "answer": 2,
+    "explanation": "Le produit Δx · Δp ne peut pas descendre sous ħ / 2. Si Δx est divisé par 10, la valeur minimale de Δp est multipliée par 10."
+  },
+  {
+    "id": "2026-12-28-0311-informatique-6",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "boucle-evenements",
+    "title": "Défi : setTimeout à 0",
+    "source": "MDN Web Docs, JavaScript execution model",
+    "kind": "defi",
+    "question": "Qu'affiche ce code ? setTimeout(() => console.log('A'), 0); console.log('B');",
+    "choices": [
+      "A puis B",
+      "B puis A",
+      "Seulement B",
+      "A et B dans un ordre au hasard"
+    ],
+    "answer": 1,
+    "explanation": "Même avec un délai de 0, le rappel de setTimeout part dans la file des tâches. Il ne s'exécute qu'après la fin du code en cours, qui affiche B d'abord."
+  },
+  {
+    "id": "2026-12-28-0311-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "base-nuages",
+    "title": "Défi : 80 °F et 58 °F",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 12",
+    "kind": "defi",
+    "question": "Au sol, il fait 80 °F et le point de rosée est de 58 °F. À quelle hauteur environ se trouve la base des cumulus ?",
+    "choices": [
+      "2 200 ft",
+      "4 400 ft",
+      "5 000 ft",
+      "8 000 ft"
+    ],
+    "answer": 2,
+    "explanation": "L'écart vaut 80 − 58 = 22 °F. 22 / 4,4 = 5, soit environ 5 000 ft au-dessus du sol."
+  }
+]
