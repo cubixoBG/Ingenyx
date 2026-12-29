@@ -30,9 +30,10 @@ export function Neige() {
   useEffect(() => {
     if (calme) return;
     let fini = false;
+    // isInteraction: false : sinon, sur le web, la liste attend la fin des animations pour dessiner les cartes suivantes.
     const tomber = (f: (typeof flocons)[number], de: number) => {
       f.chute.setValue(de);
-      Animated.timing(f.chute, { toValue: 1, duration: f.duree * (1 - de), easing: Easing.linear, useNativeDriver: true }).start(({ finished }) => {
+      Animated.timing(f.chute, { toValue: 1, duration: f.duree * (1 - de), easing: Easing.linear, useNativeDriver: true, isInteraction: false }).start(({ finished }) => {
         if (finished && !fini) tomber(f, 0);
       });
     };
@@ -96,8 +97,8 @@ export function Guirlande({ top }: { top: number }) {
     if (calme) return;
     const a = Animated.loop(
       Animated.sequence([
-        Animated.timing(lueur, { toValue: 0.25, duration: 900, useNativeDriver: true }),
-        Animated.timing(lueur, { toValue: 1, duration: 900, useNativeDriver: true }),
+        Animated.timing(lueur, { toValue: 0.25, duration: 900, useNativeDriver: true, isInteraction: false }),
+        Animated.timing(lueur, { toValue: 1, duration: 900, useNativeDriver: true, isInteraction: false }),
       ]),
     );
     a.start();
