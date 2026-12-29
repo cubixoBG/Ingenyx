@@ -1,5 +1,183 @@
 [
   {
+    "id": "info-ouvrir-site",
+    "kind": "lecture",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "requete-web",
+    "title": "Ce qui se passe quand tu ouvres un site",
+    "body": "Tu tapes une adresse et la page s'affiche presque aussitôt. Entre les deux, ton navigateur a demandé à un annuaire mondial, le DNS (Domain Name System), où se trouve le site, puis il a ouvert une connexion avec ce serveur et lui a réclamé la page. Il ne reçoit pas une image toute faite, mais du texte (HTML) qu'il transforme lui-même en page.",
+    "diagram": {
+      "type": "etapes",
+      "steps": [
+        "Demander l'adresse IP au DNS",
+        "Se connecter au serveur",
+        "Envoyer la requête HTTP",
+        "Recevoir le HTML",
+        "Construire et afficher la page"
+      ]
+    },
+    "exemple": "Quand le DNS tombe en panne, les sites tournent encore, mais ton navigateur ne sait plus où les trouver.",
+    "source": "MDN Web Docs"
+  },
+  {
+    "id": "info-ouvrir-site-ordre",
+    "kind": "ordre",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "requete-web",
+    "title": "Remonte le fil d'une page web",
+    "contexte": "Tu tapes l'adresse d'un site jamais visité. Ton navigateur ne connaît que son nom, alors que les machines se joignent par une adresse IP.",
+    "question": "Dans quel ordre les choses se passent-elles ?",
+    "steps": [
+      "Le DNS donne l'adresse IP du site",
+      "Le navigateur se connecte au serveur",
+      "Il envoie une requête HTTP",
+      "Le serveur renvoie le HTML",
+      "La page est affichée"
+    ],
+    "explanation": "Impossible de se connecter sans adresse, ni de demander la page sans connexion : chaque étape a besoin de la précédente.",
+    "source": "MDN Web Docs"
+  },
+  {
+    "id": "ia-supervise",
+    "kind": "lecture",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "supervise-non-supervise",
+    "title": "Apprendre avec ou sans corrigé",
+    "body": "Une machine peut apprendre de deux grandes façons. Avec un corrigé : on lui montre des milliers d'exemples avec la bonne réponse, et elle apprend à la retrouver. C'est l'apprentissage supervisé (supervised learning). Sans corrigé : elle cherche seule des ressemblances dans les données. C'est l'apprentissage non supervisé (unsupervised learning).",
+    "diagram": {
+      "type": "comparaison",
+      "columns": [
+        {
+          "title": "Supervisé",
+          "points": [
+            "Exemples avec réponse",
+            "Prédit une réponse",
+            "Ex. : spam ou pas spam"
+          ]
+        },
+        {
+          "title": "Non supervisé",
+          "points": [
+            "Données sans réponse",
+            "Trouve des groupes",
+            "Ex. : profils de clients"
+          ]
+        }
+      ]
+    },
+    "exemple": "Quand tu signales un mail comme spam, tu ajoutes une ligne au corrigé.",
+    "source": "Documentation scikit-learn"
+  },
+  {
+    "id": "ia-supervise-tri",
+    "kind": "tri",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "supervise-non-supervise",
+    "title": "Avec ou sans corrigé ?",
+    "contexte": "En supervisé, chaque exemple d'entraînement est fourni avec sa bonne réponse. En non supervisé, la machine cherche une structure sans qu'on lui dise quoi trouver.",
+    "question": "Range chaque projet.",
+    "categories": [
+      "Supervisé",
+      "Non supervisé"
+    ],
+    "items": [
+      {
+        "label": "Prédire le prix d'une maison à partir de ventes passées",
+        "categorie": 0,
+        "pourquoi": "Le prix de vente de chaque maison sert de corrigé."
+      },
+      {
+        "label": "Regrouper des clients aux habitudes proches",
+        "categorie": 1,
+        "pourquoi": "Personne n'a défini les groupes à l'avance : c'est du regroupement (clustering)."
+      },
+      {
+        "label": "Reconnaître un chiffre écrit à la main, avec des images étiquetées",
+        "categorie": 0,
+        "pourquoi": "L'étiquette de chaque image est la bonne réponse."
+      },
+      {
+        "label": "Regrouper des articles de presse par ressemblance, sans étiquette",
+        "categorie": 1,
+        "pourquoi": "Les groupes sortent des données, pas d'un corrigé."
+      }
+    ],
+    "explanation": "La question à se poser : est-ce que je possède déjà les bonnes réponses pour mes exemples ?",
+    "source": "Documentation scikit-learn"
+  },
+  {
+    "id": "aero-decrochage",
+    "kind": "lecture",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "decrochage",
+    "title": "Un avion peut décrocher à toute vitesse",
+    "body": "On imagine qu'un avion décroche (stall) parce qu'il va trop lentement. La vraie cause est l'angle entre l'aile et l'air qui arrive : l'angle d'attaque (angle of attack). Quand il devient trop grand, l'air ne suit plus le dessus de l'aile, il s'en détache, et la portance chute. Cela peut arriver à n'importe quelle vitesse.",
+    "diagram": {
+      "type": "etapes",
+      "steps": [
+        "Le nez se cabre trop",
+        "L'air se détache du dessus de l'aile",
+        "La portance chute",
+        "Le pilote baisse le nez : l'air recolle"
+      ]
+    },
+    "exemple": "C'est pourquoi on apprend aux pilotes à d'abord réduire l'angle d'attaque, même près du sol.",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5"
+  },
+  {
+    "id": "aero-decrochage-curseur",
+    "kind": "curseur",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "decrochage",
+    "title": "À quel angle l'aile décroche ?",
+    "contexte": "Plus on incline l'aile face à l'air, plus elle porte… jusqu'à un angle critique où l'air se détache d'un coup. Imagine ta main tendue par la fenêtre d'une voiture.",
+    "question": "Règle l'angle d'attaque critique typique d'une aile.",
+    "min": 0,
+    "max": 60,
+    "step": 1,
+    "unit": "°",
+    "answer": 18,
+    "tolerance": 4,
+    "explanation": "Il se situe en général entre 16 et 20° selon l'avion. C'est peu : visuellement, l'aile paraît à peine cabrée.",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5"
+  },
+  {
+    "id": "elec-composants-paires",
+    "kind": "paires",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "composants-de-base",
+    "title": "Qui fait quoi sur la carte ?",
+    "contexte": "Ouvre une télécommande ou un chargeur : tu retrouves presque toujours les mêmes petites pièces. Chacune a un rôle simple.",
+    "question": "Associe chaque composant à son rôle.",
+    "pairs": [
+      {
+        "terme": "Résistance",
+        "definition": "Limite le courant"
+      },
+      {
+        "terme": "Condensateur",
+        "definition": "Stocke un peu d'énergie et la rend vite"
+      },
+      {
+        "terme": "Diode",
+        "definition": "Laisse passer le courant dans un seul sens"
+      },
+      {
+        "terme": "Transistor",
+        "definition": "Interrupteur commandé par un signal"
+      }
+    ],
+    "explanation": "Avec ces quatre briques, on fabrique aussi bien une alimentation qu'un amplificateur. Un processeur, lui, contient des milliards de transistors.",
+    "source": "All About Circuits"
+  },
+  {
     "id": "ia-llm-mot-suivant",
     "kind": "lecture",
     "theme": "ia",

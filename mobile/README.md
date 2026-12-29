@@ -23,7 +23,7 @@ npm run typecheck   # TypeScript
 
 | Dossier | Contenu |
 |---|---|
-| `src/cards/schema.ts` | format d'une carte (Zod) : `lecture` ou `defi` |
+| `src/cards/schema.ts` | format d'une carte (Zod) : `lecture`, ou un mini-jeu (`defi`, `tri`, `ordre`, `curseur`, `paires`) |
 | `src/cards/starter.json` | cartes de départ, validées au chargement |
 | `src/feed/loop.ts` | logique du flux en boucle |
 | `src/feed/themes.ts`, `themePrefs.ts` | choix des thèmes du flux et sa mémorisation |

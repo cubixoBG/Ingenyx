@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
-import { useEffect, useMemo, useState } from 'react';
-import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AppState, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { verifierMiseAJour, type MiseAJour } from './src/appUpdate';
 import { loadCards } from './src/cards/loadCards';
@@ -8,19 +8,28 @@ import { lotsEnCache, synchroniserLots } from './src/cards/remoteLots';
 import type { Theme } from './src/cards/schema';
 import starter from './src/cards/starter.json';
 import { Feed } from './src/components/Feed';
+import { FinDuFlux } from './src/components/FinDuFlux';
 import { Guirlande, Neige, periodeDesFetes } from './src/components/Noel';
 import { ThemePicker } from './src/components/ThemePicker';
 import { UpdateScreen } from './src/components/UpdateScreen';
 import { TopBar } from './src/components/TopBar';
 import { loadThemes, saveThemes } from './src/feed/themePrefs';
 import { ALL_THEMES, filterByThemes, toggleTheme } from './src/feed/themes';
+import { cartesDeLOnglet, enregistrerVues, lireVues, marquer, type Onglet } from './src/feed/vues';
 import { colors } from './src/theme';
 
 function Home() {
   const insets = useSafeAreaInsets();
   const fetes = periodeDesFetes(new Date());
   const [lots, setLots] = useState<unknown[]>([]);
+  const [pret, setPret] = useState(false); // cartes et cartes vues lues sur le téléphone
+  const [onglet, setOnglet] = useState<Onglet>('pour-toi');
+  // `vuesRef` suit chaque swipe ; `vues` n'est rafraîchi qu'en changeant d'onglet, de thèmes ou de lots,
+  // pour qu'une carte ne disparaisse pas du flux pendant qu'on le parcourt.
+  const vuesRef = useRef<string[]>([]);
+  const [vues, setVues] = useState<string[]>([]);
   const [alerte, setAlerte] = useState<string | null>(null);
+  const derniereAlerte = useRef<string | null>(null);
   const [maj, setMaj] = useState<MiseAJour | null>(null);
   const [majVue, setMajVue] = useState(false); // bandeau fermé avec « Plus tard »
   const [pageMaj, setPageMaj] = useState(false);
@@ -29,12 +38,30 @@ function Home() {
   if (__DEV__ && rejected.length) console.warn('Cartes rejetées :', rejected);
 
   useEffect(() => {
-    lotsEnCache().then(setLots);
-    verifierMiseAJour().then((v) => setMaj(v.maj));
-    synchroniserLots().then(async ({ change, alerte }) => {
-      setAlerte(alerte);
-      if (change) setLots(await lotsEnCache());
+    const lecture = Promise.all([lotsEnCache(), lireVues()]).then(([l, v]) => {
+      vuesRef.current = v;
+      setVues(v);
+      setLots(l);
+      setPret(true);
     });
+    verifierMiseAJour().then((v) => setMaj(v.maj));
+    const synchroniser = async () => {
+      const { change, alerte } = await synchroniserLots();
+      // Une alerte déjà fermée ne revient pas à chaque retour dans l'appli.
+      if (alerte !== derniereAlerte.current) setAlerte(alerte);
+      derniereAlerte.current = alerte;
+      if (!change) return;
+      await lecture;
+      const nouveaux = await lotsEnCache();
+      setVues(vuesRef.current);
+      setLots(nouveaux);
+    };
+    synchroniser();
+    // Android garde l'appli en mémoire : sans ça, elle ne verrait pas les nouveaux lots avant un redémarrage complet.
+    const abonnement = AppState.addEventListener('change', (etat) => {
+      if (etat === 'active') synchroniser();
+    });
+    return () => abonnement.remove();
   }, []);
 
   const [selected, setSelected] = useState<Theme[]>(ALL_THEMES);
@@ -47,10 +74,21 @@ function Home() {
   const onToggle = (theme: Theme) => {
     const next = toggleTheme(selected, theme);
     setSelected(next);
+    setVues(vuesRef.current);
     saveThemes(next);
   };
 
-  const visible = useMemo(() => filterByThemes(cards, selected), [cards, selected]);
+  const changerOnglet = (o: Onglet) => {
+    setVues(vuesRef.current);
+    setOnglet(o);
+  };
+
+  const onVue = useCallback((id: string) => {
+    vuesRef.current = marquer(vuesRef.current, id);
+    enregistrerVues(vuesRef.current);
+  }, []);
+
+  const visible = useMemo(() => cartesDeLOnglet(filterByThemes(cards, selected), vues, onglet), [cards, selected, vues, onglet]);
   const counts = useMemo(
     () => Object.fromEntries(ALL_THEMES.map((t) => [t, cards.filter((c) => c.theme === t).length])) as Record<Theme, number>,
     [cards],
@@ -59,9 +97,18 @@ function Home() {
   return (
     <View style={[styles.root, Platform.OS === 'web' && styles.web]}>
       {/* La clé remonte le flux quand la sélection ou les cartes changent, pour repartir de la première carte. */}
-      <Feed key={`${selected.join(',')}-${visible.length}`} cards={visible} topInset={insets.top} />
+      {pret && (
+        <Feed
+          key={`${onglet}-${selected.join(',')}-${visible.length}-${visible[0]?.id}`}
+          cards={visible}
+          topInset={insets.top}
+          boucle={onglet === 'reviser'}
+          fin={<FinDuFlux onglet={onglet} aReviser={visible.length > 0 || vues.length > 0} onChanger={changerOnglet} />}
+          onVue={onVue}
+        />
+      )}
       {fetes && <Neige />}
-      <TopBar fetes={fetes} topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
+      <TopBar onglet={onglet} onOnglet={changerOnglet} fetes={fetes} topInset={insets.top} themeCount={selected.length} totalThemes={ALL_THEMES.length} onOpenThemes={() => setPickerOpen(true)} onOpenUpdates={() => setPageMaj(true)} updateAvailable={!!maj} />
       {fetes && <Guirlande top={insets.top + 50} />}
       <View pointerEvents="box-none" style={[styles.bandeaux, { top: insets.top + (fetes ? 76 : 56) }]}>
         {maj && !majVue && (

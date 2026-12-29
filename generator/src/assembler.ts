@@ -2,7 +2,7 @@
 // Usage : tsx generator/src/assembler.ts <dossier-lots> <dossier-brut>
 // <dossier-brut> contient <thème>.json (un par thème écrit) et articles.json (sortie de articles.ts).
 import path from 'node:path';
-import type { Theme } from '../../mobile/src/cards/schema.ts';
+import type { Card, Theme } from '../../mobile/src/cards/schema.ts';
 import { ALL_THEMES } from '../../mobile/src/feed/themes.ts';
 import { CARTES_PAR_THEME, PARCOURS } from './config.ts';
 import { ecrireJson, lireHistorique, lireJson, type Index } from './fichiers.ts';
@@ -32,7 +32,11 @@ for (const t of ALL_THEMES) {
 }
 
 const fichierLot = path.join(lots, 'lots', `${date}.json`);
-const lot = [...(await lireJson<unknown[]>(fichierLot, [])), ...bilan.lot]; // un second passage du jour complète le lot
+const dejaPublie = await lireJson<Card[]>(fichierLot, []);
+// Un second passage du jour complète le lot, sans republier les cartes déjà acceptées au premier.
+const connues = new Set(dejaPublie.map((c) => `${c.theme}|${c.title}`));
+const nouvelles = bilan.lot.filter((c) => !connues.has(`${c.theme}|${c.title}`));
+const lot = [...dejaPublie, ...nouvelles];
 if (lot.length) await ecrireJson(fichierLot, lot);
 // L'entrée du jour est écrite même sans carte : l'appli affiche alors ce qui manque.
 const index = await lireJson<Index>(path.join(lots, 'index.json'), { lots: [] });
@@ -47,4 +51,4 @@ for (const t of ALL_THEMES) historique.titres[t] = [...new Set([...(historique.t
 historique.liens = [...new Set([...historique.liens, ...bilan.liens])];
 await ecrireJson(path.join(lots, 'historique.json'), historique);
 
-console.log(`Lot ${date} : ${bilan.lot.length} nouvelles cartes (${lot.length} au total), ${bilan.manquantes} manquantes.`);
+console.log(`Lot ${date} : ${nouvelles.length} nouvelles cartes (${lot.length} au total), ${bilan.manquantes} manquantes.`);

@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { cardSchema, type Card, type Theme } from '../../mobile/src/cards/schema.ts';
+import { CORPS_MIN, TEXTE_MAX, TEXTE_MAX_AVEC_SCHEMA } from './config.ts';
 import type { Article } from './rss.ts';
 
 // Formats demandés au modèle (sortie structurée). Chaque carte est revalidée une par une ensuite.
@@ -62,11 +63,38 @@ export function validerVeille(brut: unknown, articles: Article[], prefixeId: str
   return res;
 }
 
-// Mélange les thèmes dans le lot : une carte de chaque thème à tour de rôle.
+// Règles de variété et de lisibilité (ADR 0016), en plus du schéma. Renvoie la raison du rejet, ou null.
+// `deja` : les cartes déjà acceptées du même thème.
+export function refuser(c: Card, deja: Card[]): string | null {
+  if (c.kind !== 'lecture') {
+    if (!c.contexte) return 'mini-jeu sans contexte';
+    if (c.kind === 'defi' && deja.some((d) => d.kind === 'defi')) return 'déjà un QCM (defi) dans ce thème : utilise tri, ordre, curseur ou paires';
+    return null;
+  }
+  if (c.diagram?.type === 'formule' && deja.some((d) => d.kind === 'lecture' && d.diagram?.type === 'formule')) return 'déjà une formule dans ce thème : utilise etapes, comparaison, barres ou aucun schéma';
+  // Un résumé d'article peut être court : la veille n'a pas de minimum, pour ne pas pousser à inventer.
+  if (c.theme !== 'nouvelles-techno' && c.body.length < CORPS_MIN) return `body trop court (${c.body.length} caractères, minimum ${CORPS_MIN})`;
+  const total = c.body.length + (c.exemple?.length ?? 0) + (c.analogy?.length ?? 0);
+  const max = c.diagram ? TEXTE_MAX_AVEC_SCHEMA : TEXTE_MAX;
+  if (total > max) return `texte trop long pour l'écran (${total} caractères avec exemple et analogie, maximum ${max})`;
+  return null;
+}
+
+// Mélange les thèmes dans le lot : un bloc de chaque thème à tour de rôle.
+// Un bloc = les cartes qui se suivent sur la même notion : le mini-jeu reste juste après sa lecture.
 export function entrelacer(groupes: Card[][]): Card[] {
   const out: Card[] = [];
-  const max = Math.max(0, ...groupes.map((g) => g.length));
-  for (let i = 0; i < max; i++) for (const g of groupes) if (g[i]) out.push(g[i]);
+  const blocs = groupes.map((g) => {
+    const b: Card[][] = [];
+    for (const c of g) {
+      const dernier = b.at(-1);
+      if (dernier && dernier[0].notion === c.notion) dernier.push(c);
+      else b.push([c]);
+    }
+    return b;
+  });
+  const max = Math.max(0, ...blocs.map((b) => b.length));
+  for (let i = 0; i < max; i++) for (const b of blocs) if (b[i]) out.push(...b[i]);
   return out;
 }
 
@@ -89,7 +117,13 @@ export function assemblerLot(
     const res: Resultat = brut === undefined ? { cartes: [], rejets: [] }
       : theme === 'nouvelles-techno' ? validerVeille(brut, articles, `${date}-techno`)
       : validerFondamentaux(brut, theme, sources(theme), `${date}-${theme}`);
-    const cartes = res.cartes.slice(0, parTheme);
+    const gardees: Card[] = [];
+    for (const c of res.cartes) {
+      const raison = refuser(c, gardees);
+      if (raison) res.rejets.push({ raison: `« ${c.title} » : ${raison}`, carte: c });
+      else gardees.push(c);
+    }
+    const cartes = gardees.slice(0, parTheme);
     groupes.push(cartes);
     if (res.rejets.length) bilan.rejets[theme] = res.rejets;
     bilan.titres[theme] = cartes.map((c) => c.title);

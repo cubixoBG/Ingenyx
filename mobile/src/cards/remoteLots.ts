@@ -2,14 +2,15 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Lots générés chaque nuit sur le VPS (ADR 0008), gardés sur le téléphone pour marcher hors ligne.
 export const LOTS_URL = 'https://ingenyx.morgan-bonne.fr';
-// shortcut: on ne garde que les 7 derniers lots (~1 000 cartes) faute de suivi des cartes vues ; à revoir en phase 3.
-export const LOTS_GARDES = 7;
+// On télécharge les 7 derniers lots, et on garde 30 jours ceux déjà là pour l'onglet « Réviser » (ADR 0017).
+export const LOTS_TELECHARGES = 7;
+export const LOTS_GARDES = 30;
 const PREFIX = 'ingenyx.lot.';
 
 type Index = { lots: { date: string; fichier: string; cartes?: number; manquantes?: number }[] };
 
 // Les lots à garder, du plus récent au plus ancien.
-export function lotsAGarder(index: unknown, n = LOTS_GARDES): Index['lots'] {
+export function lotsAGarder(index: unknown, n: number): Index['lots'] {
   const lots = (index as Index)?.lots;
   if (!Array.isArray(lots)) return [];
   return lots
@@ -29,7 +30,7 @@ export function alerteLots(index: unknown, maintenant: Date): string | null {
   if (maintenant.getHours() < 7) attendu.setDate(attendu.getDate() - 1);
   if (dernier.date < jour(attendu)) return 'Pas de nouvelles cartes cette nuit : le quota Claude était sans doute dépassé.';
   const n = dernier.manquantes ?? 0;
-  if (n > 0) return `${n} carte${n > 1 ? 's' : ''} n'${n > 1 ? 'ont' : 'a'} pas pu être faite${n > 1 ? 's' : ''} cette nuit (quota Claude dépassé ou source indisponible).`;
+  if (n > 0) return `${n} carte${n > 1 ? 's' : ''} n'${n > 1 ? 'ont' : 'a'} pas pu être faite${n > 1 ? 's' : ''} cette nuit (pas assez d'articles à raconter, ou quota Claude dépassé).`;
   return null;
 }
 
@@ -71,11 +72,11 @@ export async function synchroniserLots(): Promise<{ change: boolean; alerte: str
     if (!res.ok) return { change, alerte: null };
     const index: unknown = await res.json();
     const alerte = alerteLots(index, new Date());
-    const garder = lotsAGarder(index);
+    const garder = lotsAGarder(index, LOTS_GARDES);
     if (!garder.length) return { change, alerte };
     const cles = garder.map((l) => PREFIX + l.date);
     const existantes = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith(PREFIX));
-    for (const lot of garder) {
+    for (const lot of garder.slice(0, LOTS_TELECHARGES)) {
       if (lotAJour(await AsyncStorage.getItem(PREFIX + lot.date), lot.cartes)) continue;
       // Le cache HTTP d'Android ignore `cache: 'no-store'` : le nombre de cartes dans l'adresse force la nouvelle version.
       const r = await fetch(`${LOTS_URL}/${lot.fichier}?v=${lot.cartes ?? ''}`, { cache: 'no-store' });

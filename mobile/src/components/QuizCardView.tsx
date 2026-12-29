@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import type { QuizCard } from '../cards/schema';
 import { colors } from '../theme';
+import { Consigne, Retour } from './Jeu';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -12,7 +13,7 @@ export function QuizCardView({ card }: { card: QuizCard }) {
 
   return (
     <View style={styles.wrap}>
-      <Text style={styles.question}>{card.question}</Text>
+      <Consigne card={card} />
       <View style={styles.choices}>
         {card.choices.map((choice, i) => {
           const isAnswer = answered && i === card.answer;
@@ -35,12 +36,7 @@ export function QuizCardView({ card }: { card: QuizCard }) {
         })}
       </View>
       {answered ? (
-        <View style={styles.feedback}>
-          <Text style={[styles.feedbackTitle, { color: correct ? colors.lime : colors.danger }]}>
-            {correct ? 'Bien joué !' : 'Pas tout à fait.'}
-          </Text>
-          <Text style={styles.feedbackText}>{card.explanation}</Text>
-        </View>
+        <Retour bon={correct} texte={card.explanation} />
       ) : (
         <Text style={styles.hint}>Touche une réponse.</Text>
       )}
@@ -50,7 +46,6 @@ export function QuizCardView({ card }: { card: QuizCard }) {
 
 const styles = StyleSheet.create({
   wrap: { gap: 14 },
-  question: { color: colors.text, fontSize: 22, fontWeight: '700', lineHeight: 28 },
   choices: { gap: 10 },
   choice: {
     minHeight: 56, flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, paddingHorizontal: 14,
@@ -64,8 +59,5 @@ const styles = StyleSheet.create({
   badgeText: { color: colors.text, fontWeight: '700', fontSize: 13 },
   badgeTextDark: { color: colors.ink },
   choiceText: { flex: 1, color: colors.text, fontSize: 15, lineHeight: 20 },
-  feedback: { backgroundColor: colors.ink, borderRadius: 16, padding: 14, gap: 4 },
-  feedbackTitle: { fontSize: 15, fontWeight: '700' },
-  feedbackText: { color: colors.textSoft, fontSize: 14, lineHeight: 20 },
   hint: { color: colors.muted, fontSize: 14 },
 });

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { assemblerLot, choisirArticles, entrelacer, validerFondamentaux, validerVeille } from './lot.ts';
+import { assemblerLot, choisirArticles, entrelacer, refuser, validerFondamentaux, validerVeille } from './lot.ts';
 import { lireFlux, type Article } from './rss.ts';
 
 const defi = (source: string) => ({
@@ -40,9 +40,27 @@ test('veille : la preuve doit venir de l\'article, la source est remplie par le 
   assert.deepEqual(res.rejets.map((r) => r.raison.split(' :')[0]), ['article déjà utilisé', 'preuve absente de l\'article']);
 });
 
-test('entrelacer alterne les thèmes', () => {
-  const c = (id: string) => ({ id }) as never;
-  assert.deepEqual(entrelacer([[c('a1'), c('a2')], [c('b1')]]).map((x: { id: string }) => x.id), ['a1', 'b1', 'a2']);
+test('entrelacer alterne les thèmes et garde le mini-jeu juste après sa lecture', () => {
+  const c = (id: string, notion: string) => ({ id, notion }) as never;
+  const res = entrelacer([[c('a1', 'x'), c('a2', 'x'), c('a3', 'y')], [c('b1', 'z'), c('b2', 'z')]]);
+  assert.deepEqual(res.map((x: { id: string }) => x.id), ['a1', 'a2', 'b1', 'b2', 'a3']);
+});
+
+test('refuser : un seul QCM et une seule formule par thème, contexte obligatoire, texte ni trop court ni trop long', () => {
+  const lecture = (plus: object) => ({ kind: 'lecture', theme: 'ia', body: 'a'.repeat(300), ...plus }) as never;
+  const formule = lecture({ diagram: { type: 'formule' } });
+  const qcm = { kind: 'defi', contexte: 'c' } as never;
+  assert.equal(refuser(formule, []), null);
+  assert.match(refuser(formule, [formule])!, /formule/);
+  assert.equal(refuser(lecture({}), [formule]), null);
+  assert.equal(refuser(qcm, []), null);
+  assert.match(refuser(qcm, [qcm])!, /QCM/);
+  assert.match(refuser({ kind: 'tri' } as never, [])!, /contexte/);
+  assert.match(refuser(lecture({ body: 'court' }), [])!, /trop court/);
+  assert.equal(refuser(lecture({ body: 'court', theme: 'nouvelles-techno' }), []), null);
+  assert.equal(refuser(lecture({ exemple: 'b'.repeat(300) }), []), null);
+  assert.match(refuser(lecture({ exemple: 'b'.repeat(301) }), [])!, /trop long/);
+  assert.match(refuser(lecture({ exemple: 'b'.repeat(151), diagram: { type: 'etapes' } }), [])!, /trop long/);
 });
 
 test('choisirArticles écarte les vieux, les déjà vus et limite par flux', () => {
@@ -64,7 +82,11 @@ test('lireFlux lit le RSS et l\'Atom', () => {
 
 test('assemblerLot compte les cartes manquantes et les thèmes pas écrits', () => {
   const sources = () => ['MDN Web Docs'];
-  const bruts = { ia: { cartes: [defi('MDN Web Docs'), defi('MDN Web Docs'), defi('MDN Web Docs')] }, informatique: { cartes: [defi('MDN Web Docs'), defi('MDN Web Docs')] } };
+  const tri = (notion: string) => ({
+    id: 'x', kind: 'tri', theme: 'ia', level: 'debutant', notion, title: notion, source: 'MDN Web Docs', contexte: 'c', question: 'q', explanation: 'e',
+    categories: ['Vrai', 'Faux'], items: ['a', 'b', 'c'].map((label) => ({ label, categorie: 0, pourquoi: 'p' })),
+  });
+  const bruts = { ia: { cartes: [tri('n1'), tri('n2'), tri('n3')] }, informatique: { cartes: [tri('n1'), tri('n2')] } };
   const bilan = assemblerLot(bruts, ['ia', 'informatique', 'physique'], sources, [], '2026-12-08', 2);
   assert.equal(bilan.lot.length, 4); // 2 par thème au plus
   assert.equal(bilan.manquantes, 2); // physique pas écrit

@@ -1,7 +1,11 @@
 import type { Theme } from '../../mobile/src/cards/schema.ts';
 
 // Génération nocturne par une tâche planifiée Claude Code : voir Documents/ADR/0013.
-export const CARTES_PAR_THEME = 6;
+export const CARTES_PAR_THEME = 3;
+// Longueur du texte d'une carte à lire : assez pour raconter quelque chose, sans dépasser l'écran (ADR 0016).
+export const CORPS_MIN = 250;
+export const TEXTE_MAX = 600;
+export const TEXTE_MAX_AVEC_SCHEMA = 450;
 
 type ThemeFondamental = Exclude<Theme, 'nouvelles-techno'>;
 
