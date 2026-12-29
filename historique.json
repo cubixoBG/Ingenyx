@@ -132,7 +132,13 @@
       "Le boosting de gradient",
       "Défi : boosting ou forêt ?",
       "L'astuce du noyau",
-      "Défi : un point avec lui-même"
+      "Défi : un point avec lui-même",
+      "Le taux qui descend en cosinus",
+      "Défi : à mi-parcours",
+      "Le rendement actualisé",
+      "Défi : γ = 0,5",
+      "Le RLHF, apprendre des préférences",
+      "Défi : à quoi sert le terme KL ?"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -266,7 +272,13 @@
       "PD et compensation de gravité",
       "Défi : on oublie g(q)",
       "L'asservissement visuel",
-      "Défi : l'erreur dans l'image"
+      "Défi : l'erreur dans l'image",
+      "L'inertie vue à travers le réducteur",
+      "Défi : un réducteur de 50",
+      "Commander une vitesse avec un Twist",
+      "Défi : linear.x = 0",
+      "La plateforme de Stewart",
+      "Défi : combien de moteurs ?"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -397,7 +409,13 @@
       "Défi : une pile qui débite",
       "L'intégrateur à ampli-op",
       "Défi : la pente de la rampe",
-      "Le produit gain-bande"
+      "Le produit gain-bande",
+      "La règle des dix fois",
+      "Défi : une sortie de 2 kΩ",
+      "Le suiveur d'émetteur",
+      "Défi : base à 3 V",
+      "Le miroir de courant",
+      "Défi : programmer 1 mA"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -530,7 +548,13 @@
       "La troisième loi de Kepler",
       "Défi : une orbite quatre fois plus grande",
       "Le principe d'incertitude",
-      "Défi : mieux localiser l'électron"
+      "Défi : mieux localiser l'électron",
+      "La loi de Malus",
+      "Défi : à 60°",
+      "La chute libre",
+      "Défi : 2 secondes de chute",
+      "L'impulsion d'une force",
+      "Défi : un choc dix fois plus long"
     ],
     "informatique": [
       "Bits et octets",
@@ -664,7 +688,13 @@
       "La poignée de main TCP",
       "Défi : le deuxième message",
       "La boucle d'événements",
-      "Défi : setTimeout à 0"
+      "Défi : setTimeout à 0",
+      "Le tri à bulles",
+      "Défi : un passage sur [5, 1, 4, 2]",
+      "Le ET bit à bit",
+      "Défi : 12 & 10",
+      "localStorage et sessionStorage",
+      "Défi : fermer l'onglet"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -798,7 +828,13 @@
       "Les catégories d'avions et les g",
       "Défi : une manœuvre à +5 g",
       "Estimer la base des nuages",
-      "Défi : 80 °F et 58 °F"
+      "Défi : 80 °F et 58 °F",
+      "L'oxygène au-dessus de 12 500 ft",
+      "Défi : 45 minutes à 13 000 ft",
+      "Les feux de position",
+      "Défi : vert à gauche, rouge à droite",
+      "La magnéto, un allumage autonome",
+      "Défi : panne électrique"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -919,7 +955,13 @@
       "Défi : le démarrage à chaud",
       "Défi : des bactéries recycleuses",
       "Un SLAM qui tient quand la caméra tourne",
-      "Calculer dans la mémoire, en analogique"
+      "Calculer dans la mémoire, en analogique",
+      "Une puce qui calcule par impulsions",
+      "Défi : l'avion qui porte partout",
+      "Une étincelle déclenchée au laser",
+      "Défi : la naissance de NGC 602",
+      "La fusion laser sur lit de poudre, en open source",
+      "Défi : le quadricoptère qui change de forme"
     ]
   },
   "liens": [
@@ -1041,6 +1083,12 @@
     "https://arxiv.org/abs/2612.39884",
     "https://arxiv.org/abs/2612.40082",
     "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
-    "https://spectrum.ieee.org/analog-ai-chips"
+    "https://spectrum.ieee.org/analog-ai-chips",
+    "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "https://spectrum.ieee.org/jetzero-blended-wing-body",
+    "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+    "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+    "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
   ]
 }

@@ -1,0 +1,983 @@
+[
+  {
+    "id": "2026-12-29-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "planning-cosinus",
+    "title": "Le taux qui descend en cosinus",
+    "source": "Dive into Deep Learning (d2l.ai), chap. 12.11",
+    "kind": "lecture",
+    "body": "Plutôt que de garder le même taux d'apprentissage (learning rate), on peut le faire décroître en douceur selon un cosinus (cosine schedule) : grand au début pour avancer vite, petit à la fin pour affiner.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ηₜ = η_T + (η₀ − η_T) / 2 × (1 + cos(πt / T))",
+      "legend": [
+        {
+          "symbol": "ηₜ",
+          "meaning": "taux d'apprentissage à l'étape t"
+        },
+        {
+          "symbol": "η₀",
+          "meaning": "taux de départ"
+        },
+        {
+          "symbol": "η_T",
+          "meaning": "taux final"
+        },
+        {
+          "symbol": "T",
+          "meaning": "nombre total d'étapes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "inertie-reflechie",
+    "title": "L'inertie vue à travers le réducteur",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "lecture",
+    "body": "Un réducteur de rapport G multiplie le couple du moteur par G. Mais vu depuis la sortie, l'inertie du rotor est multipliée par G² : c'est l'inertie réfléchie (reflected inertia), souvent plus grande que celle du bras lui-même.",
+    "diagram": {
+      "type": "formule",
+      "expression": "J_sortie = G² × J_rotor",
+      "legend": [
+        {
+          "symbol": "J_sortie",
+          "meaning": "inertie apparente du rotor, vue en sortie"
+        },
+        {
+          "symbol": "G",
+          "meaning": "rapport de réduction"
+        },
+        {
+          "symbol": "J_rotor",
+          "meaning": "inertie propre du rotor, en kg·m²"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-electronique-1",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "adaptation-impedance",
+    "title": "La règle des dix fois",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "lecture",
+    "body": "Une source réelle a une résistance de sortie. Si la charge branchée dessus est trop faible, elle fait chuter la tension. Règle pratique : choisir une impédance d'entrée (input impedance) au moins 10 fois plus grande que l'impédance de sortie (output impedance).",
+    "diagram": {
+      "type": "formule",
+      "expression": "Z_entrée ≥ 10 × Z_sortie",
+      "legend": [
+        {
+          "symbol": "Z_entrée",
+          "meaning": "impédance de l'étage qui reçoit le signal"
+        },
+        {
+          "symbol": "Z_sortie",
+          "meaning": "impédance de l'étage qui le fournit"
+        }
+      ]
+    },
+    "analogy": "Comme brancher plein de robinets sur un tuyau fin : si on tire trop, la pression s'effondre."
+  },
+  {
+    "id": "2026-12-29-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-malus",
+    "title": "La loi de Malus",
+    "source": "HyperPhysics (Georgia State University), Polarisation",
+    "kind": "lecture",
+    "body": "Un filtre polariseur ne laisse passer que la lumière qui vibre dans une direction. Si la lumière est déjà polarisée, l'intensité transmise dépend de l'angle θ entre sa direction et celle du filtre.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Part de l'intensité transmise selon θ (en %) :",
+      "items": [
+        {
+          "label": "0°",
+          "value": 100
+        },
+        {
+          "label": "30°",
+          "value": 75
+        },
+        {
+          "label": "45°",
+          "value": 50
+        },
+        {
+          "label": "60°",
+          "value": 25
+        },
+        {
+          "label": "90°",
+          "value": 0
+        }
+      ],
+      "caption": "Valeurs de cos²θ"
+    }
+  },
+  {
+    "id": "2026-12-29-0312-informatique-1",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "tri-bulles",
+    "title": "Le tri à bulles",
+    "source": "MIT OpenCourseWare, 6.0001, cours 12",
+    "kind": "lecture",
+    "body": "Le tri à bulles (bubble sort) parcourt la liste en comparant chaque paire de voisins et les échange s'ils sont dans le désordre. Après chaque passage, le plus grand élément restant arrive au bout. On recommence jusqu'à ce qu'aucun échange n'ait lieu.",
+    "diagram": {
+      "type": "formule",
+      "expression": "coût ≈ O(n²)",
+      "legend": [
+        {
+          "symbol": "n",
+          "meaning": "nombre d'éléments"
+        },
+        {
+          "symbol": "n²",
+          "meaning": "jusqu'à n passages de n comparaisons dans le pire cas"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "oxygene-altitude",
+    "title": "L'oxygène au-dessus de 12 500 ft",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "lecture",
+    "body": "En altitude, la pression baisse et le corps reçoit moins d'oxygène : c'est l'hypoxie (hypoxia). Aux États-Unis, l'équipage doit utiliser l'oxygène au-delà de 30 minutes entre 12 500 et 14 000 ft, et en permanence au-dessus de 14 000 ft.",
+    "diagram": {
+      "type": "formule",
+      "expression": "12 500 ft < h ≤ 14 000 ft et durée > 30 min ⇒ O₂ pour l'équipage",
+      "legend": [
+        {
+          "symbol": "h",
+          "meaning": "altitude au-dessus du niveau de la mer"
+        },
+        {
+          "symbol": "> 14 000 ft",
+          "meaning": "oxygène obligatoire en permanence pour l'équipage"
+        },
+        {
+          "symbol": "> 15 000 ft",
+          "meaning": "oxygène fourni à chaque occupant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "calcul-neuromorphique",
+    "title": "Une puce qui calcule par impulsions",
+    "source": "IEEE Spectrum, « Brain-Like Computing Is Coming to Consumers in 2027 » (https://spectrum.ieee.org/neuromorphic-gadgets)",
+    "kind": "lecture",
+    "body": "La puce Pulsar d'Innatera calcule avec de courtes impulsions (spikes) entre ses synapses : chaque synapse a un poids interne que les impulsions modifient jusqu'à un seuil, puis elle émet à son tour. Elle fera tourner l'IA du babyphone BabyCry, prévu en 2027.",
+    "diagram": {
+      "type": "formule",
+      "expression": "impulsions reçues → poids interne ≥ seuil ⇒ émission d'impulsions",
+      "legend": [
+        {
+          "symbol": "impulsion",
+          "meaning": "signal bref qui circule entre synapses"
+        },
+        {
+          "symbol": "poids interne",
+          "meaning": "état de la synapse, modifié par chaque impulsion"
+        },
+        {
+          "symbol": "seuil",
+          "meaning": "niveau à partir duquel la synapse émet"
+        }
+      ]
+    },
+    "analogy": "Comme un neurone artificiel, mais qui ne s'active que lorsqu'il reçoit assez d'impulsions."
+  },
+  {
+    "id": "2026-12-29-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "planning-cosinus",
+    "title": "Défi : à mi-parcours",
+    "source": "Dive into Deep Learning (d2l.ai), chap. 12.11",
+    "kind": "defi",
+    "question": "Avec un planning en cosinus, η₀ = 0,1 et η_T = 0. Que vaut le taux d'apprentissage à t = T/2 ?",
+    "choices": [
+      "0,1",
+      "0,05",
+      "0,025",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "À t = T/2, cos(π/2) = 0, donc ηₜ = 0 + (0,1 − 0)/2 × (1 + 0) = 0,05 : pile la moitié du chemin."
+  },
+  {
+    "id": "2026-12-29-0312-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "inertie-reflechie",
+    "title": "Défi : un réducteur de 50",
+    "source": "Lynch & Park, Modern Robotics, chap. 8",
+    "kind": "defi",
+    "question": "Un rotor a une inertie de 2 × 10⁻⁶ kg·m². On le monte derrière un réducteur de rapport 50. Quelle inertie voit-on en sortie ?",
+    "choices": [
+      "10⁻⁴ kg·m²",
+      "5 × 10⁻³ kg·m²",
+      "2 × 10⁻⁶ kg·m²",
+      "4 × 10⁻⁸ kg·m²"
+    ],
+    "answer": 1,
+    "explanation": "J = G² × J_rotor = 2 500 × 2 × 10⁻⁶ = 5 × 10⁻³ kg·m². Le rapport compte au carré."
+  },
+  {
+    "id": "2026-12-29-0312-electronique-2",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "adaptation-impedance",
+    "title": "Défi : une sortie de 2 kΩ",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 1",
+    "kind": "defi",
+    "question": "Un capteur a une impédance de sortie de 2 kΩ. Selon la règle des dix fois, quelle impédance d'entrée minimale doit avoir le circuit qui le lit ?",
+    "choices": [
+      "200 Ω",
+      "2 kΩ",
+      "20 kΩ",
+      "2 MΩ"
+    ],
+    "answer": 2,
+    "explanation": "10 × 2 kΩ = 20 kΩ. Plus bas, la charge ferait chuter sensiblement la tension du capteur."
+  },
+  {
+    "id": "2026-12-29-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "loi-malus",
+    "title": "Défi : à 60°",
+    "source": "HyperPhysics (Georgia State University), Polarisation",
+    "kind": "defi",
+    "question": "Une lumière polarisée d'intensité I₀ traverse un polariseur tourné de 60° par rapport à elle. Quelle intensité ressort ?",
+    "choices": [
+      "I₀ / 2",
+      "I₀ / 4",
+      "3I₀ / 4",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "I = I₀ × cos²θ = I₀ × (0,5)² = I₀ / 4."
+  },
+  {
+    "id": "2026-12-29-0312-informatique-2",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "tri-bulles",
+    "title": "Défi : un passage sur [5, 1, 4, 2]",
+    "source": "MIT OpenCourseWare, 6.0001, cours 12",
+    "kind": "defi",
+    "question": "Après un seul passage du tri à bulles (de gauche à droite) sur [5, 1, 4, 2], que contient la liste ?",
+    "choices": [
+      "[1, 2, 4, 5]",
+      "[1, 4, 2, 5]",
+      "[1, 5, 4, 2]",
+      "[5, 4, 2, 1]"
+    ],
+    "answer": 1,
+    "explanation": "Le 5 est échangé avec 1, puis avec 4, puis avec 2 : il arrive au bout. On obtient [1, 4, 2, 5] ; il faudra un autre passage pour finir."
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "oxygene-altitude",
+    "title": "Défi : 45 minutes à 13 000 ft",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "defi",
+    "question": "Un pilote vole 45 minutes à 13 000 ft. Selon la règle américaine, doit-il utiliser l'oxygène ?",
+    "choices": [
+      "Non, c'est sous 14 000 ft",
+      "Oui, pour le temps passé au-delà de 30 minutes",
+      "Oui, dès le décollage",
+      "Non, seuls les passagers sont concernés"
+    ],
+    "answer": 1,
+    "explanation": "Entre 12 500 et 14 000 ft, l'oxygène est exigé pour la partie du vol qui dépasse 30 minutes à ces altitudes."
+  },
+  {
+    "id": "2026-12-29-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "aile-volante",
+    "title": "Défi : l'avion qui porte partout",
+    "source": "IEEE Spectrum, « A Flying Wing Jet Speeds Toward a 2027 First Flight » (https://spectrum.ieee.org/jetzero-blended-wing-body)",
+    "kind": "defi",
+    "question": "Jet1, le démonstrateur de JetZero, est une aile volante intégrée (blended wing body). Quelle partie de l'avion produit la portance ?",
+    "choices": [
+      "Seulement les ailes, comme sur un avion classique",
+      "Presque tout l'avion, fuselage compris",
+      "Seulement les moteurs placés sur l'arrière",
+      "La queue de l'avion"
+    ],
+    "answer": 1,
+    "explanation": "Une aile volante intégrée fond le fuselage et les ailes en une seule surface portante : presque tout l'appareil génère de la portance, alors que sur un avion classique ce sont surtout les ailes."
+  },
+  {
+    "id": "2026-12-29-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "rendement-actualise",
+    "title": "Le rendement actualisé",
+    "source": "Dive into Deep Learning (d2l.ai), chap. 17",
+    "kind": "lecture",
+    "body": "En apprentissage par renforcement (reinforcement learning), un agent cherche à maximiser la somme de ses récompenses futures. Le facteur d'actualisation γ (discount factor) donne moins de poids aux récompenses lointaines.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Poids d'une récompense selon son délai, avec γ = 0,9 (en %) :",
+      "items": [
+        {
+          "label": "t = 0",
+          "value": 100
+        },
+        {
+          "label": "t = 1",
+          "value": 90
+        },
+        {
+          "label": "t = 2",
+          "value": 81
+        },
+        {
+          "label": "t = 3",
+          "value": 73
+        },
+        {
+          "label": "t = 4",
+          "value": 66
+        }
+      ],
+      "caption": "Valeurs de γᵗ arrondies"
+    }
+  },
+  {
+    "id": "2026-12-29-0312-robotique-3",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "cmd-vel",
+    "title": "Commander une vitesse avec un Twist",
+    "source": "Documentation ROS, tutoriel turtlesim",
+    "kind": "lecture",
+    "body": "Dans ROS, on fait bouger un robot mobile en publiant un message Twist sur un topic comme cmd_vel. Il contient une vitesse linéaire (linear) et une vitesse angulaire (angular), chacune sur trois axes.",
+    "diagram": {
+      "type": "formule",
+      "expression": "Twist = { linear: (x, y, z), angular: (x, y, z) }",
+      "legend": [
+        {
+          "symbol": "linear.x",
+          "meaning": "vitesse vers l'avant, en m/s"
+        },
+        {
+          "symbol": "angular.z",
+          "meaning": "vitesse de rotation autour de l'axe vertical, en rad/s"
+        }
+      ]
+    },
+    "analogy": "Comme dire à un chauffeur « avance à telle vitesse et tourne de tant » plutôt que de lui donner une adresse."
+  },
+  {
+    "id": "2026-12-29-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "suiveur-emetteur",
+    "title": "Le suiveur d'émetteur",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "lecture",
+    "body": "Dans ce montage, la sortie est prise sur l'émetteur d'un transistor NPN. La tension d'émetteur suit celle de la base, environ 0,6 V plus bas, mais la base ne fournit qu'une petite partie du courant : le montage sert de tampon (buffer).",
+    "diagram": {
+      "type": "formule",
+      "expression": "V_E ≈ V_B − 0,6 V",
+      "legend": [
+        {
+          "symbol": "V_E",
+          "meaning": "tension de l'émetteur (sortie)"
+        },
+        {
+          "symbol": "V_B",
+          "meaning": "tension de la base (entrée)"
+        },
+        {
+          "symbol": "0,6 V",
+          "meaning": "chute base-émetteur d'un transistor au silicium"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "chute-libre",
+    "title": "La chute libre",
+    "source": "Khan Academy, Physique, mouvement à une dimension",
+    "kind": "lecture",
+    "body": "Sans frottement de l'air, un objet lâché accélère de g ≈ 9,8 m/s² : sa vitesse augmente de 9,8 m/s chaque seconde, et la distance parcourue croît comme le carré du temps.",
+    "diagram": {
+      "type": "barres",
+      "intro": "Distance parcourue depuis le lâcher (en mètres) :",
+      "items": [
+        {
+          "label": "1 s",
+          "value": 4.9
+        },
+        {
+          "label": "2 s",
+          "value": 19.6
+        },
+        {
+          "label": "3 s",
+          "value": 44.1
+        },
+        {
+          "label": "4 s",
+          "value": 78.4
+        }
+      ],
+      "caption": "d = ½ g t², avec g = 9,8 m/s², sans frottement"
+    }
+  },
+  {
+    "id": "2026-12-29-0312-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "et-binaire",
+    "title": "Le ET bit à bit",
+    "source": "MDN Web Docs, ET binaire (&)",
+    "kind": "lecture",
+    "body": "L'opérateur & (bitwise AND) compare deux nombres bit par bit : un bit du résultat vaut 1 seulement si les deux bits valent 1. On s'en sert comme masque (mask) pour isoler certains bits, par exemple x & 1 pour savoir si x est impair.",
+    "diagram": {
+      "type": "formule",
+      "expression": "1101 & 0110 = 0100",
+      "legend": [
+        {
+          "symbol": "1101",
+          "meaning": "13 en binaire"
+        },
+        {
+          "symbol": "0110",
+          "meaning": "6 en binaire"
+        },
+        {
+          "symbol": "0100",
+          "meaning": "4 : seul le bit commun reste à 1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "feux-position",
+    "title": "Les feux de position",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "lecture",
+    "body": "La nuit, un avion porte un feu rouge au bout de l'aile gauche, un feu vert au bout de l'aile droite et un feu blanc à l'arrière. En voyant ces couleurs, un pilote devine dans quel sens va l'autre appareil.",
+    "diagram": {
+      "type": "formule",
+      "expression": "rouge = gauche · vert = droite · blanc = arrière",
+      "legend": [
+        {
+          "symbol": "rouge",
+          "meaning": "saumon d'aile gauche"
+        },
+        {
+          "symbol": "vert",
+          "meaning": "saumon d'aile droite"
+        },
+        {
+          "symbol": "blanc",
+          "meaning": "queue de l'avion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "eclateur-laser",
+    "title": "Une étincelle déclenchée au laser",
+    "source": "Hackaday, « Firing a Marx Generator with a Laser-Triggered Spark Gap » (https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/)",
+    "kind": "lecture",
+    "body": "Pour contrôler la décharge des très hautes tensions qui provoquent ses réactions de fusion, la Z machine du laboratoire Sandia utilise des éclateurs déclenchés par laser (laser-triggered spark gaps) : une impulsion laser puissante amorce l'étincelle. Un amateur a appliqué l'idée à un générateur de Marx.",
+    "diagram": {
+      "type": "formule",
+      "expression": "E = ½ × C × U²",
+      "legend": [
+        {
+          "symbol": "E",
+          "meaning": "énergie stockée dans un condensateur, en joules"
+        },
+        {
+          "symbol": "C",
+          "meaning": "capacité, en farads"
+        },
+        {
+          "symbol": "U",
+          "meaning": "tension de charge : à très haute tension, l'énergie libérée d'un coup est énorme"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-ia-4",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "rendement-actualise",
+    "title": "Défi : γ = 0,5",
+    "source": "Dive into Deep Learning (d2l.ai), chap. 17",
+    "kind": "defi",
+    "question": "Un agent reçoit une récompense de 1 à t = 0, t = 1 et t = 2, avec γ = 0,5. Que vaut son rendement actualisé ?",
+    "choices": [
+      "3",
+      "1,75",
+      "1,5",
+      "0,875"
+    ],
+    "answer": 1,
+    "explanation": "Rendement = 1 + 0,5 × 1 + 0,5² × 1 = 1 + 0,5 + 0,25 = 1,75. Plus la récompense est loin, moins elle compte."
+  },
+  {
+    "id": "2026-12-29-0312-robotique-4",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "cmd-vel",
+    "title": "Défi : linear.x = 0",
+    "source": "Documentation ROS, tutoriel turtlesim",
+    "kind": "defi",
+    "question": "On publie sur cmd_vel un Twist avec linear.x = 0 et angular.z = 1, les autres valeurs à 0. Que fait la tortue de turtlesim ?",
+    "choices": [
+      "Elle avance tout droit",
+      "Elle tourne sur place",
+      "Elle recule",
+      "Elle reste immobile"
+    ],
+    "answer": 1,
+    "explanation": "Aucune vitesse vers l'avant, mais une vitesse de rotation autour de l'axe vertical : la tortue pivote sur elle-même."
+  },
+  {
+    "id": "2026-12-29-0312-electronique-4",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "suiveur-emetteur",
+    "title": "Défi : base à 3 V",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "defi",
+    "question": "Dans un suiveur d'émetteur au silicium, la base est à 3 V. Quelle tension trouve-t-on sur l'émetteur ?",
+    "choices": [
+      "3,6 V",
+      "3 V",
+      "2,4 V",
+      "0,6 V"
+    ],
+    "answer": 2,
+    "explanation": "V_E ≈ V_B − 0,6 V = 3 − 0,6 = 2,4 V. La sortie suit l'entrée avec un décalage constant."
+  },
+  {
+    "id": "2026-12-29-0312-physique-4",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "chute-libre",
+    "title": "Défi : 2 secondes de chute",
+    "source": "Khan Academy, Physique, mouvement à une dimension",
+    "kind": "defi",
+    "question": "Sans frottement, quelle distance parcourt un objet lâché au bout de 2 s (g = 9,8 m/s²) ?",
+    "choices": [
+      "4,9 m",
+      "9,8 m",
+      "19,6 m",
+      "39,2 m"
+    ],
+    "answer": 2,
+    "explanation": "d = ½ × g × t² = ½ × 9,8 × 4 = 19,6 m. Doubler le temps quadruple la distance."
+  },
+  {
+    "id": "2026-12-29-0312-informatique-4",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "et-binaire",
+    "title": "Défi : 12 & 10",
+    "source": "MDN Web Docs, ET binaire (&)",
+    "kind": "defi",
+    "question": "Que vaut 12 & 10 ? (12 = 1100 et 10 = 1010 en binaire)",
+    "choices": [
+      "8",
+      "14",
+      "6",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "1100 & 1010 = 1000 : seul le bit de poids 8 vaut 1 dans les deux nombres. Le résultat est 8."
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-4",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "feux-position",
+    "title": "Défi : vert à gauche, rouge à droite",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge",
+    "kind": "defi",
+    "question": "La nuit, vous voyez un avion avec son feu vert à votre gauche et son feu rouge à votre droite. Que fait-il ?",
+    "choices": [
+      "Il s'éloigne de vous",
+      "Il vient vers vous",
+      "Il vole de gauche à droite",
+      "On ne peut pas savoir"
+    ],
+    "answer": 1,
+    "explanation": "Son aile gauche (rouge) est à votre droite et son aile droite (verte) à votre gauche : il vous fait face, donc il vient vers vous."
+  },
+  {
+    "id": "2026-12-29-0312-techno-4",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "formation-etoiles",
+    "title": "Défi : la naissance de NGC 602",
+    "source": "NASA, « Webb Telescope Brings Hidden Stars to Light » (https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/)",
+    "kind": "defi",
+    "question": "Le télescope Webb a photographié l'amas NGC 602, dans le Petit Nuage de Magellan. Qu'est-ce qui y aurait lancé la formation d'étoiles il y a environ 8 millions d'années ?",
+    "choices": [
+      "La collision de deux coquilles de gaz hydrogène",
+      "L'explosion d'une seule supernova",
+      "Un trou noir au centre de l'amas",
+      "La fusion de deux galaxies"
+    ],
+    "answer": 0,
+    "explanation": "Selon la NASA, la formation d'étoiles a probablement commencé il y a 8 millions d'années, quand deux coquilles de gaz hydrogène sont entrées en collision."
+  },
+  {
+    "id": "2026-12-29-0312-ia-5",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "rlhf",
+    "title": "Le RLHF, apprendre des préférences",
+    "source": "Hugging Face, « Illustrating Reinforcement Learning from Human Feedback (RLHF) »",
+    "kind": "lecture",
+    "body": "Le RLHF (reinforcement learning from human feedback) entraîne d'abord un modèle de récompense (reward model) sur des réponses classées par des humains. Le LLM est ensuite ajusté par renforcement pour maximiser cette récompense, avec une pénalité s'il s'éloigne trop du modèle de départ.",
+    "diagram": {
+      "type": "formule",
+      "expression": "r = r_θ − λ × KL(π ‖ π_ref)",
+      "legend": [
+        {
+          "symbol": "r_θ",
+          "meaning": "note donnée par le modèle de récompense"
+        },
+        {
+          "symbol": "KL",
+          "meaning": "écart entre le modèle ajusté et le modèle de départ"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "poids de cette pénalité"
+        },
+        {
+          "symbol": "π_ref",
+          "meaning": "le modèle de départ, figé"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-robotique-5",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "plateforme-stewart",
+    "title": "La plateforme de Stewart",
+    "source": "Lynch & Park, Modern Robotics, chap. 2",
+    "kind": "lecture",
+    "body": "Ce robot parallèle relie une base à un plateau par 6 jambes, chacune avec un vérin prismatique entre deux rotules. En réglant les 6 longueurs, on place le plateau avec 6 degrés de liberté. Les jambes se partagent la charge, ce qui rend la structure rigide.",
+    "diagram": {
+      "type": "formule",
+      "expression": "ddl = 6(N − 1 − J) + Σfᵢ = 6(14 − 1 − 18) + 36 = 6",
+      "legend": [
+        {
+          "symbol": "N",
+          "meaning": "14 solides : base, plateau et 2 par jambe"
+        },
+        {
+          "symbol": "J",
+          "meaning": "18 articulations : 6 cardans, 6 glissières, 6 rotules"
+        },
+        {
+          "symbol": "Σfᵢ",
+          "meaning": "36 : 6×2 + 6×1 + 6×3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-electronique-5",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "miroir-courant",
+    "title": "Le miroir de courant",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "lecture",
+    "body": "Deux transistors identiques, bases reliées : le premier, monté en diode, reçoit un courant fixé par une résistance. Le second recopie ce courant dans sa charge, quelle que soit sa tension (dans une certaine plage). C'est le miroir de courant (current mirror).",
+    "diagram": {
+      "type": "formule",
+      "expression": "I_sortie ≈ I_P = (V_CC − 0,6 V) / R",
+      "legend": [
+        {
+          "symbol": "I_P",
+          "meaning": "courant de programmation dans le premier transistor"
+        },
+        {
+          "symbol": "V_CC",
+          "meaning": "tension d'alimentation"
+        },
+        {
+          "symbol": "R",
+          "meaning": "résistance qui fixe I_P"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-physique-5",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "impulsion",
+    "title": "L'impulsion d'une force",
+    "source": "HyperPhysics (Georgia State University), Impulsion",
+    "kind": "lecture",
+    "body": "Pour changer la quantité de mouvement d'un objet, il faut une force appliquée pendant un temps : c'est l'impulsion (impulse). À variation égale, un choc plus long demande une force plus faible : c'est le rôle d'un airbag.",
+    "diagram": {
+      "type": "formule",
+      "expression": "F × Δt = Δp",
+      "legend": [
+        {
+          "symbol": "F",
+          "meaning": "force moyenne, en newtons"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "durée du choc, en secondes"
+        },
+        {
+          "symbol": "Δp",
+          "meaning": "variation de quantité de mouvement, en kg·m/s"
+        }
+      ]
+    },
+    "analogy": "Rattraper un œuf en reculant la main : le freinage dure plus longtemps, donc la force est plus douce."
+  },
+  {
+    "id": "2026-12-29-0312-informatique-5",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "web-storage",
+    "title": "localStorage et sessionStorage",
+    "source": "MDN Web Docs, API Web Storage",
+    "kind": "lecture",
+    "body": "Un site peut garder des paires clé-valeur dans le navigateur. Les données de localStorage n'expirent pas, alors que celles de sessionStorage sont effacées à la fin de la session de la page, quand on ferme l'onglet. Les deux stockent des chaînes de caractères.",
+    "diagram": {
+      "type": "formule",
+      "expression": "localStorage.setItem(\"cle\", \"valeur\")",
+      "legend": [
+        {
+          "symbol": "setItem",
+          "meaning": "enregistre une valeur sous une clé"
+        },
+        {
+          "symbol": "getItem",
+          "meaning": "relit la valeur d'une clé"
+        },
+        {
+          "symbol": "valeur",
+          "meaning": "toujours une chaîne de caractères"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-5",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "magneto",
+    "title": "La magnéto, un allumage autonome",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "lecture",
+    "body": "Sur un moteur à pistons, les bougies sont alimentées par des magnétos : de petits générateurs entraînés par le moteur, indépendants du circuit électrique de l'avion. Il y en a deux, chacune avec ses bougies, pour la sécurité et une meilleure combustion.",
+    "diagram": {
+      "type": "formule",
+      "expression": "2 magnétos × 1 jeu de bougies chacune",
+      "legend": [
+        {
+          "symbol": "magnéto",
+          "meaning": "générateur entraîné par le moteur, sans batterie"
+        },
+        {
+          "symbol": "2",
+          "meaning": "redondance : une magnéto peut lâcher sans arrêter le moteur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-techno-5",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "fusion-laser-lit-poudre",
+    "title": "La fusion laser sur lit de poudre, en open source",
+    "source": "Hackaday, « Open-Source Laser Powder Bed Fusion Machine » (https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/)",
+    "kind": "lecture",
+    "body": "Les laboratoires construisent des imprimantes 3D propriétaires depuis les années 1980, et l'impression 3D open source à bas coût n'est arrivée que bien plus tard. Une machine de fusion laser sur lit de poudre (laser powder bed fusion) est désormais publiée en open source.",
+    "diagram": {
+      "type": "formule",
+      "expression": "pièce = couche₁ + couche₂ + … + coucheₙ",
+      "legend": [
+        {
+          "symbol": "couche",
+          "meaning": "fine tranche de la pièce, ajoutée l'une après l'autre"
+        },
+        {
+          "symbol": "fabrication additive",
+          "meaning": "principe commun aux imprimantes 3D : construire par ajout de matière"
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-0312-ia-6",
+    "theme": "ia",
+    "level": "avance",
+    "notion": "rlhf",
+    "title": "Défi : à quoi sert le terme KL ?",
+    "source": "Hugging Face, « Illustrating Reinforcement Learning from Human Feedback (RLHF) »",
+    "kind": "defi",
+    "question": "Pendant le RLHF, pourquoi pénalise-t-on l'écart (KL) entre le modèle ajusté et le modèle de départ ?",
+    "choices": [
+      "Pour accélérer l'entraînement",
+      "Pour éviter que le modèle dérive vers des textes absurdes qui trompent le modèle de récompense",
+      "Pour réduire la taille du modèle",
+      "Pour se passer du modèle de récompense"
+    ],
+    "answer": 1,
+    "explanation": "Sans cette pénalité, le modèle peut trouver des réponses étranges qui obtiennent une bonne note sans être bonnes. Le terme KL le garde proche d'un modèle qui écrit correctement."
+  },
+  {
+    "id": "2026-12-29-0312-robotique-6",
+    "theme": "robotique",
+    "level": "avance",
+    "notion": "plateforme-stewart",
+    "title": "Défi : combien de moteurs ?",
+    "source": "Lynch & Park, Modern Robotics, chap. 2",
+    "kind": "defi",
+    "question": "Sur une plateforme de Stewart, combien d'articulations faut-il motoriser pour commander la position et l'orientation du plateau ?",
+    "choices": [
+      "1",
+      "3",
+      "6",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Le plateau a 6 degrés de liberté : on motorise les 6 glissières (une par jambe). Les cardans et les rotules restent libres."
+  },
+  {
+    "id": "2026-12-29-0312-electronique-6",
+    "theme": "electronique",
+    "level": "avance",
+    "notion": "miroir-courant",
+    "title": "Défi : programmer 1 mA",
+    "source": "Horowitz & Hill, The Art of Electronics, chap. 2",
+    "kind": "defi",
+    "question": "Un miroir de courant est alimenté en 15 V. On veut un courant de sortie de 1 mA. Quelle résistance de programmation choisir ?",
+    "choices": [
+      "15 kΩ",
+      "14,4 kΩ",
+      "1 kΩ",
+      "600 Ω"
+    ],
+    "answer": 1,
+    "explanation": "R = (V_CC − 0,6 V) / I = 14,4 V / 1 mA = 14,4 kΩ. Les 0,6 V sont pris par la jonction base-émetteur."
+  },
+  {
+    "id": "2026-12-29-0312-physique-6",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "impulsion",
+    "title": "Défi : un choc dix fois plus long",
+    "source": "HyperPhysics (Georgia State University), Impulsion",
+    "kind": "defi",
+    "question": "Un airbag allonge la durée d'un choc de 10 fois, pour la même variation de quantité de mouvement. Que devient la force moyenne ?",
+    "choices": [
+      "10 fois plus grande",
+      "La même",
+      "10 fois plus petite",
+      "100 fois plus petite"
+    ],
+    "answer": 2,
+    "explanation": "F = Δp / Δt : à Δp égal, multiplier Δt par 10 divise la force moyenne par 10."
+  },
+  {
+    "id": "2026-12-29-0312-informatique-6",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "web-storage",
+    "title": "Défi : fermer l'onglet",
+    "source": "MDN Web Docs, API Web Storage",
+    "kind": "defi",
+    "question": "Un site enregistre un réglage, puis l'utilisateur ferme l'onglet et le rouvre plus tard. Où le réglage doit-il être stocké pour être retrouvé ?",
+    "choices": [
+      "Dans sessionStorage",
+      "Dans localStorage",
+      "Dans une variable JavaScript",
+      "Dans les deux, c'est pareil"
+    ],
+    "answer": 1,
+    "explanation": "sessionStorage est vidé quand l'onglet se ferme, une variable disparaît au rechargement. localStorage n'expire pas."
+  },
+  {
+    "id": "2026-12-29-0312-aeronautique-6",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "magneto",
+    "title": "Défi : panne électrique",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "defi",
+    "question": "En vol, l'alternateur et la batterie tombent en panne. Que devient le moteur à pistons ?",
+    "choices": [
+      "Il s'arrête aussitôt",
+      "Il continue de tourner grâce aux magnétos",
+      "Il tourne sur une seule bougie",
+      "Il passe sur la pompe à vide"
+    ],
+    "answer": 1,
+    "explanation": "Les magnétos produisent leur propre courant tant que le moteur tourne : l'allumage ne dépend pas du circuit électrique."
+  },
+  {
+    "id": "2026-12-29-0312-techno-6",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "vtol",
+    "title": "Défi : le quadricoptère qui change de forme",
+    "source": "Hackaday, « Building a Shape-Shifting VTOL Quadcopter » (https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/)",
+    "kind": "defi",
+    "question": "Un projet construit un quadricoptère capable de changer de forme (VTOL). Quels avantages cherche-t-il à réunir ?",
+    "choices": [
+      "Le décollage vertical du quadricoptère et le vol vers l'avant de l'avion RC",
+      "La vitesse d'une fusée et l'autonomie d'un ballon",
+      "La charge d'un hélicoptère lourd et la taille d'un drone de poche",
+      "Le vol silencieux d'un planeur et le vol stationnaire d'un ballon"
+    ],
+    "answer": 0,
+    "explanation": "Réunir quadricoptère et avion RC dans une seule machine donne un appareil à décollage et atterrissage verticaux (vertical take-off and landing, VTOL) sans sacrifier le vol vers l'avant."
+  }
+]
