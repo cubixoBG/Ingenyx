@@ -45,6 +45,7 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 - [ ] Stockage local (solution Expo à choisir) : notions vues, réussites, états de révision
 - [ ] Algorithme SM-2 et tests unitaires
+- [x] Onglet « Réviser » avec les cartes déjà vues ([ADR 0017](ADR/0017-onglet-reviser.md))
 - [ ] Insertion des révisions dues dans le flux (au plus une carte sur quatre)
 - [ ] Montée de niveau d'une notion après réussite
 - [ ] Export / import JSON de la progression
@@ -65,7 +66,7 @@ Objectif : apprendre quelque chose de réel avec l'appli.
 
 - [x] Validation des cartes générées (Zod, sources de la liste blanche, preuve pour la veille), dans `generator/`
 - [x] Veille : lecture des flux RSS de [sources.md](sources.md) (vérifiés le 2026-12-07), thème « nouvelles techno »
-- [x] Tâche planifiée Claude Code chaque nuit, 6 cartes par thème, sur l'abonnement ([ADR 0013](ADR/0013-generation-par-tache-planifiee.md))
+- [x] Tâche planifiée Claude Code chaque nuit, 3 cartes par thème, sur l'abonnement ([ADR 0013](ADR/0013-generation-par-tache-planifiee.md))
 - [x] Hébergement HTTPS des lots sur le VPS ; téléchargement des nouveaux lots à l'ouverture
 - [x] Bandeau dans l'appli si le lot de la nuit manque ou est incomplet
 - [ ] Cartes de veille reliées aux notions vues (prérequis : phase 3)

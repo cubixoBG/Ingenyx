@@ -17,8 +17,8 @@ describe('lots du VPS', () => {
   });
 
   it('renvoie une liste vide pour un index illisible', () => {
-    expect(lotsAGarder(null)).toEqual([]);
-    expect(lotsAGarder({ lots: 'non' })).toEqual([]);
+    expect(lotsAGarder(null, 7)).toEqual([]);
+    expect(lotsAGarder({ lots: 'non' }, 7)).toEqual([]);
   });
 
   it('prévient quand le lot de la nuit manque ou est incomplet', () => {
