@@ -1,0 +1,446 @@
+[
+  {
+    "id": "2026-12-30-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "modele-diffusion",
+    "title": "Dessiner en retirant du bruit",
+    "source": "Hugging Face, Diffusion Models Course",
+    "kind": "lecture",
+    "body": "Beaucoup de générateurs d'images reposent sur un modèle de diffusion (diffusion model). À l'entraînement, on abîme de vraies images en y ajoutant du bruit, petit à petit, jusqu'à obtenir la neige d'une vieille télé. Le réseau apprend à deviner le bruit ajouté. Pour créer, on part d'un bruit pur et on le retire étape par étape : une image apparaît.",
+    "diagram": {
+      "type": "etapes",
+      "steps": [
+        "Partir d'un bruit pur",
+        "Prédire le bruit présent",
+        "En retirer une partie",
+        "Répéter jusqu'à l'image nette"
+      ]
+    },
+    "exemple": "Dans Stable Diffusion, le texte que tu tapes guide chacune de ces étapes de débruitage."
+  },
+  {
+    "id": "2026-12-30-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "modele-diffusion",
+    "title": "Apprendre ou créer ?",
+    "source": "Hugging Face, Diffusion Models Course",
+    "contexte": "Un modèle de diffusion apprend en abîmant de vraies images avec du bruit, puis il s'en sert pour fabriquer de nouvelles images à partir de bruit pur.",
+    "question": "Range chaque opération : pendant l'entraînement ou pendant la génération ?",
+    "explanation": "À l'entraînement, on connaît la réponse, puisqu'on a ajouté le bruit soi-même. À la génération, il n'y a aucune image de départ : le réseau sculpte du bruit.",
+    "kind": "tri",
+    "categories": [
+      "Entraînement",
+      "Génération"
+    ],
+    "items": [
+      {
+        "label": "Ajouter du bruit à une photo du jeu de données",
+        "categorie": 0,
+        "pourquoi": "On fabrique l'exemple abîmé, et on connaît donc le bruit à retrouver."
+      },
+      {
+        "label": "Comparer le bruit deviné au bruit vraiment ajouté",
+        "categorie": 0,
+        "pourquoi": "C'est le calcul de l'erreur, qui sert à corriger les poids du réseau."
+      },
+      {
+        "label": "Tirer au hasard une image de bruit pur",
+        "categorie": 1,
+        "pourquoi": "C'est le point de départ de chaque nouvelle image."
+      },
+      {
+        "label": "Retirer le bruit prédit, étape après étape",
+        "categorie": 1,
+        "pourquoi": "Chaque passage rapproche le bruit d'une image nette."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "ligne-droite-espaces",
+    "title": "Ligne droite, mais dans quel espace ?",
+    "source": "Lynch & Park, Modern Robotics, chap. 9",
+    "kind": "lecture",
+    "body": "Pour aller d'une pose à une autre, un bras peut suivre une ligne droite dans deux espaces. Dans l'espace des articulations (joint space), chaque angle passe de sa valeur de départ à celle d'arrivée, au même rythme : simple, mais la pince trace une courbe. Dans l'espace de la tâche (task space), la pince file droit, mais il faut recalculer les angles en continu.",
+    "diagram": {
+      "type": "comparaison",
+      "columns": [
+        {
+          "title": "Articulations",
+          "points": [
+            "Angles interpolés",
+            "Pince en courbe",
+            "Calcul simple"
+          ]
+        },
+        {
+          "title": "Tâche",
+          "points": [
+            "Pince en ligne droite",
+            "Angles recalculés sans cesse",
+            "Risque de butée"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-0312-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "ligne-droite-espaces",
+    "title": "Droit pour qui ?",
+    "source": "Lynch & Park, Modern Robotics, chap. 9",
+    "contexte": "Un bras peut aller en ligne droite dans l'espace des articulations (chaque angle varie régulièrement) ou dans l'espace de la tâche (la pince avance en ligne droite).",
+    "question": "Range chaque situation ou propriété dans l'espace qui lui correspond.",
+    "explanation": "Quand le chemin de la pince compte (essuyer, souder), on raisonne dans l'espace de la tâche. Quand seul le point d'arrivée compte, l'espace des articulations est plus simple.",
+    "kind": "tri",
+    "categories": [
+      "Articulations",
+      "Tâche"
+    ],
+    "items": [
+      {
+        "label": "Souder le long d'un joint bien rectiligne",
+        "categorie": 1,
+        "pourquoi": "La pince doit suivre exactement le joint."
+      },
+      {
+        "label": "Essuyer le bord droit d'une table",
+        "categorie": 1,
+        "pourquoi": "Le chemin de la pince est imposé."
+      },
+      {
+        "label": "Aucun calcul de cinématique inverse pendant le mouvement",
+        "categorie": 0,
+        "pourquoi": "On interpole directement les angles."
+      },
+      {
+        "label": "La pince trace en général une courbe",
+        "categorie": 0,
+        "pourquoi": "Des angles qui varient régulièrement ne donnent pas une droite pour la pince."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "potentiometre",
+    "title": "Le bouton qui règle une tension",
+    "source": "Documentation Arduino, AnalogReadSerial",
+    "kind": "lecture",
+    "body": "Le bouton de volume d'une vieille radio cache souvent un potentiomètre (potentiometer) : une piste résistive sur laquelle glisse un curseur. Ses deux extrémités vont au 5 V et à la masse, et le curseur sort une tension entre les deux, selon sa position. Sur un Arduino Uno, analogRead() traduit cette tension en un nombre de 0 à 1023.",
+    "exemple": "Le joystick analogique d'une manette contient en général deux potentiomètres, un par axe."
+  },
+  {
+    "id": "2026-12-30-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "potentiometre",
+    "title": "Branche ton potentiomètre",
+    "source": "Documentation Arduino, AnalogReadSerial",
+    "contexte": "Un potentiomètre a trois pattes : deux au bout de sa piste résistive, une sur le curseur qui glisse. L'Arduino Uno lit une tension de 0 à 5 V sur une entrée analogique.",
+    "question": "Associe chaque élément à son rôle.",
+    "explanation": "Le potentiomètre est un diviseur de tension réglable : le curseur prend une fraction des 5 V, et analogRead() la convertit en nombre.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Curseur",
+        "definition": "Envoie une tension variable sur A0"
+      },
+      {
+        "terme": "Piste résistive",
+        "definition": "Partage les 5 V selon la position"
+      },
+      {
+        "terme": "analogRead()",
+        "definition": "Donne un nombre entre 0 et 1023"
+      },
+      {
+        "terme": "5 V sur A0",
+        "definition": "analogRead() renvoie 1023"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-coriolis",
+    "title": "La Terre qui dévie les vents",
+    "source": "HyperPhysics (Georgia State University), Coriolis Force",
+    "kind": "lecture",
+    "body": "Sur un manège qui tourne, une balle lancée tout droit semble suivre une courbe. Sur la Terre en rotation, c'est pareil : un objet en mouvement est dévié, vers la droite dans l'hémisphère Nord, vers la gauche dans le Sud. C'est la force de Coriolis (Coriolis force). Très faible, elle ne compte que sur de grandes distances ou de longues durées, comme pour les vents.",
+    "exemple": "C'est pourquoi les cyclones tournent dans le sens inverse des aiguilles d'une montre au nord, et dans l'autre sens au sud."
+  },
+  {
+    "id": "2026-12-30-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "force-coriolis",
+    "title": "Le tourbillon du lavabo",
+    "source": "HyperPhysics (Georgia State University), Coriolis Force",
+    "contexte": "La rotation de la Terre dévie les objets en mouvement : c'est la force de Coriolis. Son effet grandit avec la distance parcourue et la durée du mouvement.",
+    "question": "Tu vides ton lavabo à Paris. Qu'est-ce qui décide du sens du tourbillon ?",
+    "explanation": "Sur quelques dizaines de centimètres et quelques secondes, la force de Coriolis est bien trop faible face aux petits remous laissés dans l'eau et à la forme de la cuve.",
+    "kind": "defi",
+    "choices": [
+      "La force de Coriolis, qui impose un sens au nord",
+      "La forme du lavabo et les remous de l'eau",
+      "L'heure de la journée",
+      "Le champ magnétique terrestre"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "2026-12-30-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "ramasse-miettes",
+    "title": "Qui fait le ménage dans la mémoire ?",
+    "source": "MDN Web Docs, Gestion de la mémoire",
+    "kind": "lecture",
+    "body": "En C, le programmeur doit rendre lui-même la mémoire qu'il a réservée ; un oubli, et le programme grossit sans fin. JavaScript confie ce ménage à un ramasse-miettes (garbage collector). Les moteurs actuels utilisent « marquer et balayer » (mark-and-sweep) : partir des variables encore utilisées, suivre tous les liens, puis libérer ce qui n'a pas été atteint.",
+    "exemple": "Si un lien oublié pointe encore vers des objets inutiles, ils ne sont jamais libérés : c'est une fuite de mémoire (memory leak)."
+  },
+  {
+    "id": "2026-12-30-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "ramasse-miettes",
+    "title": "Un coup de balai dans la mémoire",
+    "source": "MDN Web Docs, Gestion de la mémoire",
+    "contexte": "Le ramasse-miettes d'un moteur JavaScript doit trouver les objets que le programme ne peut plus atteindre. Il part des racines, comme les variables globales.",
+    "question": "Remets dans l'ordre un passage de « marquer et balayer ».",
+    "explanation": "On ne peut balayer qu'après avoir tout marqué : sinon on risquerait de libérer un objet encore utilisé.",
+    "kind": "ordre",
+    "steps": [
+      "Partir des racines (variables globales…)",
+      "Suivre les liens et marquer chaque objet atteint",
+      "Repérer les objets restés sans marque",
+      "Libérer la mémoire de ces objets"
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "melange-carburant",
+    "title": "Appauvrir le mélange en montant",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "kind": "lecture",
+    "body": "Un moteur à pistons brûle un mélange d'air et d'essence. En montant, l'air devient moins dense, mais le carburateur envoie toujours autant d'essence : le mélange devient trop riche, le moteur tourne mal et perd de la puissance. Le pilote tire alors la commande de mélange (mixture) pour réduire l'essence. Attention : un mélange trop pauvre fait surchauffer le moteur.",
+    "exemple": "Sur un aérodrome de montagne, le pilote peut devoir appauvrir le mélange avant même le décollage pour avoir toute la puissance."
+  },
+  {
+    "id": "2026-12-30-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "melange-carburant",
+    "title": "Trop riche ou trop pauvre ?",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 7",
+    "contexte": "Le pilote règle la proportion d'essence dans l'air avec la commande de mélange. En altitude, l'air se raréfie, mais le carburateur ne réduit pas l'essence de lui-même.",
+    "question": "Range chaque situation ou symptôme : mélange trop riche ou trop pauvre ?",
+    "explanation": "Trop riche : trop d'essence pour l'air, elle brûle mal. Trop pauvre : pas assez d'essence, la combustion chauffe trop et peut devenir explosive.",
+    "kind": "tri",
+    "categories": [
+      "Trop riche",
+      "Trop pauvre"
+    ],
+    "items": [
+      {
+        "label": "Monter à 8 000 ft sans toucher au mélange",
+        "categorie": 0,
+        "pourquoi": "L'air se raréfie mais l'essence reste la même."
+      },
+      {
+        "label": "Bougies encrassées",
+        "categorie": 0,
+        "pourquoi": "L'essence en trop brûle mal et laisse des dépôts."
+      },
+      {
+        "label": "Températures moteur qui grimpent fort",
+        "categorie": 1,
+        "pourquoi": "Un mélange trop pauvre brûle trop chaud."
+      },
+      {
+        "label": "Détonation dans les cylindres",
+        "categorie": 1,
+        "pourquoi": "Le manque d'essence favorise une combustion explosive."
+      },
+      {
+        "label": "Redescendre vers la plaine sans réenrichir",
+        "categorie": 1,
+        "pourquoi": "L'air redevient dense : trop d'air pour l'essence."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "temps-reel-embarque",
+    "title": "Quand le calcul arrive en retard",
+    "source": "arXiv cs.RO, « SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving » (https://arxiv.org/abs/2612.41626) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les commandes de voitures autonomes sont souvent conçues comme si le calcul était instantané. Sur une puce embarquée modeste, il peut pourtant dépasser la période d'échantillonnage : l'échéance est ratée (deadline miss). Couplé au simulateur de conduite CARLA, SHARC reproduit ces retards dans la boucle fermée. Verdict : le taux d'échéances ratées dépend fortement du matériel, et un taux élevé cause des collisions."
+  },
+  {
+    "id": "2026-12-30-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "reglage-fin",
+    "title": "Ne pas repartir de zéro",
+    "source": "Dive into Deep Learning (d2l.ai), chap. 14.2",
+    "kind": "lecture",
+    "body": "Entraîner un réseau de vision demande des millions d'images. Pour reconnaître tes propres objets avec quelques centaines de photos, on reprend un réseau déjà entraîné sur un grand jeu de données comme ImageNet, et on l'ajuste : c'est le réglage fin (fine-tuning). Ses premières couches savent déjà repérer bords et textures ; on remplace surtout la dernière, adaptée à tes classes.",
+    "exemple": "d2l.ai part ainsi d'un réseau entraîné sur ImageNet pour reconnaître des hot-dogs avec un petit jeu de photos."
+  },
+  {
+    "id": "2026-12-30-0312-robotique-3",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "lancer-noeud-ros2",
+    "title": "Du code au nœud qui tourne",
+    "source": "Documentation ROS, tutoriels ROS 2",
+    "contexte": "Avec ROS 2, ton code vit dans un paquet (package) d'un espace de travail. L'outil colcon le compile, puis un script d'environnement rend le paquet visible par la commande ros2.",
+    "question": "Remets les étapes dans l'ordre pour lancer ton premier nœud.",
+    "explanation": "Le code a besoin d'un paquet pour exister, la compilation produit le dossier install, et la commande ros2 ne trouve ton paquet qu'après avoir chargé son environnement.",
+    "kind": "ordre",
+    "steps": [
+      "Créer le paquet avec ros2 pkg create",
+      "Écrire le code du nœud",
+      "Compiler avec colcon build",
+      "Charger install/setup.bash avec source",
+      "Lancer le nœud avec ros2 run"
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-electronique-3",
+    "theme": "electronique",
+    "level": "intermediaire",
+    "notion": "capteur-hall",
+    "title": "Sentir un aimant sans le toucher",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Fais passer un courant dans une fine plaque conductrice et approche un aimant de face : les charges en mouvement sont poussées vers un bord. Une petite tension apparaît alors en travers de la plaque, c'est l'effet Hall (Hall effect). Un capteur à effet Hall mesure cette tension pour détecter un aimant proche, sans contact ni usure.",
+    "exemple": "Dans beaucoup de moteurs sans balais (brushless), des capteurs Hall donnent la position du rotor pour savoir quelle bobine alimenter."
+  },
+  {
+    "id": "2026-12-30-0312-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "lumiere-dans-le-verre",
+    "title": "La lumière ralentit dans le verre",
+    "source": "HyperPhysics (Georgia State University), Index of Refraction",
+    "contexte": "Dans le vide, la lumière parcourt environ 300 000 km par seconde. Dans un matériau transparent, elle va moins vite : l'indice de réfraction (refractive index) dit combien de fois moins.",
+    "question": "À quelle vitesse la lumière avance-t-elle dans le verre d'une fibre optique ?",
+    "explanation": "L'indice du verre vaut environ 1,5 : 300 000 ÷ 1,5 ≈ 200 000 km/s. La lumière y perd un tiers de sa vitesse, ce qui compte dans le délai des câbles intercontinentaux.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 300000,
+    "step": 10000,
+    "unit": "km/s",
+    "answer": 200000,
+    "tolerance": 20000
+  },
+  {
+    "id": "2026-12-30-0312-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "codage-plages",
+    "title": "Compresser en comptant les répétitions",
+    "source": "Khan Academy, compression de données",
+    "kind": "lecture",
+    "body": "Une image en noir et blanc contient souvent de longues suites de pixels identiques. Au lieu d'écrire « blanc, blanc, blanc, blanc, blanc, noir, noir », on note « 5 blancs, 2 noirs » : c'est le codage par plages (run-length encoding). La compression est sans perte (lossless) : on retrouve exactement l'image de départ. Mais sur des données qui changent sans cesse, le fichier peut grossir.",
+    "exemple": "Une page de texte scannée, surtout blanche, se compresse très bien ainsi ; une photo pleine de détails, beaucoup moins."
+  },
+  {
+    "id": "2026-12-30-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "types-de-trainee",
+    "title": "Les quatre visages de la traînée",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 5",
+    "contexte": "La traînée freine l'avion. Elle a plusieurs origines : certaines viennent de l'air qui contourne et frotte sur l'appareil, une autre accompagne la portance de l'aile.",
+    "question": "Associe chaque type de traînée à son origine.",
+    "explanation": "Les trois premières forment la traînée parasite, qui grandit avec la vitesse. La traînée induite, elle, est le prix à payer pour porter.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Frottement",
+        "definition": "L'air qui frotte sur la peau de l'avion"
+      },
+      {
+        "terme": "Forme",
+        "definition": "La forme qui dérange l'écoulement"
+      },
+      {
+        "terme": "Interférence",
+        "definition": "Des écoulements qui se gênent aux jonctions"
+      },
+      {
+        "terme": "Induite",
+        "definition": "Un sous-produit de la portance de l'aile"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "apprentissage-local",
+    "title": "Des neurones qui apprennent seuls",
+    "source": "arXiv cs.LG, « Training Deep Networks as Teams of Reinforcement Learning Agents » (https://arxiv.org/abs/2612.41475) · prépublication non relue par des pairs",
+    "contexte": "La rétropropagation corrige un réseau en repartant de la sortie vers l'entrée. Une étude reprend une autre voie : chaque neurone est un agent d'apprentissage par renforcement (reinforcement learning), récompensé quand ses poids sortants augmentent.",
+    "question": "Vrai ou faux, d'après l'étude ?",
+    "explanation": "Une récompense locale par neurone peut suffire à entraîner un réseau profond, à condition de stabiliser la variance de chaque neurone.",
+    "kind": "tri",
+    "categories": [
+      "Vrai",
+      "Faux"
+    ],
+    "items": [
+      {
+        "label": "La méthode se passe de la passe arrière",
+        "categorie": 0,
+        "pourquoi": "Elle est locale et n'a pas de phase arrière."
+      },
+      {
+        "label": "Sans stabilisation, elle n'allait pas au-delà de deux couches cachées",
+        "categorie": 0,
+        "pourquoi": "Elle devenait instable dans les réseaux plus profonds."
+      },
+      {
+        "label": "Le mécanisme ANC règle la variance de sortie de chaque neurone",
+        "categorie": 0,
+        "pourquoi": "Il empêche la variance de s'accumuler de couche en couche."
+      },
+      {
+        "label": "Sur huit couches, elle reste loin derrière la rétropropagation",
+        "categorie": 1,
+        "pourquoi": "Elle atteint 97,4 % à 100,8 % de son score sur les jeux testés."
+      },
+      {
+        "label": "Elle ne marche que sur des jeux vidéo",
+        "categorie": 1,
+        "pourquoi": "Elle atteint aussi 99,4 % de la rétropropagation sur trois tâches supervisées."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "leurrage-gps",
+    "title": "Démasquer un faux GPS sur un drone",
+    "source": "arXiv eess.SY, « Trajectory-Adaptive UAV GPS Spoofing Detection via Unsupervised Domain Adaptation with a Learnable Alignment Matrix » (https://arxiv.org/abs/2612.41504) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les drones se fient au GPS pour naviguer, ce qui les expose au leurrage (spoofing) : de faux signaux qui les trompent sur leur position. Les détecteurs actuels, entraînés pour un type de vol, marchent moins bien sur d'autres trajectoires. TA-UAV, à base de réseau récurrent (GRU), transfère ce qu'il a appris sur des vols étiquetés vers des vols sans étiquette : c'est l'adaptation de domaine (domain adaptation)."
+  }
+]
