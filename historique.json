@@ -141,7 +141,10 @@
       "Défi : à quoi sert le terme KL ?",
       "Dessiner en retirant du bruit",
       "Apprendre ou créer ?",
-      "Ne pas repartir de zéro"
+      "Ne pas repartir de zéro",
+      "Inventer des photos sans en prendre",
+      "L'étiquette survit-elle ?",
+      "Un tour de boucle d'entraînement"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -284,7 +287,10 @@
       "Défi : combien de moteurs ?",
       "Ligne droite, mais dans quel espace ?",
       "Droit pour qui ?",
-      "Du code au nœud qui tourne"
+      "Du code au nœud qui tourne",
+      "Décrire un robot en XML",
+      "Ça tourne ou ça glisse ?",
+      "Sentir son corps, sentir le monde"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -424,7 +430,10 @@
       "Défi : programmer 1 mA",
       "Le bouton qui règle une tension",
       "Branche ton potentiomètre",
-      "Sentir un aimant sans le toucher"
+      "Sentir un aimant sans le toucher",
+      "Lire une résistance à ses couleurs",
+      "Associe la couleur à sa valeur",
+      "La LED qui reste éteinte"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -566,7 +575,10 @@
       "Défi : un choc dix fois plus long",
       "La Terre qui dévie les vents",
       "Le tourbillon du lavabo",
-      "La lumière ralentit dans le verre"
+      "La lumière ralentit dans le verre",
+      "Pourquoi un prisme fait un arc-en-ciel",
+      "Du moins dévié au plus dévié",
+      "Le Soleil en différé"
     ],
     "informatique": [
       "Bits et octets",
@@ -709,7 +721,10 @@
       "Défi : fermer l'onglet",
       "Qui fait le ménage dans la mémoire ?",
       "Un coup de balai dans la mémoire",
-      "Compresser en comptant les répétitions"
+      "Compresser en comptant les répétitions",
+      "La page web est un arbre",
+      "Les pièces du DOM",
+      "Compresser, avec ou sans perte"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -852,7 +867,10 @@
       "Défi : panne électrique",
       "Appauvrir le mélange en montant",
       "Trop riche ou trop pauvre ?",
-      "Les quatre visages de la traînée"
+      "Les quatre visages de la traînée",
+      "Un rectangle dans le ciel",
+      "Fais le tour de piste",
+      "Le numéro de l'autre bout"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -982,7 +1000,10 @@
       "Défi : le quadricoptère qui change de forme",
       "Quand le calcul arrive en retard",
       "Des neurones qui apprennent seuls",
-      "Démasquer un faux GPS sur un drone"
+      "Démasquer un faux GPS sur un drone",
+      "Un Tetris sans processeur",
+      "Changer de mode sans à-coup",
+      "Le drone qui vole à l'aveugle"
     ]
   },
   "liens": [
@@ -1113,6 +1134,9 @@
     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
     "https://arxiv.org/abs/2612.41475",
     "https://arxiv.org/abs/2612.41626",
-    "https://arxiv.org/abs/2612.41504"
+    "https://arxiv.org/abs/2612.41504",
+    "https://arxiv.org/abs/2612.45453",
+    "https://arxiv.org/abs/2612.45584",
+    "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/"
   ]
 }

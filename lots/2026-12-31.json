@@ -1,0 +1,446 @@
+[
+  {
+    "id": "2026-12-31-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "augmentation-donnees",
+    "title": "Inventer des photos sans en prendre",
+    "source": "Dive into Deep Learning (d2l.ai), « Image Augmentation »",
+    "kind": "lecture",
+    "body": "Un réseau qui reconnaît des chats a besoin de beaucoup d'images. Astuce : à partir d'une photo, on en fabrique d'autres en la retournant comme dans un miroir, en la recadrant ou en changeant un peu ses couleurs. C'est l'augmentation de données (data augmentation). Le chat reste un chat, donc l'étiquette ne change pas, et le modèle apprend à ignorer ces détails au lieu de les retenir par cœur.",
+    "exemple": "Recadrer au hasard apprend au modèle qu'un chat reste un chat, qu'il soit au centre de l'image ou dans un coin."
+  },
+  {
+    "id": "2026-12-31-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "augmentation-donnees",
+    "title": "L'étiquette survit-elle ?",
+    "source": "Dive into Deep Learning (d2l.ai), « Image Augmentation »",
+    "contexte": "Pour avoir plus d'images d'entraînement, on modifie celles qu'on a déjà. Ça ne marche que si la modification ne change pas la bonne réponse attachée à l'image.",
+    "question": "Cette transformation garde-t-elle l'étiquette ?",
+    "explanation": "Une augmentation n'est utile que si elle ne touche pas à ce qu'on cherche à reconnaître. Le miroir convient aux animaux, pas aux chiffres ni aux lettres.",
+    "kind": "tri",
+    "categories": [
+      "Garde l'étiquette",
+      "Change l'étiquette"
+    ],
+    "items": [
+      {
+        "label": "Retourner en miroir la photo d'un chat",
+        "categorie": 0,
+        "pourquoi": "Un chat vu dans un miroir reste un chat."
+      },
+      {
+        "label": "Faire pivoter de 180° l'image d'un 6 écrit à la main",
+        "categorie": 1,
+        "pourquoi": "Retourné, le 6 ressemble à un 9 : la bonne réponse change."
+      },
+      {
+        "label": "Éclaircir un peu la photo d'un chien",
+        "categorie": 0,
+        "pourquoi": "La luminosité ne change pas l'animal."
+      },
+      {
+        "label": "Retourner en miroir l'image de la lettre b",
+        "categorie": 1,
+        "pourquoi": "Dans un miroir, le b devient un d."
+      },
+      {
+        "label": "Recadrer légèrement la photo d'une voiture",
+        "categorie": 0,
+        "pourquoi": "Tant que la voiture reste visible, c'est toujours une voiture."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "urdf",
+    "title": "Décrire un robot en XML",
+    "source": "Documentation ROS, tutoriels URDF",
+    "kind": "lecture",
+    "body": "Avant de simuler ou d'afficher un robot, ROS doit savoir à quoi il ressemble. On le décrit dans un fichier URDF (Unified Robot Description Format) : des corps rigides, les liens (links), reliés deux à deux par des articulations (joints). Chaque articulation dit comment un lien bouge par rapport au précédent : il tourne, il glisse, ou il reste fixe.",
+    "exemple": "Le même fichier sert à dessiner le robot dans RViz et à calculer où se trouve sa pince."
+  },
+  {
+    "id": "2026-12-31-0312-robotique-2",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "urdf",
+    "title": "Ça tourne ou ça glisse ?",
+    "source": "Documentation ROS, tutoriels URDF",
+    "contexte": "Dans un fichier URDF, chaque articulation a un type. « revolute » tourne autour d'un axe, entre deux butées. « prismatic » glisse en ligne droite le long d'un axe.",
+    "question": "Range chaque articulation.",
+    "explanation": "Pour choisir, demande-toi si l'articulation change un angle ou une distance.",
+    "kind": "tri",
+    "categories": [
+      "Tourne (revolute)",
+      "Glisse (prismatic)"
+    ],
+    "items": [
+      {
+        "label": "Le coude d'un bras robotique",
+        "categorie": 0,
+        "pourquoi": "L'avant-bras pivote autour de l'axe du coude."
+      },
+      {
+        "label": "La tête d'une imprimante 3D qui se déplace sur son rail",
+        "categorie": 1,
+        "pourquoi": "Elle avance le long du rail sans tourner."
+      },
+      {
+        "label": "Une pince à mors parallèles qui se ferme",
+        "categorie": 1,
+        "pourquoi": "Les mors se rapprochent en ligne droite."
+      },
+      {
+        "label": "L'épaule d'un bras qui se lève",
+        "categorie": 0,
+        "pourquoi": "Le bras pivote autour de l'axe de l'épaule."
+      },
+      {
+        "label": "La colonne d'un robot qui monte et descend",
+        "categorie": 1,
+        "pourquoi": "Elle coulisse à la verticale, comme un ascenseur."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "code-couleur-resistance",
+    "title": "Lire une résistance à ses couleurs",
+    "source": "All About Circuits",
+    "kind": "lecture",
+    "body": "Une résistance est trop petite pour qu'on y imprime sa valeur, alors on y peint des anneaux. Sur le modèle courant à quatre anneaux, les deux premiers donnent deux chiffres, le troisième le nombre de zéros à ajouter, et le dernier, souvent doré, la précision (tolérance). Noir vaut 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9.",
+    "exemple": "Marron, noir, rouge, or : 1, 0, puis deux zéros, soit 1 000 Ω à 5 % près."
+  },
+  {
+    "id": "2026-12-31-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "code-couleur-resistance",
+    "title": "Associe la couleur à sa valeur",
+    "source": "All About Circuits",
+    "contexte": "Sur une résistance, chaque anneau code un chiffre. Après le noir (0) et le marron (1), les couleurs suivent l'ordre de l'arc-en-ciel, du rouge au violet, puis viennent le gris et le blanc. Le dernier anneau, à part, indique la précision.",
+    "question": "Associe chaque anneau à ce qu'il signifie.",
+    "explanation": "Rouge, orange, jaune, vert, bleu, violet : de 2 à 7, dans l'ordre de l'arc-en-ciel. L'anneau doré ne donne pas un chiffre mais la précision.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Rouge",
+        "definition": "Le chiffre 2"
+      },
+      {
+        "terme": "Jaune",
+        "definition": "Le chiffre 4"
+      },
+      {
+        "terme": "Bleu",
+        "definition": "Le chiffre 6"
+      },
+      {
+        "terme": "Anneau doré",
+        "definition": "Une précision de 5 %"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-physique-1",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "dispersion",
+    "title": "Pourquoi un prisme fait un arc-en-ciel",
+    "source": "HyperPhysics (Georgia State University)",
+    "kind": "lecture",
+    "body": "Dans le verre, la lumière ralentit, mais pas autant pour toutes les couleurs : le violet ralentit un peu plus que le rouge. Or plus la lumière ralentit, plus elle est déviée en entrant dans le verre. Les couleurs mélangées dans la lumière blanche partent donc chacune dans une direction un peu différente et s'étalent en éventail : c'est la dispersion.",
+    "exemple": "Dans un arc-en-ciel, chaque goutte de pluie fait le même travail qu'un petit prisme, d'où des couleurs toujours dans le même ordre."
+  },
+  {
+    "id": "2026-12-31-0312-physique-2",
+    "theme": "physique",
+    "level": "intermediaire",
+    "notion": "dispersion",
+    "title": "Du moins dévié au plus dévié",
+    "source": "HyperPhysics (Georgia State University)",
+    "contexte": "Quand la lumière blanche traverse un prisme, chaque couleur est déviée d'un angle différent. Plus la longueur d'onde d'une couleur est courte, plus elle est déviée.",
+    "question": "Range ces couleurs de la moins déviée à la plus déviée.",
+    "explanation": "Le rouge a la plus grande longueur d'onde de la lumière visible, le violet la plus petite. C'est pour ça que le rouge est toujours d'un côté de l'arc-en-ciel et le violet de l'autre.",
+    "kind": "ordre",
+    "steps": [
+      "Rouge",
+      "Jaune",
+      "Vert",
+      "Bleu",
+      "Violet"
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dom",
+    "title": "La page web est un arbre",
+    "source": "MDN Web Docs",
+    "kind": "lecture",
+    "body": "Quand le navigateur lit le HTML d'une page, il le transforme en arbre : le DOM (Document Object Model). La balise html est la racine, body une branche, chaque paragraphe ou image un nœud plus bas. JavaScript ne retouche pas le texte HTML, il modifie cet arbre : ajouter un nœud, changer son texte, le supprimer. Le navigateur met alors la page à jour.",
+    "exemple": "Quand un compteur de « J'aime » augmente sans recharger la page, un script vient de changer le texte d'un nœud du DOM."
+  },
+  {
+    "id": "2026-12-31-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "dom",
+    "title": "Les pièces du DOM",
+    "source": "MDN Web Docs",
+    "contexte": "Le DOM représente une page web comme un arbre de nœuds. Les balises, le texte qu'elles contiennent et leurs réglages y ont chacun leur place.",
+    "question": "Associe chaque mot à ce qu'il désigne.",
+    "explanation": "Dans <a href=\"/aide\">Aide</a>, a est un élément, href un attribut et « Aide » un nœud texte, enfant de l'élément.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Élément",
+        "definition": "Une balise, comme <p> ou <img>"
+      },
+      {
+        "terme": "Nœud texte",
+        "definition": "Le texte écrit entre deux balises"
+      },
+      {
+        "terme": "Attribut",
+        "definition": "Un réglage d'une balise, comme href"
+      },
+      {
+        "terme": "Racine",
+        "definition": "Le nœud tout en haut de l'arbre"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "tour-de-piste",
+    "title": "Un rectangle dans le ciel",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 14",
+    "kind": "lecture",
+    "body": "Autour d'un petit aérodrome, les avions ne se posent pas n'importe comment. Ils suivent tous le même circuit rectangulaire autour de la piste, le tour de piste (traffic pattern), en général à environ 1 000 pieds au-dessus du sol. Chacun sait ainsi où chercher les autres, et tout le monde se pose face au vent, aligné sur la piste.",
+    "exemple": "En vent arrière, l'avion longe la piste dans le sens opposé à l'atterrissage : c'est là que le pilote fait ses vérifications avant de se poser."
+  },
+  {
+    "id": "2026-12-31-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "tour-de-piste",
+    "title": "Fais le tour de piste",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 14",
+    "contexte": "Autour d'un aérodrome, les avions décrivent un rectangle autour de la piste. Ils décollent et se posent toujours face au vent.",
+    "question": "Dans quel ordre l'avion parcourt-il les branches du tour de piste ?",
+    "explanation": "Après le décollage, l'avion tourne à 90° (vent traversier), puis encore à 90° pour longer la piste en vent arrière. Deux virages de plus le ramènent en base, puis en finale.",
+    "kind": "ordre",
+    "steps": [
+      "Montée face au vent, dans l'axe de la piste",
+      "Étape vent traversier (crosswind)",
+      "Vent arrière (downwind), le long de la piste",
+      "Étape de base (base leg)",
+      "Finale, alignée sur la piste"
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "logique-cablee",
+    "title": "Un Tetris sans processeur",
+    "source": "Hackaday, « FPGA Tetris Does It All Without a CPU » (https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/)",
+    "kind": "lecture",
+    "body": "La plupart des jeux vidéo sont du code exécuté par un processeur. Le tout premier Pong, lui, était entièrement fait de logique numérique câblée : des circuits reliés entre eux, sans programme. Dilshan a repris l'idée avec un Tetris qui tourne sur un FPGA (field-programmable gate array), sans aucun processeur (CPU)."
+  },
+  {
+    "id": "2026-12-31-0312-ia-3",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "boucle-entrainement",
+    "title": "Un tour de boucle d'entraînement",
+    "source": "Documentation PyTorch, « Optimizing Model Parameters »",
+    "contexte": "Un réseau apprend en répétant la même boucle des milliers de fois. À chaque tour, il fait une prédiction, mesure son erreur, puis corrige ses poids pour se tromper un peu moins.",
+    "question": "Remets un tour de boucle dans l'ordre.",
+    "explanation": "On ne peut pas mesurer l'erreur sans prédiction, ni savoir comment corriger les poids sans connaître l'erreur. Ensuite, la boucle recommence avec le lot suivant.",
+    "kind": "ordre",
+    "steps": [
+      "Faire passer un lot d'exemples dans le réseau",
+      "Calculer le coût en comparant aux bonnes réponses",
+      "Calculer les gradients par rétropropagation",
+      "Mettre à jour les poids"
+    ]
+  },
+  {
+    "id": "2026-12-31-0312-robotique-3",
+    "theme": "robotique",
+    "level": "debutant",
+    "notion": "capteurs-proprio-extero",
+    "title": "Sentir son corps, sentir le monde",
+    "source": "Siciliano et al., Robotics: Modelling, Planning and Control, chap. 5",
+    "kind": "lecture",
+    "body": "Un robot a deux familles de capteurs. Les capteurs proprioceptifs (proprioceptive) mesurent son propre état, comme l'angle et la vitesse de chaque articulation. Les capteurs extéroceptifs (exteroceptive) renseignent sur ce qui l'entoure : caméra, capteur de distance, capteur de force qui sent un contact.",
+    "diagram": {
+      "type": "comparaison",
+      "columns": [
+        {
+          "title": "Proprioceptifs",
+          "points": [
+            "Encodeur d'articulation",
+            "Mesure de vitesse"
+          ]
+        },
+        {
+          "title": "Extéroceptifs",
+          "points": [
+            "Caméra",
+            "Capteur de distance",
+            "Capteur de force"
+          ]
+        }
+      ]
+    },
+    "exemple": "Un bras sait où est sa pince grâce à ses encodeurs, mais seule une caméra lui dit où est l'objet à saisir."
+  },
+  {
+    "id": "2026-12-31-0312-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "plaque-essai",
+    "title": "La LED qui reste éteinte",
+    "source": "All About Circuits",
+    "contexte": "Sur une plaque d'essai (breadboard), les trous d'une même petite rangée sont reliés par une lame de métal cachée. Tout ce qu'on y plante est donc connecté au même point.",
+    "question": "Tu plantes les deux pattes d'une LED dans la même rangée, puis tu alimentes le montage. Que se passe-t-il ?",
+    "explanation": "Les deux pattes touchent la même lame : il n'y a aucune tension entre elles, donc aucun courant ne traverse la LED. Il faut la placer à cheval sur deux rangées.",
+    "kind": "defi",
+    "choices": [
+      "Elle s'allume normalement",
+      "Elle reste éteinte",
+      "Elle grille aussitôt",
+      "Elle clignote"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "2026-12-31-0312-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "vitesse-lumiere",
+    "title": "Le Soleil en différé",
+    "source": "HyperPhysics (Georgia State University)",
+    "contexte": "Rien ne va plus vite que la lumière. Mais le Soleil est si loin que même elle met un certain temps à faire le trajet jusqu'à la Terre.",
+    "question": "Combien de temps met la lumière du Soleil pour nous parvenir ?",
+    "explanation": "Environ 8 minutes et 20 secondes. Le Soleil que tu vois est donc celui d'il y a 8 minutes : s'il s'éteignait, on ne s'en rendrait pas compte tout de suite.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 60,
+    "step": 1,
+    "unit": "min",
+    "answer": 8,
+    "tolerance": 1
+  },
+  {
+    "id": "2026-12-31-0312-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "compression-perte",
+    "title": "Compresser, avec ou sans perte",
+    "source": "Khan Academy",
+    "kind": "lecture",
+    "body": "Il y a deux façons d'alléger un fichier. Sans perte (lossless), on réécrit les données en plus court et on retrouve chaque bit à l'identique en décompressant : indispensable pour un texte ou un programme. Avec perte (lossy), on jette les détails que l'œil ou l'oreille remarquent à peine. Le fichier est bien plus petit, mais ce qui est jeté ne revient jamais.",
+    "diagram": {
+      "type": "comparaison",
+      "columns": [
+        {
+          "title": "Sans perte",
+          "points": [
+            "Retour à l'identique",
+            "ZIP, PNG",
+            "Textes, programmes"
+          ]
+        },
+        {
+          "title": "Avec perte",
+          "points": [
+            "Détails jetés pour toujours",
+            "JPEG, MP3",
+            "Photos, musique"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "numero-piste",
+    "title": "Le numéro de l'autre bout",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chap. 14",
+    "contexte": "Le numéro peint au bout d'une piste donne son orientation magnétique en dizaines de degrés. Une piste orientée plein est, à 90°, porte le numéro 09.",
+    "question": "À l'autre bout de cette même piste, quel numéro est peint ?",
+    "explanation": "Dans l'autre sens, l'avion part vers l'ouest, à 270° : le numéro est 27. Les deux bouts d'une piste diffèrent toujours de 18, soit un demi-tour.",
+    "kind": "defi",
+    "choices": [
+      "09",
+      "18",
+      "27",
+      "36"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "2026-12-31-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "avance",
+    "notion": "onduleur-reseau",
+    "title": "Changer de mode sans à-coup",
+    "source": "arXiv eess.SY, « Formulation of Synced Parallel Control Paths on the Direct Control Scheme for Seamless Grid-Forming/Grid-Following Transitions of Multiple Inverters » (https://arxiv.org/abs/2612.45584) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un onduleur (inverter) peut suivre la tension d'un réseau existant, le mode « grid-following », ou fabriquer lui-même cette tension, le mode « grid-forming ». Avec la méthode Control-Sync, les deux régulateurs tournent en même temps : celui qui est inactif reste aligné sur l'autre en arrière-plan. Sur un micro-réseau de trois onduleurs, le passage d'un mode à l'autre n'a causé qu'un bref écart de puissance d'environ 0,04 kW."
+  },
+  {
+    "id": "2026-12-31-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "observateur-drone",
+    "title": "Le drone qui vole à l'aveugle",
+    "source": "arXiv eess.SY, « Physics-Informed Randomly Masked Observers for CBF-Based UAV Control Under Continuous Measurement Loss and Model Mismatch » (https://arxiv.org/abs/2612.45453) · prépublication non relue par des pairs",
+    "contexte": "Un drone peut perdre ses mesures pendant un moment : une coupure (blackout). Des chercheurs ont conçu PiRaMO, un observateur qui continue d'estimer l'état du drone pendant ces coupures, pour que son filtre de sécurité évite toujours les collisions.",
+    "question": "Vrai ou faux ?",
+    "explanation": "Entraîné seulement en simulation, avec des coupures ajoutées au hasard, PiRaMO a quand même mené à bien 14 vols réels sur 15 malgré le vent.",
+    "kind": "tri",
+    "categories": [
+      "Vrai",
+      "Faux"
+    ],
+    "items": [
+      {
+        "label": "PiRaMO compense les erreurs du modèle même sans nouvelle mesure",
+        "categorie": 0,
+        "pourquoi": "C'est son but : garder une bonne estimation pendant toute la coupure."
+      },
+      {
+        "label": "Il associe un modèle physique et un réseau récurrent",
+        "categorie": 0,
+        "pourquoi": "Le modèle physique donne la base, le réseau estime l'écart à partir des mesures passées."
+      },
+      {
+        "label": "Il a été entraîné sur des vols réels",
+        "categorie": 1,
+        "pourquoi": "Il a été entraîné uniquement en simulation."
+      },
+      {
+        "label": "Il a réussi tous ses vols réels dans le vent",
+        "categorie": 1,
+        "pourquoi": "Il en a réussi 14 sur 15."
+      }
+    ]
+  }
+]
