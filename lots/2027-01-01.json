@@ -1,0 +1,374 @@
+[
+  {
+    "id": "2027-01-01-0312-ia-1",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "rag",
+    "title": "Chercher avant de répondre",
+    "source": "Hugging Face, documentation sur la génération augmentée par recherche (RAG)",
+    "kind": "lecture",
+    "body": "Un modèle de langage ne connaît que ce qu'il a lu pendant son entraînement : il ignore tes documents internes et les nouvelles d'hier, et peut inventer une réponse plausible. La génération augmentée par recherche (retrieval-augmented generation, RAG) contourne le problème : avant de répondre, on cherche les passages utiles dans une base de documents, puis on les ajoute à la consigne du modèle (prompt).",
+    "exemple": "Un assistant d'entreprise retrouve la bonne page du règlement interne, puis répond en s'appuyant dessus plutôt que sur sa mémoire."
+  },
+  {
+    "id": "2027-01-01-0312-ia-2",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "rag",
+    "title": "Le trajet d'une question",
+    "source": "Hugging Face, documentation sur la génération augmentée par recherche (RAG)",
+    "contexte": "Un assistant utilise la génération augmentée par recherche (RAG) : il va chercher des passages dans une base de documents avant de répondre. Le modèle ne peut s'appuyer que sur ce qu'il a sous les yeux au moment d'écrire.",
+    "question": "Remets dans l'ordre ce qui se passe entre la question et la réponse.",
+    "explanation": "La recherche doit précéder la rédaction : le modèle ne s'appuie que sur ce qui se trouve déjà dans sa consigne quand il génère le texte.",
+    "kind": "ordre",
+    "steps": [
+      "L'utilisateur pose sa question",
+      "On cherche les passages les plus proches dans la base",
+      "On ajoute ces passages à la consigne du modèle",
+      "Le modèle rédige sa réponse à partir d'eux"
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "costmap",
+    "title": "La carte qui dit où ça coûte",
+    "source": "Documentation ROS, Nav2 (costmap 2D)",
+    "kind": "lecture",
+    "body": "Pour choisir son chemin, la pile de navigation Nav2 de ROS 2 ne se contente pas de savoir où sont les murs. Elle tient une carte de coûts (costmap) : une grille où chaque case reçoit un coût, faible si la voie est libre, maximal si c'est un obstacle. Autour des obstacles, une couche de gonflement (inflation layer) ajoute des coûts qui diminuent avec la distance : le robot préfère passer loin des murs.",
+    "exemple": "Dans un couloir, le robot roule au milieu plutôt que de frôler une paroi : les cases près des murs coûtent plus cher."
+  },
+  {
+    "id": "2027-01-01-0312-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "costmap",
+    "title": "Les couches de la carte",
+    "source": "Documentation ROS, Nav2 (costmap 2D)",
+    "contexte": "Dans Nav2, la carte de coûts d'un robot est faite de couches superposées. Chacune apporte une information différente, et la carte finale les combine.",
+    "question": "Associe chaque couche à son rôle.",
+    "explanation": "La carte enregistrée ne suffit pas : une chaise déplacée n'y figure pas, d'où la couche d'obstacles. Et comme le robot a une taille, la couche de gonflement le tient à distance des bords.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Couche statique",
+        "definition": "Reprend la carte enregistrée à l'avance"
+      },
+      {
+        "terme": "Couche d'obstacles",
+        "definition": "Ajoute ce que voient les capteurs en direct"
+      },
+      {
+        "terme": "Couche de gonflement",
+        "definition": "Crée une marge autour des obstacles"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "polyfusible",
+    "title": "Le fusible qui se répare seul",
+    "source": "Documentation Arduino, Arduino Uno Rev3",
+    "kind": "lecture",
+    "body": "Un court-circuit peut faire passer un courant énorme et griller un câble ou un port USB. Le fusible classique protège en fondant : il faut ensuite le changer. Le polyfusible (resettable fuse) fait mieux : quand trop de courant le traverse, il chauffe et sa résistance grimpe d'un coup, ce qui limite le courant. Une fois le défaut retiré et le composant refroidi, il conduit à nouveau.",
+    "exemple": "L'Arduino Uno en porte un qui protège le port USB de l'ordinateur : au-delà de 500 mA, il coupe la liaison jusqu'à la fin du défaut."
+  },
+  {
+    "id": "2027-01-01-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "polyfusible",
+    "title": "Classique ou réarmable ?",
+    "source": "Documentation Arduino, Arduino Uno Rev3",
+    "contexte": "Un fusible classique contient un fil qui fond quand le courant est trop fort. Un polyfusible, lui, chauffe et devient très résistant, puis conduit à nouveau une fois refroidi.",
+    "question": "Cette phrase décrit-elle un fusible classique ou un polyfusible ?",
+    "explanation": "Les deux coupent un courant trop fort. La différence : le fusible classique se sacrifie, le polyfusible se réarme tout seul.",
+    "kind": "tri",
+    "categories": [
+      "Fusible classique",
+      "Polyfusible"
+    ],
+    "items": [
+      {
+        "label": "Après un court-circuit, il faut le remplacer",
+        "categorie": 0,
+        "pourquoi": "Son fil a fondu : le circuit reste ouvert pour de bon."
+      },
+      {
+        "label": "Il conduit à nouveau quand il a refroidi",
+        "categorie": 1,
+        "pourquoi": "Sa résistance redescend une fois le défaut retiré."
+      },
+      {
+        "label": "Sa résistance grimpe quand il chauffe",
+        "categorie": 1,
+        "pourquoi": "C'est ce qui limite le courant, sans rien détruire."
+      },
+      {
+        "label": "Dans sa version en verre, on voit son fil coupé après un défaut",
+        "categorie": 0,
+        "pourquoi": "Le fil fondu se voit à l'œil nu à travers le verre."
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "tension-superficielle",
+    "title": "Marcher sur l'eau",
+    "source": "HyperPhysics (Georgia State University), Surface Tension",
+    "kind": "lecture",
+    "body": "Certains insectes, les gerris, marchent sur les étangs sans couler. Ils profitent de la tension superficielle (surface tension). Dans l'eau, chaque molécule est attirée par ses voisines de tous les côtés. À la surface, il n'y a pas d'eau au-dessus : les molécules sont tirées vers l'intérieur et sur les côtés, et la surface se comporte comme une peau tendue qui résiste quand on appuie.",
+    "exemple": "Posé à plat avec délicatesse, un trombone en acier peut tenir à la surface d'un verre d'eau, alors que l'acier est bien plus dense."
+  },
+  {
+    "id": "2027-01-01-0312-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "tension-superficielle",
+    "title": "Une goutte de trop",
+    "source": "HyperPhysics (Georgia State University), Surface Tension",
+    "contexte": "Un trombone en acier peut tenir à la surface de l'eau grâce à la tension superficielle : les molécules de surface s'attirent entre elles et forment comme une peau tendue.",
+    "question": "Un trombone flotte dans un verre d'eau. On dépose une goutte de liquide vaisselle au bord du verre. Que se passe-t-il ?",
+    "explanation": "Le liquide vaisselle est un tensioactif : il s'installe à la surface et affaiblit l'attraction entre les molécules d'eau. La « peau » ne porte plus le trombone, qui coule.",
+    "kind": "defi",
+    "choices": [
+      "Le trombone coule",
+      "Le trombone flotte encore mieux",
+      "Rien ne change"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "2027-01-01-0312-informatique-1",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "ttl",
+    "title": "Un paquet qui compte ses sauts",
+    "source": "MDN Web Docs, glossaire « TTL »",
+    "kind": "lecture",
+    "body": "Sur Internet, un paquet passe de routeur en routeur jusqu'à sa destination. Si une erreur de configuration crée une boucle, il pourrait tourner sans fin et encombrer le réseau. D'où la durée de vie (time to live, TTL) : un nombre inscrit dans le paquet, que chaque routeur diminue de 1. Quand il atteint 0, le routeur jette le paquet et prévient l'expéditeur par un message d'erreur.",
+    "exemple": "La commande traceroute s'en sert : elle envoie des paquets de TTL 1, 2, 3… et chaque routeur qui en jette un révèle sa place sur le trajet."
+  },
+  {
+    "id": "2027-01-01-0312-informatique-2",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "ttl",
+    "title": "Le dernier saut",
+    "source": "MDN Web Docs, glossaire « TTL »",
+    "contexte": "Chaque paquet porte une durée de vie (TTL). Chaque routeur qui le fait suivre la diminue de 1, et celui qui la voit tomber à 0 jette le paquet puis prévient l'expéditeur.",
+    "question": "Un paquet part avec un TTL de 2. Remets son trajet dans l'ordre.",
+    "explanation": "Le compteur descend d'un cran par routeur : avec un TTL de 2, le paquet ne franchit qu'un routeur. Le deuxième l'arrête et le signale à l'expéditeur.",
+    "kind": "ordre",
+    "steps": [
+      "L'ordinateur envoie le paquet avec un TTL de 2",
+      "Le premier routeur le fait suivre avec un TTL de 1",
+      "Le deuxième routeur voit le TTL tomber à 0",
+      "Ce routeur jette le paquet",
+      "L'ordinateur reçoit un message d'erreur"
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "microrafale",
+    "title": "La rafale qui plaque au sol",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Weather Theory",
+    "kind": "lecture",
+    "body": "Sous un orage, une colonne d'air peut tomber brutalement puis s'étaler au sol : c'est une microrafale (microburst). Un avion qui la traverse en approche reçoit d'abord un vent de face : sa vitesse par rapport à l'air augmente et il a tendance à monter. Puis il passe dans le courant descendant, et enfin dans un vent arrière qui lui fait perdre d'un coup vitesse et portance, tout près du sol.",
+    "exemple": "Autour de certaines pistes, des capteurs de vent détectent ce cisaillement (wind shear) et préviennent les pilotes."
+  },
+  {
+    "id": "2027-01-01-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "intermediaire",
+    "notion": "microrafale",
+    "title": "Traverser une microrafale",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Weather Theory",
+    "contexte": "Une microrafale est une colonne d'air qui tombe sous un orage puis s'étale au sol dans toutes les directions. Un avion en approche la traverse de part en part.",
+    "question": "Dans quel ordre l'avion rencontre-t-il ces vents ?",
+    "explanation": "L'air s'étale depuis le centre : en entrant, l'avion l'a de face, au centre il est poussé vers le bas, en sortant il l'a dans le dos. Le piège : le vent de face peut pousser le pilote à réduire les gaz juste avant la perte de vitesse.",
+    "kind": "ordre",
+    "steps": [
+      "Un vent de face qui augmente sa vitesse",
+      "Un fort courant d'air descendant",
+      "Un vent arrière qui lui fait perdre de la vitesse"
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "boucle-fermee-appuis",
+    "title": "Retirer la patte quand le sol cède",
+    "source": "arXiv cs.RO, « When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery » (https://arxiv.org/abs/2612.47421) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Un appui qui semble solide peut s'enfoncer ou glisser au moment où un robot à pattes y met son poids. Des chercheurs proposent un planificateur en boucle fermée : il choisit où poser chaque patte, puis surveille le contact. Si le sol cède, il interrompt le pas et ramène la patte sur un appui où elle a déjà porté du poids. En simulation, un quadrupède a atteint son but sur les 6 parcours testés, contre 1 sur 6 sans cette récupération.",
+    "exemple": "C'est l'idée de la boucle fermée : mesurer ce qui se passe vraiment et corriger, au lieu de suivre le plan à l'aveugle."
+  },
+  {
+    "id": "2027-01-01-0312-ia-3",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "supervise-non-supervise",
+    "title": "Avec ou sans corrigé ?",
+    "source": "Documentation scikit-learn",
+    "contexte": "En apprentissage supervisé (supervised learning), chaque exemple d'entraînement arrive avec la bonne réponse, son étiquette. En non supervisé (unsupervised learning), on n'a que les données, et le modèle doit y trouver seul une structure.",
+    "question": "Range chaque tâche dans la bonne famille.",
+    "explanation": "La question à se poser : les exemples d'entraînement viennent-ils avec la réponse attendue ? Si oui, c'est supervisé ; sinon, le modèle cherche des régularités tout seul.",
+    "kind": "tri",
+    "categories": [
+      "Supervisé",
+      "Non supervisé"
+    ],
+    "items": [
+      {
+        "label": "Reconnaître le spam à partir de mails déjà marqués « spam » ou « pas spam »",
+        "categorie": 0,
+        "pourquoi": "Chaque mail d'entraînement porte son étiquette."
+      },
+      {
+        "label": "Regrouper des clients qui achètent de la même façon, sans groupes prévus",
+        "categorie": 1,
+        "pourquoi": "Personne n'a fourni les groupes : le modèle les découvre (clustering)."
+      },
+      {
+        "label": "Prédire le prix d'une maison à partir des ventes passées",
+        "categorie": 0,
+        "pourquoi": "Les ventes passées donnent le vrai prix de chaque maison."
+      },
+      {
+        "label": "Résumer 100 mesures en 2 axes pour pouvoir les dessiner",
+        "categorie": 1,
+        "pourquoi": "La réduction de dimension n'utilise aucune étiquette : elle cherche où les données varient le plus."
+      },
+      {
+        "label": "Lire un chiffre manuscrit grâce à des images annotées",
+        "categorie": 0,
+        "pourquoi": "Chaque image est accompagnée du chiffre qu'elle montre."
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "emballement-integral",
+    "title": "Le bras qui dépasse sa cible",
+    "source": "Lynch & Park, Modern Robotics",
+    "contexte": "Un bras est commandé par un PID : un terme proportionnel à l'erreur, un terme intégral qui additionne l'erreur au fil du temps, et un terme dérivé lié à sa vitesse de variation. Un obstacle bloque le bras plusieurs secondes loin de sa cible, puis le libère.",
+    "question": "Une fois libéré, le bras file bien au-delà de sa cible. Pourquoi ?",
+    "explanation": "Pendant le blocage, l'erreur reste grande et l'intégrale ne cesse de grossir : c'est l'emballement de l'intégrale (integrator windup). Une fois libre, le bras doit dépasser la cible pour que l'erreur change de signe et vide ce stock. On borne donc l'intégrale (anti-windup).",
+    "kind": "defi",
+    "choices": [
+      "Le terme intégral a accumulé l'erreur pendant le blocage",
+      "Le terme proportionnel est devenu négatif pendant le blocage",
+      "Le gain du terme dérivé a augmenté tout seul"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "2027-01-01-0312-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "courant-broche",
+    "title": "Jusqu'où tirer sur une broche ?",
+    "source": "Documentation Arduino, Arduino Uno Rev3",
+    "contexte": "Une broche de sortie de l'Arduino Uno fournit du courant à ce qu'on y branche, comme une LED. Au-delà d'une certaine limite, le microcontrôleur est abîmé pour de bon.",
+    "question": "Quel courant une broche de l'Uno supporte-t-elle au maximum sans dégât ?",
+    "explanation": "La documentation Arduino recommande 20 mA par broche et fixe 40 mA comme valeur à ne jamais dépasser. C'est peu : un moteur ou un relais se commande donc à travers un transistor, pas directement.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 200,
+    "step": 5,
+    "unit": "mA",
+    "answer": 40,
+    "tolerance": 5
+  },
+  {
+    "id": "2027-01-01-0312-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "vitesse-son-eau",
+    "title": "Le son file sous l'eau",
+    "source": "HyperPhysics (Georgia State University), Speed of Sound",
+    "contexte": "Dans l'air à 20 °C, le son parcourt environ 343 mètres par seconde. Il se transmet de molécule en molécule, et sa vitesse dépend du milieu qu'il traverse.",
+    "question": "À quelle vitesse le son voyage-t-il dans l'eau ?",
+    "explanation": "Près de 1 500 m/s, plus de quatre fois plus vite que dans l'air. L'eau est plus dense, mais elle se laisse beaucoup moins comprimer, et c'est ce qui l'emporte. Les sonars des bateaux mesurent des distances grâce à cette vitesse.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 3000,
+    "step": 20,
+    "unit": "m/s",
+    "answer": 1480,
+    "tolerance": 100
+  },
+  {
+    "id": "2027-01-01-0312-informatique-3",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "json",
+    "title": "JSON, la langue des API",
+    "source": "MDN Web Docs, « Working with JSON »",
+    "kind": "lecture",
+    "body": "Quand une appli météo demande les prévisions à un serveur, la réponse arrive souvent en JSON (JavaScript Object Notation). C'est du simple texte qui décrit des données : des objets entre accolades, faits de paires nom-valeur, des listes entre crochets, des nombres, des textes entre guillemets doubles. Né de la syntaxe de JavaScript, il est lu par presque tous les langages.",
+    "exemple": "{\"ville\": \"Lyon\", \"temperatures\": [3, 5, 8]} : un objet qui contient un texte et une liste de trois nombres."
+  },
+  {
+    "id": "2027-01-01-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "vrillage-helice",
+    "title": "L'hélice, une aile qui tourne",
+    "source": "NASA Glenn Research Center, Beginner's Guide to Aeronautics, Propeller Propulsion",
+    "kind": "lecture",
+    "body": "Une pale d'hélice a, en coupe, la forme d'une aile d'avion. En tournant, elle crée une force aérodynamique dirigée vers l'avant : la poussée (thrust). Mais le bout de la pale parcourt un grand cercle, il va donc bien plus vite que la partie près du moyeu. Pour que chaque morceau rencontre l'air sous un bon angle, la pale est vrillée (twisted) : très inclinée près du centre, plus à plat vers le bout.",
+    "exemple": "Regarde une hélice d'avion de près : chaque pale semble tordue sur elle-même, comme un ruban."
+  },
+  {
+    "id": "2027-01-01-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "douleur-robot",
+    "title": "Une douleur pour les robots",
+    "source": "arXiv cs.RO, « Pain as a Common Interface Between Failure Models and Robot Policies » (https://arxiv.org/abs/2612.47391) · prépublication non relue par des pairs",
+    "contexte": "Des chercheurs proposent de traduire les pannes d'articulation d'un robot (moteur qui chauffe, engrenage usé, fissure) en deux signaux de douleur, comme chez les animaux. Le contrôleur change alors sa façon de bouger pour protéger l'articulation, tout en poursuivant sa tâche.",
+    "question": "Associe chaque terme à son sens.",
+    "explanation": "Un même langage pour toutes les pannes : le contrôleur n'a pas besoin d'être préparé à chaque défaillance séparément. Un contrôleur de plus haut niveau peut même relever la tolérance, par exemple en cas d'urgence.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Douleur sourde",
+        "definition": "L'articulation est faible : il faut la ménager"
+      },
+      {
+        "terme": "Douleur vive",
+        "definition": "Le geste en cours l'abîme : il faut l'arrêter"
+      },
+      {
+        "terme": "Tolérance",
+        "definition": "Quantité de douleur que le robot accepte"
+      },
+      {
+        "terme": "Politique de douleur",
+        "definition": "Contrôleur qui protège l'articulation qui a mal"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "debutant",
+    "notion": "supraconducteur-fusion",
+    "title": "Des aimants de fusion simulés grâce à l'IA",
+    "source": "MIT News, « AI-powered approach could unlock more powerful magnets for fusion energy » (https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231)",
+    "kind": "lecture",
+    "body": "Des chercheurs du MIT ont mis au point une façon de simuler l'effet des défauts microscopiques dans les aimants supraconducteurs (superconducting magnets). Ce sont ces aimants qui permettent de construire des réacteurs à fusion plus petits. Cette approche, qui s'appuie sur l'IA, pourrait aider à obtenir des aimants plus puissants."
+  }
+]
