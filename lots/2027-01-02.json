@@ -1,0 +1,378 @@
+[
+  {
+    "id": "2027-01-02-0312-ia-1",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "augmentation-donnees",
+    "title": "Plus d'images sans en prendre",
+    "source": "Dive into Deep Learning (d2l.ai), chapitre Image Augmentation",
+    "kind": "lecture",
+    "body": "Un réseau qui reconnaît des chats a besoin de milliers de photos, et on en manque souvent. L'augmentation de données (data augmentation) en fabrique de nouvelles à partir des anciennes : on retourne l'image, on la recadre, on change un peu ses couleurs. La photo reste celle d'un chat, mais le réseau voit plus de variété et apprend moins par cœur les détails de ses exemples.",
+    "exemple": "Un chat photographié de gauche et le même retourné en miroir : deux exemples d'entraînement pour le prix d'une photo."
+  },
+  {
+    "id": "2027-01-02-0312-ia-2",
+    "theme": "ia",
+    "level": "debutant",
+    "notion": "augmentation-donnees",
+    "title": "Garder le bon corrigé",
+    "source": "Dive into Deep Learning (d2l.ai), chapitre Image Augmentation",
+    "contexte": "Pour enrichir un jeu d'images, on les transforme un peu. La règle : la transformation ne doit pas changer la bonne réponse (l'étiquette) associée à l'image.",
+    "question": "Cette transformation garde-t-elle l'étiquette de l'image ?",
+    "explanation": "Une transformation utile change l'apparence sans changer le sens. Pour le texte et les chiffres, le miroir et la rotation sont souvent piégés : ils transforment un symbole en un autre.",
+    "kind": "tri",
+    "categories": [
+      "Étiquette gardée",
+      "Étiquette faussée"
+    ],
+    "items": [
+      {
+        "label": "Retourner en miroir la photo d'un chien",
+        "categorie": 0,
+        "pourquoi": "Un chien vu dans l'autre sens reste un chien."
+      },
+      {
+        "label": "Faire pivoter de 180° l'image d'un chiffre 6",
+        "categorie": 1,
+        "pourquoi": "Retourné, le 6 ressemble à un 9 : l'étiquette devient fausse."
+      },
+      {
+        "label": "Rendre un peu plus sombre la photo d'une voiture",
+        "categorie": 0,
+        "pourquoi": "La lumière change, pas l'objet photographié."
+      },
+      {
+        "label": "Retourner en miroir l'image d'une lettre b",
+        "categorie": 1,
+        "pourquoi": "En miroir, le b devient un d."
+      },
+      {
+        "label": "Recadrer la photo d'un chat en gardant tout le chat",
+        "categorie": 0,
+        "pourquoi": "Le chat est toujours entièrement là."
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-robotique-1",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "noeud-cycle-de-vie",
+    "title": "Un nœud qui démarre par étapes",
+    "source": "Documentation ROS, Managed nodes (lifecycle)",
+    "kind": "lecture",
+    "body": "Un robot compte des dizaines de nœuds ROS 2 : pilote de lidar, carte, navigation. S'ils démarrent dans le désordre, la navigation peut réclamer des mesures que le lidar n'envoie pas encore. Un nœud à cycle de vie (lifecycle node) démarre donc par étapes : créé, il attend ; configuré, il a lu ses réglages mais reste inactif ; activé, il travaille. Un gestionnaire peut ainsi tout préparer, puis tout lancer.",
+    "exemple": "La pile de navigation Nav2 fonctionne ainsi : ses serveurs sont configurés puis activés dans un ordre fixé."
+  },
+  {
+    "id": "2027-01-02-0312-robotique-2",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "noeud-cycle-de-vie",
+    "title": "Réveiller le pilote du lidar",
+    "source": "Documentation ROS, Managed nodes (lifecycle)",
+    "contexte": "En ROS 2, un nœud à cycle de vie passe par des états : non configuré, inactif, actif, puis finalisé quand on l'arrête. On le fait avancer avec des transitions comme configure, activate ou shutdown.",
+    "question": "Remets dans l'ordre la vie du nœud qui pilote le lidar.",
+    "explanation": "On ne peut pas activer un nœud qui n'a pas lu ses réglages : la configuration vient toujours avant l'activation, et l'arrêt clôt le cycle.",
+    "kind": "ordre",
+    "steps": [
+      "Le nœud est créé, encore non configuré",
+      "configure : il lit ses réglages et devient inactif",
+      "activate : il devient actif et publie les mesures",
+      "shutdown : il s'arrête et passe à l'état finalisé"
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-electronique-1",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "quartz",
+    "title": "Le cristal qui donne l'heure",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre Oscillators",
+    "kind": "lecture",
+    "body": "Pour compter le temps, un circuit a besoin d'un battement très régulier. Le quartz (crystal) le fournit : ce petit cristal se déforme quand on lui applique une tension et, à l'inverse, produit une tension quand il se déforme (effet piézoélectrique). Placé dans un oscillateur, il vibre à une fréquence fixée par sa taille et sa forme, bien plus stable qu'un simple circuit de résistances et condensateurs.",
+    "exemple": "Sur une carte Arduino Uno, un petit boîtier métallique près du microcontrôleur cadence ses calculs à 16 MHz."
+  },
+  {
+    "id": "2027-01-02-0312-electronique-2",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "quartz",
+    "title": "Le quartz d'une montre",
+    "source": "Horowitz & Hill, The Art of Electronics, chapitre Oscillators",
+    "contexte": "Une montre à quartz compte les vibrations de son cristal, puis divise ce nombre par deux, encore et encore, jusqu'à obtenir une impulsion par seconde pour faire avancer l'aiguille.",
+    "question": "Combien de fois par seconde vibre le quartz d'une montre ?",
+    "explanation": "32 768 fois, soit 2 puissance 15 : en divisant 15 fois par deux, on tombe pile sur 1 battement par seconde. Le petit cristal tient dans la montre et consomme très peu.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 100000,
+    "step": 500,
+    "unit": "Hz",
+    "answer": 32768,
+    "tolerance": 3000
+  },
+  {
+    "id": "2027-01-02-0312-physique-1",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "convection",
+    "title": "L'air chaud qui fait la ronde",
+    "source": "HyperPhysics (Georgia State University), Heat Transfer",
+    "kind": "lecture",
+    "body": "Chauffé par un radiateur, l'air se dilate : plus léger que l'air froid autour, il monte vers le plafond. L'air froid descend prendre sa place, se réchauffe à son tour, et une boucle se forme qui brasse toute la pièce. C'est la convection (convection) : la chaleur voyage avec la matière qui bouge. Elle n'existe que dans les liquides et les gaz, qui peuvent circuler, contrairement à la conduction qui passe d'atome en atome.",
+    "exemple": "Dans une casserole d'eau sur le feu, l'eau chaude monte au centre et redescend sur les bords : on voit les grains de riz tourner."
+  },
+  {
+    "id": "2027-01-02-0312-physique-2",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "convection",
+    "title": "Ça bouge ou ça touche ?",
+    "source": "HyperPhysics (Georgia State University), Heat Transfer",
+    "contexte": "La chaleur passe par conduction quand elle traverse un matériau de proche en proche, sans qu'il bouge. Elle passe par convection quand un liquide ou un gaz chauffé se déplace et l'emporte avec lui.",
+    "question": "Conduction ou convection ?",
+    "explanation": "La question à se poser : la matière se déplace-t-elle ? Si oui, c'est la convection. Si la chaleur traverse un objet immobile, c'est la conduction.",
+    "kind": "tri",
+    "categories": [
+      "Conduction",
+      "Convection"
+    ],
+    "items": [
+      {
+        "label": "La poignée d'une casserole en métal devient brûlante",
+        "categorie": 0,
+        "pourquoi": "Le métal ne bouge pas : la chaleur le traverse."
+      },
+      {
+        "label": "L'air chaud d'un radiateur monte au plafond",
+        "categorie": 1,
+        "pourquoi": "C'est l'air lui-même qui se déplace avec sa chaleur."
+      },
+      {
+        "label": "Le carrelage semble glacé sous les pieds nus",
+        "categorie": 0,
+        "pourquoi": "La chaleur du pied passe directement dans le carrelage."
+      },
+      {
+        "label": "Une brise de mer se lève l'après-midi sur la plage",
+        "categorie": 1,
+        "pourquoi": "L'air chauffé au-dessus du sable monte, l'air de la mer le remplace."
+      },
+      {
+        "label": "L'eau des pâtes tourbillonne en chauffant",
+        "categorie": 1,
+        "pourquoi": "L'eau chaude monte, la froide descend : elle circule."
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-informatique-1",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "virgule-flottante",
+    "title": "Pourquoi 0,1 + 0,2 déraille",
+    "source": "MDN Web Docs, « Number »",
+    "kind": "lecture",
+    "body": "Tape 0.1 + 0.2 dans la console d'un navigateur : JavaScript répond 0.30000000000000004. Ce n'est pas un bug. Les nombres y sont stockés en virgule flottante (floating point), en binaire, sur 64 bits. Or, en binaire, 0,1 s'écrit avec une infinité de chiffres, comme 1/3 en décimal : l'ordinateur garde une valeur très proche, pas exacte. Les petites erreurs s'additionnent et apparaissent.",
+    "exemple": "Pour des prix, on compte souvent en centimes entiers : 10 + 20 donne exactement 30."
+  },
+  {
+    "id": "2027-01-02-0312-informatique-2",
+    "theme": "informatique",
+    "level": "debutant",
+    "notion": "virgule-flottante",
+    "title": "Le test d'égalité piégé",
+    "source": "MDN Web Docs, « Number »",
+    "contexte": "En JavaScript, les nombres décimaux sont stockés en binaire et 0,1 n'y tombe pas juste : l'ordinateur garde une valeur très proche. Un programme de caisse vérifie si le total vaut 0,3 €.",
+    "question": "Que renvoie le test 0.1 + 0.2 === 0.3 ?",
+    "explanation": "La somme vaut 0.30000000000000004, qui n'est pas exactement 0.3 : le test renvoie false. Pour comparer des décimaux, on regarde si l'écart est minuscule au lieu d'exiger l'égalité parfaite.",
+    "kind": "defi",
+    "choices": [
+      "false",
+      "true",
+      "Une erreur"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "2027-01-02-0312-aeronautique-1",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "metar",
+    "title": "La météo en une ligne de code",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aviation Weather Services",
+    "kind": "lecture",
+    "body": "Avant de décoller, un pilote lit le METAR de l'aéroport : un bulletin d'observation météo publié en général chaque heure. Il tient en une ligne de codes, toujours dans le même ordre : aéroport, jour et heure, vent, visibilité, phénomènes, nuages, température et point de rosée, pression. C'est austère, mais un pilote de n'importe quel pays le lit en quelques secondes, sans souci de langue.",
+    "exemple": "« 27015KT » : un vent venant du 270°, c'est-à-dire de l'ouest, à 15 nœuds."
+  },
+  {
+    "id": "2027-01-02-0312-aeronautique-2",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "metar",
+    "title": "Remets le METAR d'aplomb",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Aviation Weather Services",
+    "contexte": "Un METAR est un bulletin météo d'aéroport écrit en codes. Ses groupes apparaissent toujours dans le même ordre : c'est ce qui permet de le lire sans légende.",
+    "question": "Dans quel ordre ces groupes apparaissent-ils ?",
+    "explanation": "On dit d'abord où et quand, puis ce qui compte pour se poser : le vent, ce qu'on voit, puis la température. Le calage de pression vient ensuite, vers la fin.",
+    "kind": "ordre",
+    "steps": [
+      "L'indicatif de l'aéroport",
+      "Le jour et l'heure de l'observation",
+      "Le vent",
+      "La visibilité",
+      "La température et le point de rosée"
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-techno-1",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "penser-agir",
+    "title": "Un robot qui pense, puis agit vite",
+    "source": "arXiv cs.RO, « Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent » (https://arxiv.org/abs/2612.49170) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les agents robotiques bâtis sur un grand modèle de langage observent, réfléchissent longuement, puis agissent : la réflexion les ralentit. Neso-Flash sépare les rôles. Un « penseur » découpe la tâche et confie chaque sous-tâche à un « acteur », qui agit sans phase de réflexion, d'après l'image la plus récente, puis fait son rapport. En simulation, son débit d'actions est 4,17 fois plus élevé que celui du modèle de départ.",
+    "exemple": "Comme un chef qui planifie et un commis qui exécute : chacun son rythme."
+  },
+  {
+    "id": "2027-01-02-0312-ia-3",
+    "theme": "ia",
+    "level": "intermediaire",
+    "notion": "hallucination",
+    "title": "Quand le modèle invente",
+    "source": "Hugging Face",
+    "kind": "lecture",
+    "body": "Un modèle de langage écrit mot après mot le texte le plus probable. Il n'a pas de base de faits à consulter : s'il n'a pas l'information, il produit quand même une suite plausible. On appelle hallucination (hallucination) une réponse fluide et assurée, mais fausse : une date erronée, une citation jamais prononcée, un article scientifique qui n'existe pas. Le ton ne dit rien de la justesse.",
+    "exemple": "Demande une référence précise sur un sujet pointu : vérifie qu'elle existe avant de la citer, le titre peut être inventé."
+  },
+  {
+    "id": "2027-01-02-0312-robotique-3",
+    "theme": "robotique",
+    "level": "intermediaire",
+    "notion": "jeu-engrenages",
+    "title": "Le petit jeu des engrenages",
+    "source": "Lynch & Park, Modern Robotics, chapitre 8 (Actuation, Gearing, and Friction)",
+    "kind": "lecture",
+    "body": "Entre deux roues dentées, il reste toujours un léger espace entre les dents. Quand le moteur change de sens, il tourne un instant dans le vide avant que les dents se touchent à nouveau : c'est le jeu mécanique (backlash). Pour un robot qui doit placer un outil au dixième de millimètre, ce petit flottement gêne. D'où les réducteurs à onde de déformation (harmonic drive), presque sans jeu.",
+    "exemple": "Tourne un vieux jouet à engrenages d'avant en arrière : la roue de sortie reste un instant immobile à chaque changement de sens."
+  },
+  {
+    "id": "2027-01-02-0312-electronique-3",
+    "theme": "electronique",
+    "level": "debutant",
+    "notion": "buzzer-passif",
+    "title": "Le buzzer qui ne fait que clic",
+    "source": "Documentation Arduino, tone()",
+    "contexte": "Un buzzer piézo passif n'a pas d'oscillateur intégré : il ne fait que se déformer quand la tension à ses bornes change. Un son, c'est une vibration de l'air répétée des centaines de fois par seconde.",
+    "question": "Tu branches ce buzzer sur la broche 8 et tu écris digitalWrite(8, HIGH). Tu n'entends qu'un clic. Pourquoi ?",
+    "explanation": "Une tension fixe ne déforme le buzzer qu'une fois : un clic. La fonction tone(8, 440) envoie un signal carré à 440 Hz, et le buzzer vibre à cette fréquence : on entend un la.",
+    "kind": "defi",
+    "choices": [
+      "Il faut une tension qui alterne des centaines de fois par seconde",
+      "La broche ne fournit pas assez de courant",
+      "Le buzzer est branché à l'envers"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "2027-01-02-0312-physique-3",
+    "theme": "physique",
+    "level": "debutant",
+    "notion": "capillarite",
+    "title": "L'eau qui grimpe toute seule",
+    "source": "HyperPhysics (Georgia State University), Capillary Action",
+    "kind": "lecture",
+    "body": "Trempe le coin d'un sucre dans ton café : le liquide monte dans tout le morceau, contre la pesanteur. C'est la capillarité (capillary action). L'eau est attirée par certaines surfaces, comme le verre ou les fibres, plus que par elle-même : elle s'accroche aux parois et se hisse le long d'elles. Plus le passage est étroit, plus elle monte haut, car la pesanteur a peu d'eau à tirer vers le bas.",
+    "exemple": "Une serviette en papier posée dans une flaque l'absorbe : l'eau file dans les minuscules espaces entre ses fibres."
+  },
+  {
+    "id": "2027-01-02-0312-informatique-3",
+    "theme": "informatique",
+    "level": "intermediaire",
+    "notion": "complexite",
+    "title": "Chaque tâche, son coût",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "contexte": "La complexité d'un algorithme dit comment son temps de calcul grandit avec la taille n des données. O(1) : toujours le même temps. O(n²) : dix fois plus de données, cent fois plus de temps.",
+    "question": "Associe chaque complexité à une tâche qui l'a.",
+    "explanation": "Lire une case ne dépend pas de la taille du tableau. La dichotomie coupe la liste en deux à chaque essai. Trouver le maximum oblige à tout regarder une fois. Le tri à bulles compare les éléments deux à deux, encore et encore.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "O(1)",
+        "definition": "Lire la case numéro 5 d'un tableau"
+      },
+      {
+        "terme": "O(log n)",
+        "definition": "Chercher par dichotomie dans une liste triée"
+      },
+      {
+        "terme": "O(n)",
+        "definition": "Trouver le plus grand nombre d'une liste"
+      },
+      {
+        "terme": "O(n²)",
+        "definition": "Trier une liste avec le tri à bulles"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-aeronautique-3",
+    "theme": "aeronautique",
+    "level": "debutant",
+    "notion": "balisage-lumineux",
+    "title": "Les couleurs de l'aéroport la nuit",
+    "source": "FAA, Pilot's Handbook of Aeronautical Knowledge, chapitre Airport Operations",
+    "contexte": "La nuit, un pilote se repère sur un aéroport grâce aux feux posés au sol. Chaque couleur a un sens précis, le même partout.",
+    "question": "Associe chaque couleur de feux à ce qu'elle balise.",
+    "explanation": "Les voies pour rouler sont bleues, la piste est blanche. À l'atterrissage, le pilote voit le vert au début de la piste et le rouge au bout : au-delà, il n'y a plus de piste.",
+    "kind": "paires",
+    "pairs": [
+      {
+        "terme": "Bleu",
+        "definition": "Les bords des voies de circulation (taxiways)"
+      },
+      {
+        "terme": "Blanc",
+        "definition": "Les bords de la piste"
+      },
+      {
+        "terme": "Vert",
+        "definition": "Le seuil, là où commence la piste"
+      },
+      {
+        "terme": "Rouge",
+        "definition": "La fin de la piste, vue depuis l'avion"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-0312-techno-2",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "raideur-par-contact",
+    "title": "S'appuyer pour se raidir",
+    "source": "arXiv cs.RO, « Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models » (https://arxiv.org/abs/2612.49235) · prépublication non relue par des pairs",
+    "contexte": "Un robot continu est long, fin et souple comme une trompe, mû par des câbles (tendons). Des chercheurs lui font choisir par calcul où et avec quelle force s'appuyer sur son environnement, pour devenir plus raide sans changer son matériel.",
+    "question": "Sur un vrai robot à 18 tendons, par combien sa raideur a-t-elle été multipliée, au mieux ?",
+    "explanation": "Jusqu'à 34 fois, dans la direction principale de l'appui. Le robot garde sa finesse et sa souplesse, et gagne en raideur en prenant appui, comme on pose le coude sur la table pour écrire sans trembler.",
+    "kind": "curseur",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "fois",
+    "answer": 34,
+    "tolerance": 5
+  },
+  {
+    "id": "2027-01-02-0312-techno-3",
+    "theme": "nouvelles-techno",
+    "level": "intermediaire",
+    "notion": "force-de-saisie",
+    "title": "Ni écraser ni lâcher",
+    "source": "arXiv cs.RO, « PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation » (https://arxiv.org/abs/2612.49205) · prépublication non relue par des pairs",
+    "kind": "lecture",
+    "body": "Les modèles vision-langage-action (VLA) transforment une image et une consigne en mouvements de robot. Mais un même geste peut écraser un objet ou le laisser tomber, selon la force de serrage. PiVLA ajoute un élément dédié qui combine vision, langage et contact pour représenter l'interaction physique attendue. Testé sur un vrai robot, il obtient le plus de saisies réussies sans dégât face aux modèles comparés.",
+    "exemple": "Des cartons identiques en apparence mais plus ou moins lourds : seul le contact dit comment les tenir."
+  }
+]

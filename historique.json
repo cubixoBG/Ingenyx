@@ -147,7 +147,10 @@
       "Un tour de boucle d'entraînement",
       "Chercher avant de répondre",
       "Le trajet d'une question",
-      "Avec ou sans corrigé ?"
+      "Avec ou sans corrigé ?",
+      "Plus d'images sans en prendre",
+      "Garder le bon corrigé",
+      "Quand le modèle invente"
     ],
     "robotique": [
       "L'encodeur, compteur d'angle",
@@ -296,7 +299,10 @@
       "Sentir son corps, sentir le monde",
       "La carte qui dit où ça coûte",
       "Les couches de la carte",
-      "Le bras qui dépasse sa cible"
+      "Le bras qui dépasse sa cible",
+      "Un nœud qui démarre par étapes",
+      "Réveiller le pilote du lidar",
+      "Le petit jeu des engrenages"
     ],
     "electronique": [
       "Le courant, un débit de charges",
@@ -442,7 +448,10 @@
       "La LED qui reste éteinte",
       "Le fusible qui se répare seul",
       "Classique ou réarmable ?",
-      "Jusqu'où tirer sur une broche ?"
+      "Jusqu'où tirer sur une broche ?",
+      "Le cristal qui donne l'heure",
+      "Le quartz d'une montre",
+      "Le buzzer qui ne fait que clic"
     ],
     "physique": [
       "Le newton, une unité composée",
@@ -590,7 +599,10 @@
       "Le Soleil en différé",
       "Marcher sur l'eau",
       "Une goutte de trop",
-      "Le son file sous l'eau"
+      "Le son file sous l'eau",
+      "L'air chaud qui fait la ronde",
+      "Ça bouge ou ça touche ?",
+      "L'eau qui grimpe toute seule"
     ],
     "informatique": [
       "Bits et octets",
@@ -739,7 +751,10 @@
       "Compresser, avec ou sans perte",
       "Un paquet qui compte ses sauts",
       "Le dernier saut",
-      "JSON, la langue des API"
+      "JSON, la langue des API",
+      "Pourquoi 0,1 + 0,2 déraille",
+      "Le test d'égalité piégé",
+      "Chaque tâche, son coût"
     ],
     "aeronautique": [
       "L'équation de la portance",
@@ -888,7 +903,10 @@
       "Le numéro de l'autre bout",
       "La rafale qui plaque au sol",
       "Traverser une microrafale",
-      "L'hélice, une aile qui tourne"
+      "L'hélice, une aile qui tourne",
+      "La météo en une ligne de code",
+      "Remets le METAR d'aplomb",
+      "Les couleurs de l'aéroport la nuit"
     ],
     "nouvelles-techno": [
       "Un filtre de Kalman anti-perturbations",
@@ -1024,7 +1042,10 @@
       "Le drone qui vole à l'aveugle",
       "Retirer la patte quand le sol cède",
       "Une douleur pour les robots",
-      "Des aimants de fusion simulés grâce à l'IA"
+      "Des aimants de fusion simulés grâce à l'IA",
+      "Un robot qui pense, puis agit vite",
+      "S'appuyer pour se raidir",
+      "Ni écraser ni lâcher"
     ]
   },
   "liens": [
@@ -1161,6 +1182,9 @@
     "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
     "https://arxiv.org/abs/2612.47391",
     "https://arxiv.org/abs/2612.47421",
-    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "https://arxiv.org/abs/2612.49170",
+    "https://arxiv.org/abs/2612.49205",
+    "https://arxiv.org/abs/2612.49235"
   ]
 }
